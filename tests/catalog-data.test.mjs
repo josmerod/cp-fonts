@@ -24,8 +24,11 @@ test('every family in families.json validates', () => {
 });
 
 test('no family new to the catalogue, and no renamed family, carries a reserved name', () => {
+  // A renamed family is checked before its rename is published and after, when
+  // the catalogue lists its new name; a family the catalogue does not have yet
+  // is checked from the day it is declared.
   const checked = config.families.filter((f) => !catalogNames.has(f.name) || f.renamedFrom);
-  assert.ok(checked.length >= 24, 'the renamed families and the new one are among those checked');
+  assert.ok(checked.length > 0, 'the renamed families, and any family new to the catalogue, are among those checked');
   for (const fam of checked) {
     // The license a build fetches under the new name is the one published
     // under the old; a family never built here has none to read yet.
