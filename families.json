@@ -23,6 +23,8 @@
     14
   ],
   "device": "x4",
+  "rfnStrict": false,
+  "$rfnNote": "false until the reserved names of the WP-Fonts families are settled (see README, Licenses); new families are checked from day one.",
   "families": [
     {
       "name": "WPCharter",
@@ -278,6 +280,9 @@
       "description": "SIL's literacy sans, with simple, open letterforms for beginner readers.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
+      "tags": [
+        "literacy"
+      ],
       "files": {
         "regular": "Andika-Regular.ttf",
         "bold": "Andika-Bold.ttf",
@@ -381,7 +386,7 @@
       "name": "WPSuperlegible",
       "source": "Modified Fonts/Atkinson Hyperlegible Mono - WP Superlegible Mono",
       "title": "Atkinson Hyperlegible Mono",
-      "description": "Monospace cut of Atkinson Hyperlegible, the Braille Institute's low-vision face.",
+      "description": "Atkinson Hyperlegible Mono: a new monospace face inspired by the Braille Institute's low-vision sans, made for tables and code.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -1444,6 +1449,8 @@
       "description": "Google's own interface sans, released under the OFL.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesans/OFL.txt",
+      "$licenseNote": "WP-Fonts ships the license for this folder without its copyright line; the text is carried from https://raw.githubusercontent.com/google/fonts/main/ofl/googlesans/OFL.txt.",
       "files": {
         "regular": "GoogleSans-Regular.ttf",
         "bold": "GoogleSans-Bold.ttf",
@@ -1943,6 +1950,8 @@
       "description": "LINE Seed JP: rounded Japanese gothic sans made for the LINE messaging app.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/lineseedjp/OFL.txt",
+      "$licenseNote": "The license text is carried from https://raw.githubusercontent.com/google/fonts/main/ofl/lineseedjp/OFL.txt, the original distributor's copy.",
       "files": {
         "regular": "LINESeedJP-Regular.ttf",
         "bold": "LINESeedJP-Bold.ttf"
@@ -2069,6 +2078,9 @@
       "description": "Lexend: sans by Bonnie Shaver-Troup, spaced for more fluent reading.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
+      "tags": [
+        "dyslexia"
+      ],
       "files": {
         "regular": "WPLuthor-Regular.ttf",
         "bold": "WPLuthor-Bold.ttf"
@@ -2229,9 +2241,12 @@
       "name": "Luciole",
       "source": "Unmodified Fonts/Luciole",
       "title": "Luciole",
-      "description": "Luciole: sans with a large x-height by Laurent Bourcellier, made for low-vision readers.",
+      "description": "Luciole, rasterized: sans with a large x-height by Laurent Bourcellier and Jonathan Perez, made for low-vision readers.",
       "license": "see license file",
       "licenseFile": "LICENSE.txt",
+      "tags": [
+        "low-vision"
+      ],
       "files": {
         "regular": "Luciole-Regular.ttf",
         "bold": "Luciole-Bold.ttf",
@@ -2677,6 +2692,9 @@
       "description": "OpenDyslexic 2: sans with letters weighted to keep b/d and p/q apart.",
       "license": "see license file",
       "licenseFile": "License.txt",
+      "tags": [
+        "dyslexia"
+      ],
       "files": {
         "regular": "WPOD2-Regular.ttf",
         "bold": "WPOD2-Bold.ttf",
@@ -2691,6 +2709,9 @@
       "description": "OpenDyslexic 4: newer, roomier cut of the dyslexia-friendly sans.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
+      "tags": [
+        "dyslexia"
+      ],
       "files": {
         "regular": "WPOD4-Regular.ttf",
         "bold": "WPOD4-Bold.ttf",
@@ -3758,6 +3779,9 @@
       "description": "Atkinson Hyperlegible Next: the Braille Institute's low-vision sans, updated.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
+      "tags": [
+        "low-vision"
+      ],
       "files": {
         "regular": "WPSuperlegible-Regular.ttf",
         "bold": "WPSuperlegible-Bold.ttf",
@@ -3962,6 +3986,9 @@
       "description": "Cadman: legible sans made with dyslexic readers in mind, by Paul James Miller.",
       "license": "OFL",
       "licenseFile": "SIL Open Font License.txt",
+      "tags": [
+        "dyslexia"
+      ],
       "files": {
         "regular": "Cadman_Roman.otf",
         "bold": "Cadman_Bold.otf",
@@ -4181,6 +4208,8 @@
       "description": "Adobe's transitional text serif, loosely after Fournier, companion to Source Sans.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt",
+      "$licenseNote": "WP-Fonts ships the license for this folder without its copyright line; the text is carried from https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt.",
       "files": {
         "regular": "SourceSerif4-Regular.ttf",
         "bold": "SourceSerif4-Bold.ttf",
@@ -4240,6 +4269,32 @@
         "bold": "Walleye-Bold.otf",
         "italic": "Walleye-Italic.otf",
         "bolditalic": "Walleye-BoldItalic.otf"
+      }
+    },
+    {
+      "name": "AtkinsonHyperlegible",
+      "source": "ofl/atkinsonhyperlegible",
+      "title": "Atkinson Hyperlegible",
+      "description": "Atkinson Hyperlegible: the Braille Institute's low-vision sans of 2020, told apart by shape rather than size.",
+      "license": "OFL",
+      "licenseFile": "OFL.txt",
+      "tags": [
+        "low-vision"
+      ],
+      "upstream": "google/fonts",
+      "upstreamRef": "5e5a3e04a1af8effa6e5708e4e963a49faff93ab",
+      "files": {
+        "regular": "AtkinsonHyperlegible-Regular.ttf",
+        "bold": "AtkinsonHyperlegible-Bold.ttf",
+        "italic": "AtkinsonHyperlegible-Italic.ttf",
+        "bolditalic": "AtkinsonHyperlegible-BoldItalic.ttf"
+      },
+      "sha256": {
+        "regular": "7fb917c89019896d0b52ee84b7cbb3304c18cb90b19a62f5e32712bd23e97669",
+        "bold": "5a3b0c8cc8ca545155150b4512a1fa248298df121c50d6557e651e61fbdab92f",
+        "italic": "021beda4d3c6edfc78872e436d74009f9a1bcb294331908fe5747c61d3dcc514",
+        "bolditalic": "7a46f1b0ef2f64b61065c1a6b5a11fcb9b019b44062d88ba121a083cc39e86bf",
+        "license": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143"
       }
     }
   ]
