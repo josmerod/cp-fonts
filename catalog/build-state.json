@@ -462,24 +462,24 @@
         "AndadaPro_18.cpfont": "4632d72e5ac5583113baf9eb3813befc3211e688"
       }
     },
-    "Andika": {
-      "fingerprint": "47ec721de126c434a5f170f2e21e366b808dceb0d85bd26f40fdaf98d5a8ceca",
+    "Cartilla": {
+      "fingerprint": "1199110398cbd6db2afcd12656e446755d340131cc788fae2d14e0c8e189a892",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Andika_6.cpfont": "f8d5664d18f2bf3a678d42580b136d11d569aecb",
-        "Andika_7.cpfont": "f9fe1b0f5727155c80e26a2070b46b0f76cba66e",
-        "Andika_8.cpfont": "edd5b607410a9b29cccf0272369fdfcb329ec2c5",
-        "Andika_9.cpfont": "305bfe1b9b4957b4826f341d541458bfa4de8bac",
-        "Andika_10.cpfont": "2c8df32637a847d70a5d62f4d3ed8f98f8ee226e",
-        "Andika_11.cpfont": "0827d4c3901798959e4bd5faab023cf2d0b7cb53",
-        "Andika_12.cpfont": "3ca22a69ebc7690c96e8b4199abf0ca6dc08c548",
-        "Andika_13.cpfont": "077a74b6e1766e708f8c1c07148e05b652ff5bb2",
-        "Andika_14.cpfont": "176d2e8a7afc115ca0a4a0b8ad886da3629e375f",
-        "Andika_15.cpfont": "2a9824dae1cc90cc114eb13e553925a98f8359da",
-        "Andika_16.cpfont": "181f74887a6d386e43382fc60f71f88c50e54cf9",
-        "Andika_17.cpfont": "f96dfeb5301230ed647b1f7d71ffb266da37c311",
-        "Andika_18.cpfont": "bf8b62b02301c4e27032ae092cee9f9c047ef495"
+        "Cartilla_6.cpfont": "f8d5664d18f2bf3a678d42580b136d11d569aecb",
+        "Cartilla_7.cpfont": "f9fe1b0f5727155c80e26a2070b46b0f76cba66e",
+        "Cartilla_8.cpfont": "edd5b607410a9b29cccf0272369fdfcb329ec2c5",
+        "Cartilla_9.cpfont": "305bfe1b9b4957b4826f341d541458bfa4de8bac",
+        "Cartilla_10.cpfont": "2c8df32637a847d70a5d62f4d3ed8f98f8ee226e",
+        "Cartilla_11.cpfont": "0827d4c3901798959e4bd5faab023cf2d0b7cb53",
+        "Cartilla_12.cpfont": "3ca22a69ebc7690c96e8b4199abf0ca6dc08c548",
+        "Cartilla_13.cpfont": "077a74b6e1766e708f8c1c07148e05b652ff5bb2",
+        "Cartilla_14.cpfont": "176d2e8a7afc115ca0a4a0b8ad886da3629e375f",
+        "Cartilla_15.cpfont": "2a9824dae1cc90cc114eb13e553925a98f8359da",
+        "Cartilla_16.cpfont": "181f74887a6d386e43382fc60f71f88c50e54cf9",
+        "Cartilla_17.cpfont": "f96dfeb5301230ed647b1f7d71ffb266da37c311",
+        "Cartilla_18.cpfont": "bf8b62b02301c4e27032ae092cee9f9c047ef495"
       }
     },
     "WPFourChan": {
@@ -742,24 +742,24 @@
         "WPBMincho_18.cpfont": "380f8c81ed7f4bc6c77340c435dbdc92a093af37"
       }
     },
-    "BadComic": {
-      "fingerprint": "87952b99937a9c145ca26ec857c274a866490cb4500847cd94eae39005579051",
+    "GagPanel": {
+      "fingerprint": "2d544abad54e73d2d66e0785e3ed103f628ff860320dde92cbd8e339e6f67a9f",
       "status": "built",
       "group": "Script",
       "output": {
-        "BadComic_6.cpfont": "af630b3ec97e85cdd99c6f557c79f65faf968eca",
-        "BadComic_7.cpfont": "772127e8f5ac315cf17cbefed5a13d68802f3104",
-        "BadComic_8.cpfont": "fe1cc948e1c48ee73cb44a5b4269cd2db58f5415",
-        "BadComic_9.cpfont": "a24184f7875cfe3360013cc80231c475efe6ca1e",
-        "BadComic_10.cpfont": "9563d2fc842fea2972a7ffbca4a2d2fbadbf0f21",
-        "BadComic_11.cpfont": "c90a500aed2d3a83ff750b5dbf160756b7574108",
-        "BadComic_12.cpfont": "cf3655735030ad3a1e27c47be0debaefb4859520",
-        "BadComic_13.cpfont": "1b815beb7a2081c6e20f1a492fef5c2d8347861b",
-        "BadComic_14.cpfont": "cb5b7fc0f46b6cda39463a578376247ca6ee3de8",
-        "BadComic_15.cpfont": "d34f59d6748518e2f41c30b851ba14db61f8a04c",
-        "BadComic_16.cpfont": "7fb76324adc841a2250ee3966903d2a8f9b77715",
-        "BadComic_17.cpfont": "e0a138ad28f4d0ee53df21bfee0f0269fc37b7eb",
-        "BadComic_18.cpfont": "ccadf3629308f3aa801d601fe29fd826e9ab9aa6"
+        "GagPanel_6.cpfont": "af630b3ec97e85cdd99c6f557c79f65faf968eca",
+        "GagPanel_7.cpfont": "772127e8f5ac315cf17cbefed5a13d68802f3104",
+        "GagPanel_8.cpfont": "fe1cc948e1c48ee73cb44a5b4269cd2db58f5415",
+        "GagPanel_9.cpfont": "a24184f7875cfe3360013cc80231c475efe6ca1e",
+        "GagPanel_10.cpfont": "9563d2fc842fea2972a7ffbca4a2d2fbadbf0f21",
+        "GagPanel_11.cpfont": "c90a500aed2d3a83ff750b5dbf160756b7574108",
+        "GagPanel_12.cpfont": "cf3655735030ad3a1e27c47be0debaefb4859520",
+        "GagPanel_13.cpfont": "1b815beb7a2081c6e20f1a492fef5c2d8347861b",
+        "GagPanel_14.cpfont": "cb5b7fc0f46b6cda39463a578376247ca6ee3de8",
+        "GagPanel_15.cpfont": "d34f59d6748518e2f41c30b851ba14db61f8a04c",
+        "GagPanel_16.cpfont": "7fb76324adc841a2250ee3966903d2a8f9b77715",
+        "GagPanel_17.cpfont": "e0a138ad28f4d0ee53df21bfee0f0269fc37b7eb",
+        "GagPanel_18.cpfont": "ccadf3629308f3aa801d601fe29fd826e9ab9aa6"
       }
     },
     "WPBasilisk": {
@@ -862,24 +862,24 @@
         "WPBestley_18.cpfont": "eac366de168e43fe7bfebb85b41faafefed3ee7d"
       }
     },
-    "Bezovka": {
-      "fingerprint": "52e5b90f5c042560cf52c276a78d287c7efc00b6910c48c5025f9ca1d2805d86",
+    "Elderberry": {
+      "fingerprint": "1737129609493ac8d0f74b98bbdee6eb32d7fe570892525aae917f23c0a71c79",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Bezovka_6.cpfont": "450890e446a90f3c37d24b1e4ee4dd6f0a52905f",
-        "Bezovka_7.cpfont": "a7b2cd215983f46e2f66259d386ac7c5f601c842",
-        "Bezovka_8.cpfont": "dfaf41c5d119c738c429b0a8f1dcf821e1c15cc8",
-        "Bezovka_9.cpfont": "156b8f0019e841f97080ded10b6c77949924a5e5",
-        "Bezovka_10.cpfont": "85975a581f62ae3f24808abe2a0f251c9e811ab3",
-        "Bezovka_11.cpfont": "71f1d39d55a16345cf2b530b8b203ef1e37f3091",
-        "Bezovka_12.cpfont": "030966b98270647b4ac93c5068c9452b6d48a6ed",
-        "Bezovka_13.cpfont": "e9b1cedf44c8ae8c5e9cb7452ebc54bf866168b2",
-        "Bezovka_14.cpfont": "c26e9d67e04e31e24e7ba521c9df49f373faa7ff",
-        "Bezovka_15.cpfont": "c42ecfa97ecb6fe4647a5aec00a8a6cb4a852ebb",
-        "Bezovka_16.cpfont": "21ef70eca589dff407b838eea6db6f7d2405264c",
-        "Bezovka_17.cpfont": "f309cec7161727a455efba8d360af352dc17f5f3",
-        "Bezovka_18.cpfont": "ea077b79c6063db115faffc8a569c0bb653e944e"
+        "Elderberry_6.cpfont": "450890e446a90f3c37d24b1e4ee4dd6f0a52905f",
+        "Elderberry_7.cpfont": "a7b2cd215983f46e2f66259d386ac7c5f601c842",
+        "Elderberry_8.cpfont": "dfaf41c5d119c738c429b0a8f1dcf821e1c15cc8",
+        "Elderberry_9.cpfont": "156b8f0019e841f97080ded10b6c77949924a5e5",
+        "Elderberry_10.cpfont": "85975a581f62ae3f24808abe2a0f251c9e811ab3",
+        "Elderberry_11.cpfont": "71f1d39d55a16345cf2b530b8b203ef1e37f3091",
+        "Elderberry_12.cpfont": "030966b98270647b4ac93c5068c9452b6d48a6ed",
+        "Elderberry_13.cpfont": "e9b1cedf44c8ae8c5e9cb7452ebc54bf866168b2",
+        "Elderberry_14.cpfont": "c26e9d67e04e31e24e7ba521c9df49f373faa7ff",
+        "Elderberry_15.cpfont": "c42ecfa97ecb6fe4647a5aec00a8a6cb4a852ebb",
+        "Elderberry_16.cpfont": "21ef70eca589dff407b838eea6db6f7d2405264c",
+        "Elderberry_17.cpfont": "f309cec7161727a455efba8d360af352dc17f5f3",
+        "Elderberry_18.cpfont": "ea077b79c6063db115faffc8a569c0bb653e944e"
       }
     },
     "WPBxtter": {
@@ -962,24 +962,24 @@
         "Brygada1918_18.cpfont": "909bcbbe0b6f952cb438deb1d4dfdb041b3436e0"
       }
     },
-    "CabinSketch": {
-      "fingerprint": "0c0021a7841f7e26b46c21f172ee83eb0c751539818c5139519552bd4ef953de",
+    "Aframe": {
+      "fingerprint": "89840d1685f7c7085c6d9df14bd5092033b3aed4a73447c45eb9e6e991d02ec6",
       "status": "built",
       "group": "Interface",
       "output": {
-        "CabinSketch_6.cpfont": "9cc868728cd001302c4e817654bbfe3c0ecc94b0",
-        "CabinSketch_7.cpfont": "38ffa0c3acf666a1ec7d1ddfa86aebfab5e7a6ed",
-        "CabinSketch_8.cpfont": "a5e9701299ec3627a13df93dddefdb5e462575ef",
-        "CabinSketch_9.cpfont": "dcedc308ed80ea465433ae35bfe24eaa7dc22cbe",
-        "CabinSketch_10.cpfont": "e01dcce85c38e461d14e719a7e0b91446ef3aad0",
-        "CabinSketch_11.cpfont": "183d707869a8065465a55fffda387097d8169dde",
-        "CabinSketch_12.cpfont": "bff4e04e0428cf909204356cc501e4464bbc2fea",
-        "CabinSketch_13.cpfont": "afba5eba29348ea391b33f416af2c4f71b53d22c",
-        "CabinSketch_14.cpfont": "a3f05beee8dd0f1422d34d6b533c45a789d4a0d1",
-        "CabinSketch_15.cpfont": "676d1caec83a7a04f83c228401bc9113b8e27e36",
-        "CabinSketch_16.cpfont": "ed560cff1d4cc291a922727f12a3387b81748928",
-        "CabinSketch_17.cpfont": "d2db3a8f4964d99b8aa6607d1c0d2fe64647b08a",
-        "CabinSketch_18.cpfont": "e1661dae538c41adc173fbba5033098f3f6256a3"
+        "Aframe_6.cpfont": "9cc868728cd001302c4e817654bbfe3c0ecc94b0",
+        "Aframe_7.cpfont": "38ffa0c3acf666a1ec7d1ddfa86aebfab5e7a6ed",
+        "Aframe_8.cpfont": "a5e9701299ec3627a13df93dddefdb5e462575ef",
+        "Aframe_9.cpfont": "dcedc308ed80ea465433ae35bfe24eaa7dc22cbe",
+        "Aframe_10.cpfont": "e01dcce85c38e461d14e719a7e0b91446ef3aad0",
+        "Aframe_11.cpfont": "183d707869a8065465a55fffda387097d8169dde",
+        "Aframe_12.cpfont": "bff4e04e0428cf909204356cc501e4464bbc2fea",
+        "Aframe_13.cpfont": "afba5eba29348ea391b33f416af2c4f71b53d22c",
+        "Aframe_14.cpfont": "a3f05beee8dd0f1422d34d6b533c45a789d4a0d1",
+        "Aframe_15.cpfont": "676d1caec83a7a04f83c228401bc9113b8e27e36",
+        "Aframe_16.cpfont": "ed560cff1d4cc291a922727f12a3387b81748928",
+        "Aframe_17.cpfont": "d2db3a8f4964d99b8aa6607d1c0d2fe64647b08a",
+        "Aframe_18.cpfont": "e1661dae538c41adc173fbba5033098f3f6256a3"
       }
     },
     "Cabin": {
@@ -1102,24 +1102,24 @@
         "ChakraPetch_18.cpfont": "f5b2b8b79682e822f88fbe69430507baa29fdfaf"
       }
     },
-    "Charis": {
-      "fingerprint": "4f738f523da14cae210786e723d25a37bc864244083f384a90b073704059451f",
+    "Gratia": {
+      "fingerprint": "8e7af4799b7d2c2ab031e3ecc0268d5d79ed4e55705ff562b5851d90efb3a6cd",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Charis_6.cpfont": "270fb68becbd85a637c081f424b20010aabb04fd",
-        "Charis_7.cpfont": "6ba718e2ad4f1b0c7548a50665e27aab996f3540",
-        "Charis_8.cpfont": "fad84c0e8d3b082c2de561415f7cd95f0ea7aff3",
-        "Charis_9.cpfont": "09d7128a0e40684dc1d664cb821afa885cdcb646",
-        "Charis_10.cpfont": "4a4e369ce2d981460172b325a0b40901ff76bd0b",
-        "Charis_11.cpfont": "b076bef24c3cc27b89ed1bd7b4f54959bf560126",
-        "Charis_12.cpfont": "33362d2df4b032d0ecb8c50682c8eef67c0b6429",
-        "Charis_13.cpfont": "b850719dc0048198acc5e1085d72462bb4319ffd",
-        "Charis_14.cpfont": "fafecc6b45125c88555afe3166c39b41faadf396",
-        "Charis_15.cpfont": "ec1e004d69d6db5f0f5d70666f5071bced92f5a3",
-        "Charis_16.cpfont": "7f8e6b864ee3a93ad87f5e58277699b72f5d94e2",
-        "Charis_17.cpfont": "f60636669f467576cd60c0071741b63a59bb710a",
-        "Charis_18.cpfont": "24ba23de1934c471761215d59831aea86932fb58"
+        "Gratia_6.cpfont": "270fb68becbd85a637c081f424b20010aabb04fd",
+        "Gratia_7.cpfont": "6ba718e2ad4f1b0c7548a50665e27aab996f3540",
+        "Gratia_8.cpfont": "fad84c0e8d3b082c2de561415f7cd95f0ea7aff3",
+        "Gratia_9.cpfont": "09d7128a0e40684dc1d664cb821afa885cdcb646",
+        "Gratia_10.cpfont": "4a4e369ce2d981460172b325a0b40901ff76bd0b",
+        "Gratia_11.cpfont": "b076bef24c3cc27b89ed1bd7b4f54959bf560126",
+        "Gratia_12.cpfont": "33362d2df4b032d0ecb8c50682c8eef67c0b6429",
+        "Gratia_13.cpfont": "b850719dc0048198acc5e1085d72462bb4319ffd",
+        "Gratia_14.cpfont": "fafecc6b45125c88555afe3166c39b41faadf396",
+        "Gratia_15.cpfont": "ec1e004d69d6db5f0f5d70666f5071bced92f5a3",
+        "Gratia_16.cpfont": "7f8e6b864ee3a93ad87f5e58277699b72f5d94e2",
+        "Gratia_17.cpfont": "f60636669f467576cd60c0071741b63a59bb710a",
+        "Gratia_18.cpfont": "24ba23de1934c471761215d59831aea86932fb58"
       }
     },
     "WPRedDye": {
@@ -1142,24 +1142,24 @@
         "WPRedDye_18.cpfont": "6edfac2d9434b7d94f1471f974e184442f6420d4"
       }
     },
-    "Cochineal": {
-      "fingerprint": "f9e7fc212437bd9c9920735077d469304fc6c7ab7a59e5a04fcecf523f2b1fcf",
+    "Kermes": {
+      "fingerprint": "a9286442d60dbd1768fe9dd04c15d3c49fbda287a8da81abbe7303c1b911faba",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Cochineal_6.cpfont": "cff8c25e26431a4cd119d14c37487db4e1ce3304",
-        "Cochineal_7.cpfont": "ff1e98328f4455e0af4339e46b83101b54e42037",
-        "Cochineal_8.cpfont": "1386ad347c6b06c172b4f74035571acbcf7618b3",
-        "Cochineal_9.cpfont": "692436c057f71474aa5882fd515b80959b765227",
-        "Cochineal_10.cpfont": "446686cab8e94624b37333548bdca0350638994e",
-        "Cochineal_11.cpfont": "b2def7d97071f9dcc846e86ac7368aac7b85c092",
-        "Cochineal_12.cpfont": "9a80b29ff15824231665d7f1b7fac9cc8732e1d9",
-        "Cochineal_13.cpfont": "e53f874bb3a13c31def983a6608b660863d99b6b",
-        "Cochineal_14.cpfont": "ec923df37bd636eb43fadad48929f104c5cb624e",
-        "Cochineal_15.cpfont": "3acbfb5b49822b59919e82f163c7d35c052c1bed",
-        "Cochineal_16.cpfont": "126f3286eaa809e4728b5932bbeefc52691e0667",
-        "Cochineal_17.cpfont": "c5bcc5bd57443554f06813fd3f63f2df3d1a5fa0",
-        "Cochineal_18.cpfont": "ce9fc2e5a85f5d005e7512035657b976c5efbc1a"
+        "Kermes_6.cpfont": "cff8c25e26431a4cd119d14c37487db4e1ce3304",
+        "Kermes_7.cpfont": "ff1e98328f4455e0af4339e46b83101b54e42037",
+        "Kermes_8.cpfont": "1386ad347c6b06c172b4f74035571acbcf7618b3",
+        "Kermes_9.cpfont": "692436c057f71474aa5882fd515b80959b765227",
+        "Kermes_10.cpfont": "446686cab8e94624b37333548bdca0350638994e",
+        "Kermes_11.cpfont": "b2def7d97071f9dcc846e86ac7368aac7b85c092",
+        "Kermes_12.cpfont": "9a80b29ff15824231665d7f1b7fac9cc8732e1d9",
+        "Kermes_13.cpfont": "e53f874bb3a13c31def983a6608b660863d99b6b",
+        "Kermes_14.cpfont": "ec923df37bd636eb43fadad48929f104c5cb624e",
+        "Kermes_15.cpfont": "3acbfb5b49822b59919e82f163c7d35c052c1bed",
+        "Kermes_16.cpfont": "126f3286eaa809e4728b5932bbeefc52691e0667",
+        "Kermes_17.cpfont": "c5bcc5bd57443554f06813fd3f63f2df3d1a5fa0",
+        "Kermes_18.cpfont": "ce9fc2e5a85f5d005e7512035657b976c5efbc1a"
       }
     },
     "WPCoherent": {
@@ -1262,24 +1262,24 @@
         "WPCommitted_18.cpfont": "59c73a2dc41c7ee737caf85404dfef9c1d84895b"
       }
     },
-    "CooperHewitt": {
-      "fingerprint": "520ad9731265fdd82ee7013852bfc656388c1d5240450dbbad0151d66c0e92d1",
+    "East91": {
+      "fingerprint": "d797a28ed822bc92e099c7bb9b2fb70e0c684cf34a658d5005b1bdf1ee06cfdb",
       "status": "built",
       "group": "Reading",
       "output": {
-        "CooperHewitt_6.cpfont": "7f9dcb8d09581183e941fcfb3bb211e8d1830de6",
-        "CooperHewitt_7.cpfont": "abbc7d6e40b5e9a7c1564ec882b0842433f9818e",
-        "CooperHewitt_8.cpfont": "e682ede0275d809e636d8d8d4191a0a3d8081f2f",
-        "CooperHewitt_9.cpfont": "f7da4251feba8bc0546c280bfb1394c7cb6e267e",
-        "CooperHewitt_10.cpfont": "5f58cd6925d75c5a47b92c14103a8961c1a63c1e",
-        "CooperHewitt_11.cpfont": "6b6f15fb73c3d5a378005ab78ad5aeea7b8d153b",
-        "CooperHewitt_12.cpfont": "de57377c1a52420395ff045ad01c8fa23e8fcb0d",
-        "CooperHewitt_13.cpfont": "d9da1dbce5402c459641781b45db6cfce71cccfa",
-        "CooperHewitt_14.cpfont": "2aeb8c588a341dc34452e1e342f68f93667c116e",
-        "CooperHewitt_15.cpfont": "34c89656645f180743e5ff372534ff364e2e556e",
-        "CooperHewitt_16.cpfont": "f2dc2e0a032641b7ced6578f8f4b6431cd098933",
-        "CooperHewitt_17.cpfont": "35a1bc67a7cae0fa93180c372e799db98764a678",
-        "CooperHewitt_18.cpfont": "a28a2b3eaaa46cb508edbd9f683820571781b583"
+        "East91_6.cpfont": "7f9dcb8d09581183e941fcfb3bb211e8d1830de6",
+        "East91_7.cpfont": "abbc7d6e40b5e9a7c1564ec882b0842433f9818e",
+        "East91_8.cpfont": "e682ede0275d809e636d8d8d4191a0a3d8081f2f",
+        "East91_9.cpfont": "f7da4251feba8bc0546c280bfb1394c7cb6e267e",
+        "East91_10.cpfont": "5f58cd6925d75c5a47b92c14103a8961c1a63c1e",
+        "East91_11.cpfont": "6b6f15fb73c3d5a378005ab78ad5aeea7b8d153b",
+        "East91_12.cpfont": "de57377c1a52420395ff045ad01c8fa23e8fcb0d",
+        "East91_13.cpfont": "d9da1dbce5402c459641781b45db6cfce71cccfa",
+        "East91_14.cpfont": "2aeb8c588a341dc34452e1e342f68f93667c116e",
+        "East91_15.cpfont": "34c89656645f180743e5ff372534ff364e2e556e",
+        "East91_16.cpfont": "f2dc2e0a032641b7ced6578f8f4b6431cd098933",
+        "East91_17.cpfont": "35a1bc67a7cae0fa93180c372e799db98764a678",
+        "East91_18.cpfont": "a28a2b3eaaa46cb508edbd9f683820571781b583"
       }
     },
     "WPPrimeTime": {
@@ -1842,24 +1842,24 @@
         "FiraSans_18.cpfont": "ecaa28403cc413c8c92ec8a089d2890ea5587f85"
       }
     },
-    "Flamenco": {
-      "fingerprint": "ef070cdfe4dfa02f428350224c3c4437ea1810b9527bf6699cb6dc008df051a2",
+    "Taranto": {
+      "fingerprint": "289647b9489d3d6ab5962c4a55efc6b69a17e49b3cda0ceefbf624774f6f7296",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Flamenco_6.cpfont": "5bad39b0921fb4a3534641fcbf05bd50e56d9b46",
-        "Flamenco_7.cpfont": "8ce7fd40788c48c7bedce083cb3732f79ea2c2f0",
-        "Flamenco_8.cpfont": "8e1ea9851e7f9b57c630223b879cb4e14bd82b7e",
-        "Flamenco_9.cpfont": "1ab2338dc5e6114116dc3be730f32622c8a630e7",
-        "Flamenco_10.cpfont": "8e34c19c449f38a7fdbf2ec9541e1bbac065023e",
-        "Flamenco_11.cpfont": "170a0401336dd85366fda6842593de91b999874d",
-        "Flamenco_12.cpfont": "5cb4e1522adbc81305fa831582eeaf44e38e3fa3",
-        "Flamenco_13.cpfont": "66000cf34b30f6e041bf53eb79584372a2e06ce9",
-        "Flamenco_14.cpfont": "ba5a6a578300fa6235435432ef119a0a22d9fbdb",
-        "Flamenco_15.cpfont": "de4b63976ed1566e66ebff68ead217e796b219b3",
-        "Flamenco_16.cpfont": "b7deb7313ac16ade033aca84b10c2c8e5c7de8b2",
-        "Flamenco_17.cpfont": "fd7772f78427e657bc14c9eb41fff7ee286c66f0",
-        "Flamenco_18.cpfont": "87b64a7e017ad744c788bb7ee8d4ea92c16bf673"
+        "Taranto_6.cpfont": "5bad39b0921fb4a3534641fcbf05bd50e56d9b46",
+        "Taranto_7.cpfont": "8ce7fd40788c48c7bedce083cb3732f79ea2c2f0",
+        "Taranto_8.cpfont": "8e1ea9851e7f9b57c630223b879cb4e14bd82b7e",
+        "Taranto_9.cpfont": "1ab2338dc5e6114116dc3be730f32622c8a630e7",
+        "Taranto_10.cpfont": "8e34c19c449f38a7fdbf2ec9541e1bbac065023e",
+        "Taranto_11.cpfont": "170a0401336dd85366fda6842593de91b999874d",
+        "Taranto_12.cpfont": "5cb4e1522adbc81305fa831582eeaf44e38e3fa3",
+        "Taranto_13.cpfont": "66000cf34b30f6e041bf53eb79584372a2e06ce9",
+        "Taranto_14.cpfont": "ba5a6a578300fa6235435432ef119a0a22d9fbdb",
+        "Taranto_15.cpfont": "de4b63976ed1566e66ebff68ead217e796b219b3",
+        "Taranto_16.cpfont": "b7deb7313ac16ade033aca84b10c2c8e5c7de8b2",
+        "Taranto_17.cpfont": "fd7772f78427e657bc14c9eb41fff7ee286c66f0",
+        "Taranto_18.cpfont": "87b64a7e017ad744c788bb7ee8d4ea92c16bf673"
       }
     },
     "WPOrElse": {
@@ -2062,44 +2062,44 @@
         "WPLucretia_18.cpfont": "f00490e4c9d8524a28ea5af96e5758cb779a896e"
       }
     },
-    "GentiumBook": {
-      "fingerprint": "aead3be017aa42a0a7a2728efe08f076177f6aebf84bd8a13d37cf2e94fec856",
+    "LatiumText": {
+      "fingerprint": "21c983b263f63bb40b14aeffcc071c4f1c693efa30adb8e73bc5aa671a36be96",
       "status": "built",
       "group": "Reading",
       "output": {
-        "GentiumBook_6.cpfont": "c9fb953276a27bfe6b37597766f0910031f5bc0f",
-        "GentiumBook_7.cpfont": "505810ccb2a08a0ec1d45346ed57d2d5e764d70c",
-        "GentiumBook_8.cpfont": "c6ded3092caef57174adc26fe52a72be9fa3447b",
-        "GentiumBook_9.cpfont": "245c024ddcfb1f801ae27436533d24d4dd519eb7",
-        "GentiumBook_10.cpfont": "22f18debd8db44f1e004ecb4ebcc88c591fb8c50",
-        "GentiumBook_11.cpfont": "e923c678503a4894edbb51f3afdac8e18c2515c6",
-        "GentiumBook_12.cpfont": "01a9777d087d64d4d91463faf806755c2e9aef74",
-        "GentiumBook_13.cpfont": "aa5afc69ce3cbc87cfba922a48e161a2ed797cae",
-        "GentiumBook_14.cpfont": "ce6f8ca2cdfc453990d0c338184d06c07245f0d7",
-        "GentiumBook_15.cpfont": "a16729fdab7229671b738ef7accd26c9d269d492",
-        "GentiumBook_16.cpfont": "da5d4429b80f0a5c6e02ebc91f21d6629d753c29",
-        "GentiumBook_17.cpfont": "83a47564564eea2422f6c89d68dc1d908be50e6d",
-        "GentiumBook_18.cpfont": "bea4516c12e4dfe029c4717654665697ee53579d"
+        "LatiumText_6.cpfont": "8c4af458a1ca8c7f09f9715c40d2c714ae87ae8e",
+        "LatiumText_7.cpfont": "9fe746a8260c08a7ced88949482fe9f0a53068fa",
+        "LatiumText_8.cpfont": "a5fc8b1eeb33072964f336c984731953be7ae0d7",
+        "LatiumText_9.cpfont": "3dfc9349b3b54ca6f928ff1455e36426285c0e72",
+        "LatiumText_10.cpfont": "9b5ae2664bc7fed2c1ced21cf0a432478858e8b8",
+        "LatiumText_11.cpfont": "7975fb040bccdc90274cbad7dbfc7cb67d73ee62",
+        "LatiumText_12.cpfont": "e0533acb7801628491179b1234f2d44a44dfd0cb",
+        "LatiumText_13.cpfont": "e9213887b0492cff198e84442ee916bf1232a639",
+        "LatiumText_14.cpfont": "98f0e941c89c8efb5578e07b991c03e1fb6b53e7",
+        "LatiumText_15.cpfont": "9d85de6a0c297c07c7531fe2703c45e17b5c5a7c",
+        "LatiumText_16.cpfont": "7215f3890234ffe92d83840739cc15c6d5889011",
+        "LatiumText_17.cpfont": "b41c87976b2bdcea7b4a34e5697857110543ab18",
+        "LatiumText_18.cpfont": "2f636ad364b22c5da98153660b67a5dd61b50b38"
       }
     },
-    "Gentium": {
-      "fingerprint": "c25abc6ad1407203b95d420323991fd5ac40a1570070013576b0b7d3a0c02291",
+    "Latium": {
+      "fingerprint": "6245cd303b9a32f68eb293e8b17682152c22a15d4c1298c157cbaf6f0f8dd790",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Gentium_6.cpfont": "7be80dccb2c4bfc23e40b685b4274bc49cf8070e",
-        "Gentium_7.cpfont": "a74bc351d3f40821aac0b00c410b6c1d6901f1f4",
-        "Gentium_8.cpfont": "3972861d71c3857868db24caf04b4a2d59eb1e7b",
-        "Gentium_9.cpfont": "25337adf35f9c3b974e81f74c058564c388047ad",
-        "Gentium_10.cpfont": "426d1c79408d5c91eead5b91ab336a2f9c2972f3",
-        "Gentium_11.cpfont": "84c354acba7bbf6116a3931ebfc1baa77efad834",
-        "Gentium_12.cpfont": "f1124586268e2360ae8bc9b43e6d4157ba607c05",
-        "Gentium_13.cpfont": "f8c30c940306ec087fcb74c51b5a69bee1621699",
-        "Gentium_14.cpfont": "134deca9d2c56eebbf0a319ce5d4ada60a7f6c24",
-        "Gentium_15.cpfont": "ecbbb46c32734a06a6d68270e1b3b680baa96521",
-        "Gentium_16.cpfont": "36a0c6bc59558e30c545d3da129753326bd891f6",
-        "Gentium_17.cpfont": "6695d3bcf2de9b87e041468e1c35d788fbad5dec",
-        "Gentium_18.cpfont": "eaa7baf9a0d646732d993616f7387e19dc512b3c"
+        "Latium_6.cpfont": "7be80dccb2c4bfc23e40b685b4274bc49cf8070e",
+        "Latium_7.cpfont": "a74bc351d3f40821aac0b00c410b6c1d6901f1f4",
+        "Latium_8.cpfont": "3972861d71c3857868db24caf04b4a2d59eb1e7b",
+        "Latium_9.cpfont": "25337adf35f9c3b974e81f74c058564c388047ad",
+        "Latium_10.cpfont": "426d1c79408d5c91eead5b91ab336a2f9c2972f3",
+        "Latium_11.cpfont": "84c354acba7bbf6116a3931ebfc1baa77efad834",
+        "Latium_12.cpfont": "f1124586268e2360ae8bc9b43e6d4157ba607c05",
+        "Latium_13.cpfont": "f8c30c940306ec087fcb74c51b5a69bee1621699",
+        "Latium_14.cpfont": "134deca9d2c56eebbf0a319ce5d4ada60a7f6c24",
+        "Latium_15.cpfont": "ecbbb46c32734a06a6d68270e1b3b680baa96521",
+        "Latium_16.cpfont": "36a0c6bc59558e30c545d3da129753326bd891f6",
+        "Latium_17.cpfont": "6695d3bcf2de9b87e041468e1c35d788fbad5dec",
+        "Latium_18.cpfont": "eaa7baf9a0d646732d993616f7387e19dc512b3c"
       }
     },
     "WPGeometry": {
@@ -2243,7 +2243,7 @@
       }
     },
     "GoogleSans": {
-      "fingerprint": "77715ebadd7b89278b05e2a80d167676c06efd12d7f07ba106d42287442cc8d0",
+      "fingerprint": "ffb6cbcd300ed9fdd5ffe1fafddff394fc62ab362a9ef1447338e40ccf89dad5",
       "status": "built",
       "group": "Reading",
       "output": {
@@ -2722,24 +2722,24 @@
         "WPPlaneBrains_18.cpfont": "36db54c976da6bbb5dca28e6fef405f84a119ff2"
       }
     },
-    "JosefinSans": {
-      "fingerprint": "9b14e3676060df465c9bf00757ac2ba56271ea5fc7d26879852d4ed084f7f227",
+    "LunaSans": {
+      "fingerprint": "7bd007cc7646dc3265116689f29694fbd0fd1328758f5138800981aec57382c0",
       "status": "built",
       "group": "Reading",
       "output": {
-        "JosefinSans_6.cpfont": "da65ca1572b3850529fa44093da9fd9e35220590",
-        "JosefinSans_7.cpfont": "f8a84f7d25f859cbdf686afbd9db8416aa35ef08",
-        "JosefinSans_8.cpfont": "6b0fdcd2b352067044b1ec7faab3d6f28bc0c857",
-        "JosefinSans_9.cpfont": "986e2ab9cfe34012354630c8fb7cb9b3400d08c7",
-        "JosefinSans_10.cpfont": "7a94c9620268ddf9cc4015a8a1c129aac172e4a6",
-        "JosefinSans_11.cpfont": "af5cfa26b6672075d98cdfbfdfd7f772b17c8979",
-        "JosefinSans_12.cpfont": "0a4dcb7d64e56b8176f63ef6190fd066cfa29ff0",
-        "JosefinSans_13.cpfont": "052b76886f12bc3f6fe76351e827e3d87274b773",
-        "JosefinSans_14.cpfont": "587fc9b4fc7803bd8934ae59a566b96c8ec5528e",
-        "JosefinSans_15.cpfont": "6a9ac54d49b4a5fd0a8d653c5462ac73826d762b",
-        "JosefinSans_16.cpfont": "4a514468318df5732df9e61b9724d2619d36deaf",
-        "JosefinSans_17.cpfont": "588921b9f52e89ef86cf1f4cd65970a4b848068e",
-        "JosefinSans_18.cpfont": "937007ccb55992e9418484bbdcd5664eba6918f7"
+        "LunaSans_6.cpfont": "da65ca1572b3850529fa44093da9fd9e35220590",
+        "LunaSans_7.cpfont": "f8a84f7d25f859cbdf686afbd9db8416aa35ef08",
+        "LunaSans_8.cpfont": "6b0fdcd2b352067044b1ec7faab3d6f28bc0c857",
+        "LunaSans_9.cpfont": "986e2ab9cfe34012354630c8fb7cb9b3400d08c7",
+        "LunaSans_10.cpfont": "7a94c9620268ddf9cc4015a8a1c129aac172e4a6",
+        "LunaSans_11.cpfont": "af5cfa26b6672075d98cdfbfdfd7f772b17c8979",
+        "LunaSans_12.cpfont": "0a4dcb7d64e56b8176f63ef6190fd066cfa29ff0",
+        "LunaSans_13.cpfont": "052b76886f12bc3f6fe76351e827e3d87274b773",
+        "LunaSans_14.cpfont": "587fc9b4fc7803bd8934ae59a566b96c8ec5528e",
+        "LunaSans_15.cpfont": "6a9ac54d49b4a5fd0a8d653c5462ac73826d762b",
+        "LunaSans_16.cpfont": "4a514468318df5732df9e61b9724d2619d36deaf",
+        "LunaSans_17.cpfont": "588921b9f52e89ef86cf1f4cd65970a4b848068e",
+        "LunaSans_18.cpfont": "937007ccb55992e9418484bbdcd5664eba6918f7"
       }
     },
     "WPJasper": {
@@ -3002,28 +3002,28 @@
         "WPCrayon_18.cpfont": "27b0fe3c36ee68a62b446bc57ac9b2782b51e27c"
       }
     },
-    "Kurland": {
-      "fingerprint": "bf6f8c4b6423b94d8231bf9a5a9ac8574984234280ae9101be6bb08f1ca909d1",
+    "Daugava": {
+      "fingerprint": "e42507d8422920d5ca30ee39a45db13a8ae380b026cc5244404cfccfceaf5228",
       "status": "built",
       "group": "Script",
       "output": {
-        "Kurland_6.cpfont": "8f7719238aa2c8fb11d2565d8bc9440300da97cd",
-        "Kurland_7.cpfont": "84d9a0a4cb1f34095f3e07a78b3d11ff7e546fe3",
-        "Kurland_8.cpfont": "b088d83f1a8f1303fcdba0d721508419e4233897",
-        "Kurland_9.cpfont": "a0727d9f48e84155ac2727af6a9aa9637bf73d26",
-        "Kurland_10.cpfont": "c14f8b31c2871e8a6f85c3527abd417c09d221e8",
-        "Kurland_11.cpfont": "940034fa5d4992042a428e0f8107e7a337695a78",
-        "Kurland_12.cpfont": "9139e8c1e320dd69f2b4bff764d28aff1dc1f18c",
-        "Kurland_13.cpfont": "31d5583c2d5eb8dcd97e788f1bb013626150dd6f",
-        "Kurland_14.cpfont": "b923ce34534cf8a3de4df6d5010eecd38e3f2873",
-        "Kurland_15.cpfont": "5571eba8cb09784c17b3780e3021a7d52866caa4",
-        "Kurland_16.cpfont": "7d95040e168be9d5fea7a8b7bac2f7491b4e1e0d",
-        "Kurland_17.cpfont": "bc49f10a2d09fc7b3eebe69a04b5532963d04e1c",
-        "Kurland_18.cpfont": "8340a820da44dbe6c29e3611e546b8a83f143305"
+        "Daugava_6.cpfont": "8f7719238aa2c8fb11d2565d8bc9440300da97cd",
+        "Daugava_7.cpfont": "84d9a0a4cb1f34095f3e07a78b3d11ff7e546fe3",
+        "Daugava_8.cpfont": "b088d83f1a8f1303fcdba0d721508419e4233897",
+        "Daugava_9.cpfont": "a0727d9f48e84155ac2727af6a9aa9637bf73d26",
+        "Daugava_10.cpfont": "c14f8b31c2871e8a6f85c3527abd417c09d221e8",
+        "Daugava_11.cpfont": "940034fa5d4992042a428e0f8107e7a337695a78",
+        "Daugava_12.cpfont": "9139e8c1e320dd69f2b4bff764d28aff1dc1f18c",
+        "Daugava_13.cpfont": "31d5583c2d5eb8dcd97e788f1bb013626150dd6f",
+        "Daugava_14.cpfont": "b923ce34534cf8a3de4df6d5010eecd38e3f2873",
+        "Daugava_15.cpfont": "5571eba8cb09784c17b3780e3021a7d52866caa4",
+        "Daugava_16.cpfont": "7d95040e168be9d5fea7a8b7bac2f7491b4e1e0d",
+        "Daugava_17.cpfont": "bc49f10a2d09fc7b3eebe69a04b5532963d04e1c",
+        "Daugava_18.cpfont": "8340a820da44dbe6c29e3611e546b8a83f143305"
       }
     },
     "LINESeedJP": {
-      "fingerprint": "bc4ee37062fc03cc0ad6ad7b3afd85899ecca5705707715750ffdf7428fe06dc",
+      "fingerprint": "eed468b23ec31c5089fdd99cbebbad0e1594d14f645b28b86aeb0029a7513308",
       "status": "built",
       "group": "Reading",
       "output": {
@@ -3142,24 +3142,24 @@
         "WPDominos_18.cpfont": "32eae35d618a57dde64eedcaa5758159c3aba055"
       }
     },
-    "Lato": {
-      "fingerprint": "3da073ff9d79a4d1bf41795bfed5a3e22861ee216ca8674f2d3c75efc440499e",
+    "Estio": {
+      "fingerprint": "1a7355b697319d4a8eb5d5a85c95363bf2896342a26cf6bb0dbbd9036c25d04f",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Lato_6.cpfont": "468888665fbfccf69513175f1396ee894884adba",
-        "Lato_7.cpfont": "289149672c30ed539f997f4d10a1f8aadf8ef1af",
-        "Lato_8.cpfont": "b7f99314df1e7b17030141c7683b2b9a9d74949f",
-        "Lato_9.cpfont": "835f5a4d4d66e6f61e5594b7a463b319293d9948",
-        "Lato_10.cpfont": "61e641e47ef01ac69acc8ee9df5cb8a6fec5c31c",
-        "Lato_11.cpfont": "7a3926b17e418307c1aa7574de6ef86af2cf55cc",
-        "Lato_12.cpfont": "482bc6a6da5097d148a04451e8fc2b2bdada8c02",
-        "Lato_13.cpfont": "43c8aeda01bde219a1349b58d805c8301a1ce2b7",
-        "Lato_14.cpfont": "b2d1d29100fe74fc61751e339481a407c4860cfc",
-        "Lato_15.cpfont": "559d76cd1f60f26557120d8c15d5ae521f08904f",
-        "Lato_16.cpfont": "57ca9d9b26d10b173683ed7c9d9fcc3246e2a2fa",
-        "Lato_17.cpfont": "c7a431d592ef0c807fd6c2cd0e3adcffcd76d3ea",
-        "Lato_18.cpfont": "08c13f98b7acb7cd0147537ea8159ff9772b64b1"
+        "Estio_6.cpfont": "468888665fbfccf69513175f1396ee894884adba",
+        "Estio_7.cpfont": "289149672c30ed539f997f4d10a1f8aadf8ef1af",
+        "Estio_8.cpfont": "b7f99314df1e7b17030141c7683b2b9a9d74949f",
+        "Estio_9.cpfont": "835f5a4d4d66e6f61e5594b7a463b319293d9948",
+        "Estio_10.cpfont": "61e641e47ef01ac69acc8ee9df5cb8a6fec5c31c",
+        "Estio_11.cpfont": "7a3926b17e418307c1aa7574de6ef86af2cf55cc",
+        "Estio_12.cpfont": "482bc6a6da5097d148a04451e8fc2b2bdada8c02",
+        "Estio_13.cpfont": "43c8aeda01bde219a1349b58d805c8301a1ce2b7",
+        "Estio_14.cpfont": "b2d1d29100fe74fc61751e339481a407c4860cfc",
+        "Estio_15.cpfont": "559d76cd1f60f26557120d8c15d5ae521f08904f",
+        "Estio_16.cpfont": "57ca9d9b26d10b173683ed7c9d9fcc3246e2a2fa",
+        "Estio_17.cpfont": "c7a431d592ef0c807fd6c2cd0e3adcffcd76d3ea",
+        "Estio_18.cpfont": "08c13f98b7acb7cd0147537ea8159ff9772b64b1"
       }
     },
     "LeagueSpartan": {
@@ -3842,24 +3842,24 @@
         "WPNepogrimer_18.cpfont": "d21e855a4d65838d172320076d3bee3f898ab523"
       }
     },
-    "Neuton": {
-      "fingerprint": "b41c0ae8cc68d450c45b08cad670b1312ab7cd091ae1c3651314815356f8b9c0",
+    "Axiom": {
+      "fingerprint": "990ce27132e108bc4dd844b50894bb9abe8d192c47bac8253617413940b4e943",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Neuton_6.cpfont": "3078d85d4d3b928b323fa9dac1b58e623474d9b7",
-        "Neuton_7.cpfont": "cd3e8931c723e3d2c86de94b994be5586bd192b7",
-        "Neuton_8.cpfont": "491cbde2a4dde19fafbcbe24469c7f051567c7f4",
-        "Neuton_9.cpfont": "9bd83d284184688045dc404bb9a29282e6d7b71a",
-        "Neuton_10.cpfont": "57ff6f126c45d2ad0ad9a8d41020757c33c51984",
-        "Neuton_11.cpfont": "5b10b9685af7f3f6e3d2b0609633d925280f2734",
-        "Neuton_12.cpfont": "8dfdb3c76ff07c42424c1995978f73540f9ddd67",
-        "Neuton_13.cpfont": "890d71956a845f8d60b51c76ef84a7a52f29e768",
-        "Neuton_14.cpfont": "edf65ef0ef612ee8a84621a98b5a3fdf9474b257",
-        "Neuton_15.cpfont": "5b2566ffd59a8fd22b90ab69994c74a03db71916",
-        "Neuton_16.cpfont": "ed53775f46f236a85b35b963bac5059b3590ade0",
-        "Neuton_17.cpfont": "c4acb2ea5405983dfb0f63730552b15e4dda07ce",
-        "Neuton_18.cpfont": "529cb19a8a642e5f0fb4f12f1904612b5aaa63a3"
+        "Axiom_6.cpfont": "3078d85d4d3b928b323fa9dac1b58e623474d9b7",
+        "Axiom_7.cpfont": "cd3e8931c723e3d2c86de94b994be5586bd192b7",
+        "Axiom_8.cpfont": "491cbde2a4dde19fafbcbe24469c7f051567c7f4",
+        "Axiom_9.cpfont": "9bd83d284184688045dc404bb9a29282e6d7b71a",
+        "Axiom_10.cpfont": "57ff6f126c45d2ad0ad9a8d41020757c33c51984",
+        "Axiom_11.cpfont": "5b10b9685af7f3f6e3d2b0609633d925280f2734",
+        "Axiom_12.cpfont": "8dfdb3c76ff07c42424c1995978f73540f9ddd67",
+        "Axiom_13.cpfont": "890d71956a845f8d60b51c76ef84a7a52f29e768",
+        "Axiom_14.cpfont": "edf65ef0ef612ee8a84621a98b5a3fdf9474b257",
+        "Axiom_15.cpfont": "5b2566ffd59a8fd22b90ab69994c74a03db71916",
+        "Axiom_16.cpfont": "ed53775f46f236a85b35b963bac5059b3590ade0",
+        "Axiom_17.cpfont": "c4acb2ea5405983dfb0f63730552b15e4dda07ce",
+        "Axiom_18.cpfont": "529cb19a8a642e5f0fb4f12f1904612b5aaa63a3"
       }
     },
     "NeverMindHand": {
@@ -4562,24 +4562,24 @@
         "WPRadical_18.cpfont": "c324910a6a922264aa509c766f99cddf7e6e27ab"
       }
     },
-    "Raleway": {
-      "fingerprint": "7357c8b38277089b1d8628141e92192101828dc73fa748f50bf3259d82f22639",
+    "Boardwalk": {
+      "fingerprint": "2ec9bf2bb1a0eaa7449f815c02ff7ef606b2c7e575abce9684ff09e29d1821af",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Raleway_6.cpfont": "13b0f774bd9df5077f682b8ff156fd8939919a05",
-        "Raleway_7.cpfont": "e2930f10677a74cc7ae145cc1dea913bea65e6a1",
-        "Raleway_8.cpfont": "e23a4b7e08a8f4622e1ef54c4cacdc5e7070ce2f",
-        "Raleway_9.cpfont": "9e5601e3911b475e6e965d5786c37bc39e51f645",
-        "Raleway_10.cpfont": "6b8de59a72b1c2bf833ede8439e003448eb8f1b9",
-        "Raleway_11.cpfont": "8dc717110af0920721bb953eae6a0886bae7b147",
-        "Raleway_12.cpfont": "ecbaa5534ddf096944bdd9d695f36227cce14194",
-        "Raleway_13.cpfont": "b766b3694cad0bec24db73bfc09175aab88e32bc",
-        "Raleway_14.cpfont": "2d75c650f6f9697b5394ce7fad05445ca53bf7e5",
-        "Raleway_15.cpfont": "509bbc4792bedb02f9138c0faf6cbd34a830c813",
-        "Raleway_16.cpfont": "00340bf79af5557588f243641dad9d0662974789",
-        "Raleway_17.cpfont": "7a7fe7df641b061a861577136d8efdaa6948683f",
-        "Raleway_18.cpfont": "df1ff8e0fc7c595dff529346102c4326aee0ce6b"
+        "Boardwalk_6.cpfont": "13b0f774bd9df5077f682b8ff156fd8939919a05",
+        "Boardwalk_7.cpfont": "e2930f10677a74cc7ae145cc1dea913bea65e6a1",
+        "Boardwalk_8.cpfont": "e23a4b7e08a8f4622e1ef54c4cacdc5e7070ce2f",
+        "Boardwalk_9.cpfont": "9e5601e3911b475e6e965d5786c37bc39e51f645",
+        "Boardwalk_10.cpfont": "6b8de59a72b1c2bf833ede8439e003448eb8f1b9",
+        "Boardwalk_11.cpfont": "8dc717110af0920721bb953eae6a0886bae7b147",
+        "Boardwalk_12.cpfont": "ecbaa5534ddf096944bdd9d695f36227cce14194",
+        "Boardwalk_13.cpfont": "b766b3694cad0bec24db73bfc09175aab88e32bc",
+        "Boardwalk_14.cpfont": "2d75c650f6f9697b5394ce7fad05445ca53bf7e5",
+        "Boardwalk_15.cpfont": "509bbc4792bedb02f9138c0faf6cbd34a830c813",
+        "Boardwalk_16.cpfont": "00340bf79af5557588f243641dad9d0662974789",
+        "Boardwalk_17.cpfont": "7a7fe7df641b061a861577136d8efdaa6948683f",
+        "Boardwalk_18.cpfont": "df1ff8e0fc7c595dff529346102c4326aee0ce6b"
       }
     },
     "Readerly": {
@@ -4882,24 +4882,24 @@
         "WPGeekoMono_18.cpfont": "4be5ff85a67a0b1613622df4db11ad20a7776f68"
       }
     },
-    "Sanchez": {
-      "fingerprint": "78fe4834c97a7035afdfc866b3b133a186d87374d035ac21c96779638350440d",
+    "Ladrillo": {
+      "fingerprint": "ffd178835564c7c7fc1e36f9cae9d945d9184d57417fa136e9ff21388c46f6f4",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Sanchez_6.cpfont": "8b0ecd3e4736779e31b8cd1ba05708e1f9d1cdfd",
-        "Sanchez_7.cpfont": "5f89dde6d136a802b8ba7b5a01b9be6277a550f9",
-        "Sanchez_8.cpfont": "0df757289821c2acd33c536622249e5baaa75d6c",
-        "Sanchez_9.cpfont": "1b71b7cfe064587da14a183a3341194797649aa7",
-        "Sanchez_10.cpfont": "8649f364a7651474c14e916376cfcbedbdc9483d",
-        "Sanchez_11.cpfont": "54cc6dbf61be702d9bb77b3337e68c0fa94ae00d",
-        "Sanchez_12.cpfont": "ca32bc4d6d739bdfbb6aed529ebe7f049de55450",
-        "Sanchez_13.cpfont": "b885887b8838887edfd34acc193f19819ebd96d8",
-        "Sanchez_14.cpfont": "ca11d44dcd9e393a9a2fda2231e469ec92904eff",
-        "Sanchez_15.cpfont": "b4e4db4c37299a9249965bc80f6c0f976300cec7",
-        "Sanchez_16.cpfont": "d2546e5b486f7e84f08a0333c1fc704dd84e59ec",
-        "Sanchez_17.cpfont": "2b61e7265076127e334f0576957d6735e4da4848",
-        "Sanchez_18.cpfont": "51e93333261d222f0780b650fa47b8f35dea5710"
+        "Ladrillo_6.cpfont": "8b0ecd3e4736779e31b8cd1ba05708e1f9d1cdfd",
+        "Ladrillo_7.cpfont": "5f89dde6d136a802b8ba7b5a01b9be6277a550f9",
+        "Ladrillo_8.cpfont": "0df757289821c2acd33c536622249e5baaa75d6c",
+        "Ladrillo_9.cpfont": "1b71b7cfe064587da14a183a3341194797649aa7",
+        "Ladrillo_10.cpfont": "8649f364a7651474c14e916376cfcbedbdc9483d",
+        "Ladrillo_11.cpfont": "54cc6dbf61be702d9bb77b3337e68c0fa94ae00d",
+        "Ladrillo_12.cpfont": "ca32bc4d6d739bdfbb6aed529ebe7f049de55450",
+        "Ladrillo_13.cpfont": "b885887b8838887edfd34acc193f19819ebd96d8",
+        "Ladrillo_14.cpfont": "ca11d44dcd9e393a9a2fda2231e469ec92904eff",
+        "Ladrillo_15.cpfont": "b4e4db4c37299a9249965bc80f6c0f976300cec7",
+        "Ladrillo_16.cpfont": "d2546e5b486f7e84f08a0333c1fc704dd84e59ec",
+        "Ladrillo_17.cpfont": "2b61e7265076127e334f0576957d6735e4da4848",
+        "Ladrillo_18.cpfont": "51e93333261d222f0780b650fa47b8f35dea5710"
       }
     },
     "WPZenith": {
@@ -5042,24 +5042,24 @@
         "WPSharedTechMono_18.cpfont": "8250fb545795d7c50b62817f3b37014ec00604be"
       }
     },
-    "Share": {
-      "fingerprint": "67e69e87ddb2f7071d472e3d7eeeccf6e81945d808533000a4bb20e2309970e6",
+    "Reparto": {
+      "fingerprint": "a4817ebc2d4ce377982eadbe7ece56d6294c8458354ff82c3ea8f9d0a7faa63c",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Share_6.cpfont": "6e502a365229edabc277b363763f68de11f561fd",
-        "Share_7.cpfont": "72250b46674f1116b1886447ed6b0a09a3e829de",
-        "Share_8.cpfont": "7a7ac759e65b2547763615b0afcfcacc32b1e3f9",
-        "Share_9.cpfont": "9b4f694b2ca83214475d70afac1884d5e628d36c",
-        "Share_10.cpfont": "c8e0c3b744b0709a71853e6637a8722782a9337c",
-        "Share_11.cpfont": "294a07c699227163b237f56e0d5943d02678fe28",
-        "Share_12.cpfont": "2c98323b16eb410fdb0d37bfda17dc87b2dc9876",
-        "Share_13.cpfont": "9967c951b23e369b56859c7a70fda6211f3063f6",
-        "Share_14.cpfont": "1497770dec21c273b23a65eef4b944840f1c5450",
-        "Share_15.cpfont": "6b8d8be14d7546708f46e3006d15ee2b106b75bc",
-        "Share_16.cpfont": "c12413b158491787bfdd37a0b8090b8031dbc943",
-        "Share_17.cpfont": "db4acec91a28fe8d48627217f439ca5b75d56f34",
-        "Share_18.cpfont": "52b1378c5fee6083308f389d5412b1d76c1c124c"
+        "Reparto_6.cpfont": "6e502a365229edabc277b363763f68de11f561fd",
+        "Reparto_7.cpfont": "72250b46674f1116b1886447ed6b0a09a3e829de",
+        "Reparto_8.cpfont": "7a7ac759e65b2547763615b0afcfcacc32b1e3f9",
+        "Reparto_9.cpfont": "9b4f694b2ca83214475d70afac1884d5e628d36c",
+        "Reparto_10.cpfont": "c8e0c3b744b0709a71853e6637a8722782a9337c",
+        "Reparto_11.cpfont": "294a07c699227163b237f56e0d5943d02678fe28",
+        "Reparto_12.cpfont": "2c98323b16eb410fdb0d37bfda17dc87b2dc9876",
+        "Reparto_13.cpfont": "9967c951b23e369b56859c7a70fda6211f3063f6",
+        "Reparto_14.cpfont": "1497770dec21c273b23a65eef4b944840f1c5450",
+        "Reparto_15.cpfont": "6b8d8be14d7546708f46e3006d15ee2b106b75bc",
+        "Reparto_16.cpfont": "c12413b158491787bfdd37a0b8090b8031dbc943",
+        "Reparto_17.cpfont": "db4acec91a28fe8d48627217f439ca5b75d56f34",
+        "Reparto_18.cpfont": "52b1378c5fee6083308f389d5412b1d76c1c124c"
       }
     },
     "WPSMincho": {
@@ -6102,24 +6102,24 @@
         "Cadman_18.cpfont": "81eab620644342d90d0fa0f56f91a8eb0c95b029"
       }
     },
-    "Coelacanth": {
-      "fingerprint": "4aa5ad67429b53793b94d1d857ae399725372db21061d04815c7551c476b3057",
+    "Celacanto": {
+      "fingerprint": "1adf37f06efaaa67bbdcd2617601842fab674ff858a66383e07c2f6d98c7edde",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Coelacanth_6.cpfont": "7203e5faf475da2522be5a483037299a0be7e9be",
-        "Coelacanth_7.cpfont": "7c5ce04adf3f89ac78effa8dc4c33283074b6065",
-        "Coelacanth_8.cpfont": "1570573d96cb43ad57bd1723a3153bcc7dfd9828",
-        "Coelacanth_9.cpfont": "ecc411fe55f4a99f546b12a21a8d293dc7addacd",
-        "Coelacanth_10.cpfont": "2cde21803866891e4a3862ea42908018cc23eac9",
-        "Coelacanth_11.cpfont": "2ee28e5b5b4106db56a8c381592d4ad762da215f",
-        "Coelacanth_12.cpfont": "987e273c958dd00988f78e5c427cadb4a5aaf3e1",
-        "Coelacanth_13.cpfont": "771f3be7530eee276870a4fd66601b17916cb1fb",
-        "Coelacanth_14.cpfont": "54afc75b059ecf4753ca370813134c64124bd3ba",
-        "Coelacanth_15.cpfont": "b30706883b1a3f6a914aa79e80aeda949c3b36a3",
-        "Coelacanth_16.cpfont": "ff704ef609c3f39ea437bc782c0ef6781b006e0c",
-        "Coelacanth_17.cpfont": "28ccf411ed866ad322f4ac238b5b1ea01347d7fa",
-        "Coelacanth_18.cpfont": "7ea1f895f55a2a2548cbba0dd00701b34557a34c"
+        "Celacanto_6.cpfont": "7203e5faf475da2522be5a483037299a0be7e9be",
+        "Celacanto_7.cpfont": "7c5ce04adf3f89ac78effa8dc4c33283074b6065",
+        "Celacanto_8.cpfont": "1570573d96cb43ad57bd1723a3153bcc7dfd9828",
+        "Celacanto_9.cpfont": "ecc411fe55f4a99f546b12a21a8d293dc7addacd",
+        "Celacanto_10.cpfont": "2cde21803866891e4a3862ea42908018cc23eac9",
+        "Celacanto_11.cpfont": "2ee28e5b5b4106db56a8c381592d4ad762da215f",
+        "Celacanto_12.cpfont": "987e273c958dd00988f78e5c427cadb4a5aaf3e1",
+        "Celacanto_13.cpfont": "771f3be7530eee276870a4fd66601b17916cb1fb",
+        "Celacanto_14.cpfont": "54afc75b059ecf4753ca370813134c64124bd3ba",
+        "Celacanto_15.cpfont": "b30706883b1a3f6a914aa79e80aeda949c3b36a3",
+        "Celacanto_16.cpfont": "ff704ef609c3f39ea437bc782c0ef6781b006e0c",
+        "Celacanto_17.cpfont": "28ccf411ed866ad322f4ac238b5b1ea01347d7fa",
+        "Celacanto_18.cpfont": "7ea1f895f55a2a2548cbba0dd00701b34557a34c"
       }
     },
     "Giphurs": {
@@ -6142,24 +6142,24 @@
         "Giphurs_18.cpfont": "5600633647bbc6ea86556221fae0a61ed9db6b10"
       }
     },
-    "IBMPlexSans": {
-      "fingerprint": "eeb90ef8b0f184496c56635ae8ddac6348acbba6ab054c877033f211d556e546",
+    "StrandSans": {
+      "fingerprint": "15f00379385bf5f3d35714ea5dbaaea7923efe52a5bcf56ebfe4aa4c76205720",
       "status": "built",
       "group": "Interface",
       "output": {
-        "IBMPlexSans_6.cpfont": "52520bfcd60e0925004664fc79d5ee888b59693a",
-        "IBMPlexSans_7.cpfont": "31e0f3e4dba4de6e77f9462498e63554ef21ccfd",
-        "IBMPlexSans_8.cpfont": "0f569f15abcfabebbf8d49b5fa8b11c9a2a10943",
-        "IBMPlexSans_9.cpfont": "a62358532fdae2d7287f5ac753ca8836c3700401",
-        "IBMPlexSans_10.cpfont": "73f921613550375d865d4505393f9b146b54b81a",
-        "IBMPlexSans_11.cpfont": "b6b7562c666abee65111b2b35a1c6b4eaf2f5e0c",
-        "IBMPlexSans_12.cpfont": "887ad3bf37812d853b61831d5d446323c6c7ed22",
-        "IBMPlexSans_13.cpfont": "992f8d058520f7367809807aaf2a403489329c63",
-        "IBMPlexSans_14.cpfont": "015b7d5800dec7356206493cd445ed5ea686ee1f",
-        "IBMPlexSans_15.cpfont": "756b5f5550fb7ed6bf7b577e52a3f7b0ee1cb756",
-        "IBMPlexSans_16.cpfont": "cfdda553aff7dd823e8e631319aeda911a72190e",
-        "IBMPlexSans_17.cpfont": "8f258e86bc49a45f53dbf72aa5523dc0b35c6424",
-        "IBMPlexSans_18.cpfont": "bb4acfc57f6aeb607fbc3d75d48339d5fa96865b"
+        "StrandSans_6.cpfont": "52520bfcd60e0925004664fc79d5ee888b59693a",
+        "StrandSans_7.cpfont": "31e0f3e4dba4de6e77f9462498e63554ef21ccfd",
+        "StrandSans_8.cpfont": "0f569f15abcfabebbf8d49b5fa8b11c9a2a10943",
+        "StrandSans_9.cpfont": "a62358532fdae2d7287f5ac753ca8836c3700401",
+        "StrandSans_10.cpfont": "73f921613550375d865d4505393f9b146b54b81a",
+        "StrandSans_11.cpfont": "b6b7562c666abee65111b2b35a1c6b4eaf2f5e0c",
+        "StrandSans_12.cpfont": "887ad3bf37812d853b61831d5d446323c6c7ed22",
+        "StrandSans_13.cpfont": "992f8d058520f7367809807aaf2a403489329c63",
+        "StrandSans_14.cpfont": "015b7d5800dec7356206493cd445ed5ea686ee1f",
+        "StrandSans_15.cpfont": "756b5f5550fb7ed6bf7b577e52a3f7b0ee1cb756",
+        "StrandSans_16.cpfont": "cfdda553aff7dd823e8e631319aeda911a72190e",
+        "StrandSans_17.cpfont": "8f258e86bc49a45f53dbf72aa5523dc0b35c6424",
+        "StrandSans_18.cpfont": "bb4acfc57f6aeb607fbc3d75d48339d5fa96865b"
       }
     },
     "Irradiant": {
@@ -6262,24 +6262,24 @@
         "LibreCheltenham_18.cpfont": "4c8dcb6cce8a0f484913c065eddab68d986fd0dd"
       }
     },
-    "Marta": {
-      "fingerprint": "cee0b835a782dde1c65f3702e972bad91ad8826ea441532b46f7497991242892",
+    "Paloma": {
+      "fingerprint": "1841e16041f4f2929d27520bb6dae743500d6ed3f78a5413129114a244e55300",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Marta_6.cpfont": "a83471028308ae4388986a4795ca4356c5a7b120",
-        "Marta_7.cpfont": "fbad0ecd7ac50c9c5002bd7b05b944db1bf611c1",
-        "Marta_8.cpfont": "dcf09eff7bc543f4489c209d0d5f484452e2d681",
-        "Marta_9.cpfont": "c2980c8ea7eff08a64084a810dbf7dc5881a90b2",
-        "Marta_10.cpfont": "d2ba01d5b76fae253421bb70e0f6926d6836e694",
-        "Marta_11.cpfont": "c2c9f021edd0f7faada98fcb7b45be7a3c132157",
-        "Marta_12.cpfont": "213861d76536296e404486b2d4d98efe6ef2e935",
-        "Marta_13.cpfont": "f9ccb0f26cc47bd7af1bccc1cfd8befe5a6a3768",
-        "Marta_14.cpfont": "284a83c8d7c69892818ad6f96ed0fa67fa8b1af0",
-        "Marta_15.cpfont": "d77c4121c28ef9fb74e41003b53608bd3cd5afbb",
-        "Marta_16.cpfont": "2089ad6dfaa313651e2da04c12b56c4f87d0b7b7",
-        "Marta_17.cpfont": "59c8f7a654bbed8e77b76c83f74cfdc9f2cb42ee",
-        "Marta_18.cpfont": "b4571b74559b9d534fc9212613bf74b053a5d130"
+        "Paloma_6.cpfont": "a83471028308ae4388986a4795ca4356c5a7b120",
+        "Paloma_7.cpfont": "fbad0ecd7ac50c9c5002bd7b05b944db1bf611c1",
+        "Paloma_8.cpfont": "dcf09eff7bc543f4489c209d0d5f484452e2d681",
+        "Paloma_9.cpfont": "c2980c8ea7eff08a64084a810dbf7dc5881a90b2",
+        "Paloma_10.cpfont": "d2ba01d5b76fae253421bb70e0f6926d6836e694",
+        "Paloma_11.cpfont": "c2c9f021edd0f7faada98fcb7b45be7a3c132157",
+        "Paloma_12.cpfont": "213861d76536296e404486b2d4d98efe6ef2e935",
+        "Paloma_13.cpfont": "f9ccb0f26cc47bd7af1bccc1cfd8befe5a6a3768",
+        "Paloma_14.cpfont": "284a83c8d7c69892818ad6f96ed0fa67fa8b1af0",
+        "Paloma_15.cpfont": "d77c4121c28ef9fb74e41003b53608bd3cd5afbb",
+        "Paloma_16.cpfont": "2089ad6dfaa313651e2da04c12b56c4f87d0b7b7",
+        "Paloma_17.cpfont": "59c8f7a654bbed8e77b76c83f74cfdc9f2cb42ee",
+        "Paloma_18.cpfont": "b4571b74559b9d534fc9212613bf74b053a5d130"
       }
     },
     "MinyaNouvelle": {
@@ -6403,7 +6403,7 @@
       }
     },
     "SourceSerif4": {
-      "fingerprint": "0c91eabd772016340459c6e19f5dda5020d5305fc6a9ec989907c76ad3a8f007",
+      "fingerprint": "712db6e65c462019a221d0f9c0e9964e211480b1fcf361d2fab7b9852ceceb59",
       "status": "built",
       "group": "Reading",
       "output": {
@@ -6442,64 +6442,84 @@
         "Teachers_18.cpfont": "81fa40a59f5f7a580e4aeb3fc477ff091d437285"
       }
     },
-    "Temprano": {
-      "fingerprint": "36798913721e858399f2272a8ef7b66fda165c41b00fa8bfa2f1aa0a6365bb5a",
+    "Madrugada": {
+      "fingerprint": "58e254f438f72fdb9e73cfbeed79265e23f86fd7aecf1ff57b8c4f4af579a396",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Temprano_6.cpfont": "f0102197792fb331a5af1d323da8c133104535f4",
-        "Temprano_7.cpfont": "fc64a21b556acfd36b09cc6b197aa65bf08fe9f8",
-        "Temprano_8.cpfont": "b63856a2a8586866b3f9b54c322da9b1a374e670",
-        "Temprano_9.cpfont": "5111e6f32e0011c27945b949c5361d7d0e840d0f",
-        "Temprano_10.cpfont": "b2f134097d7c712c8afcc964d96cfde8dd6114b8",
-        "Temprano_11.cpfont": "9deb1e32dfca74418f1e4b5cf93f84cd1923a7ab",
-        "Temprano_12.cpfont": "28a153ac45a716cd91b1aa13f2f53f8917fbc180",
-        "Temprano_13.cpfont": "16041bcb08b8d690005543c6e26c3247f4fcb826",
-        "Temprano_14.cpfont": "932375aa38b36238237caecccee96b6b537f6fb2",
-        "Temprano_15.cpfont": "74a31e2b6c9ecd797f45c7cbf7644581ccaf1255",
-        "Temprano_16.cpfont": "87e510f4f3f5bbbd12f09b17836408c1c7c5ea23",
-        "Temprano_17.cpfont": "d4fa15fdc85b55c4cb445d3eb5d581c96a070367",
-        "Temprano_18.cpfont": "79608d330cfd3f62086884d24be865bff3ebe8d1"
+        "Madrugada_6.cpfont": "f0102197792fb331a5af1d323da8c133104535f4",
+        "Madrugada_7.cpfont": "fc64a21b556acfd36b09cc6b197aa65bf08fe9f8",
+        "Madrugada_8.cpfont": "b63856a2a8586866b3f9b54c322da9b1a374e670",
+        "Madrugada_9.cpfont": "5111e6f32e0011c27945b949c5361d7d0e840d0f",
+        "Madrugada_10.cpfont": "b2f134097d7c712c8afcc964d96cfde8dd6114b8",
+        "Madrugada_11.cpfont": "9deb1e32dfca74418f1e4b5cf93f84cd1923a7ab",
+        "Madrugada_12.cpfont": "28a153ac45a716cd91b1aa13f2f53f8917fbc180",
+        "Madrugada_13.cpfont": "16041bcb08b8d690005543c6e26c3247f4fcb826",
+        "Madrugada_14.cpfont": "932375aa38b36238237caecccee96b6b537f6fb2",
+        "Madrugada_15.cpfont": "74a31e2b6c9ecd797f45c7cbf7644581ccaf1255",
+        "Madrugada_16.cpfont": "87e510f4f3f5bbbd12f09b17836408c1c7c5ea23",
+        "Madrugada_17.cpfont": "d4fa15fdc85b55c4cb445d3eb5d581c96a070367",
+        "Madrugada_18.cpfont": "79608d330cfd3f62086884d24be865bff3ebe8d1"
       }
     },
-    "Turpis": {
-      "fingerprint": "c583faef4b70ee3b9c9027b1439977360ebc01347980eb6de82b476dac962f40",
+    "Gracilis": {
+      "fingerprint": "4ce1326c0f5d33ce5b37279cea8eac4fcc91598ad27c259064b679318aa946c6",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Turpis_6.cpfont": "4a9679cde650cf36df1746617e54638dd73a654a",
-        "Turpis_7.cpfont": "abfeea20b3d7f5fddc823e2c7876141111ce774f",
-        "Turpis_8.cpfont": "83de6e881456827bed38ef5f88d4ec926310cbf1",
-        "Turpis_9.cpfont": "34ca77e150d51cab9fbe4fe3db77ec580d567a8f",
-        "Turpis_10.cpfont": "bf8bc039ebfe77c355a94b710c9dcf9e257dddff",
-        "Turpis_11.cpfont": "9103050498ed04bcd23751ef5b1429804bb3f3d6",
-        "Turpis_12.cpfont": "d4cbaff38356745bd05404d61b0fcc884a3e9fc4",
-        "Turpis_13.cpfont": "d0e3011de60315c9ffaeba97f2e31084d03df8b2",
-        "Turpis_14.cpfont": "f014d68b97025f1fa93995600a43921c1a229b9a",
-        "Turpis_15.cpfont": "0d44d4e3a2b03af4b51fec7f1f4a6a155bc53971",
-        "Turpis_16.cpfont": "265ab78cf8b71c52a3285053164f8fd6d2a430f0",
-        "Turpis_17.cpfont": "07eddbd6c3077c4b8ee346e8ab77e20777a7e3eb",
-        "Turpis_18.cpfont": "451048e2cf69a73da18a40c362d64f7614fb9a23"
+        "Gracilis_6.cpfont": "4a9679cde650cf36df1746617e54638dd73a654a",
+        "Gracilis_7.cpfont": "abfeea20b3d7f5fddc823e2c7876141111ce774f",
+        "Gracilis_8.cpfont": "83de6e881456827bed38ef5f88d4ec926310cbf1",
+        "Gracilis_9.cpfont": "34ca77e150d51cab9fbe4fe3db77ec580d567a8f",
+        "Gracilis_10.cpfont": "bf8bc039ebfe77c355a94b710c9dcf9e257dddff",
+        "Gracilis_11.cpfont": "9103050498ed04bcd23751ef5b1429804bb3f3d6",
+        "Gracilis_12.cpfont": "d4cbaff38356745bd05404d61b0fcc884a3e9fc4",
+        "Gracilis_13.cpfont": "d0e3011de60315c9ffaeba97f2e31084d03df8b2",
+        "Gracilis_14.cpfont": "f014d68b97025f1fa93995600a43921c1a229b9a",
+        "Gracilis_15.cpfont": "0d44d4e3a2b03af4b51fec7f1f4a6a155bc53971",
+        "Gracilis_16.cpfont": "265ab78cf8b71c52a3285053164f8fd6d2a430f0",
+        "Gracilis_17.cpfont": "07eddbd6c3077c4b8ee346e8ab77e20777a7e3eb",
+        "Gracilis_18.cpfont": "451048e2cf69a73da18a40c362d64f7614fb9a23"
       }
     },
-    "Walleye": {
-      "fingerprint": "75e5bbbbfebfb5caad541e414c807c4e91782239a149253fd46a88264a49e6d0",
+    "Vitreus": {
+      "fingerprint": "613ca16868d8dd4fab9f0d89324509c7c3c9153102f6771cdc6d27b88d92e7e0",
       "status": "built",
       "group": "Reading",
       "output": {
-        "Walleye_6.cpfont": "16605a6052fc81512a9103eba73f3fc652240cca",
-        "Walleye_7.cpfont": "00e0ca1cc6f429d96d892b631e3730b27c0c4e18",
-        "Walleye_8.cpfont": "41d26b1dd8fd4476a47b643dd5b5cc815a1142d2",
-        "Walleye_9.cpfont": "fb85d4db2e3d0ff81c9ae62c0b9094065ec93709",
-        "Walleye_10.cpfont": "8c68157ccfe0fd0b208c5237b3011eacf901538e",
-        "Walleye_11.cpfont": "97a7f9c57c685da9a927e7c8da333d7f26591f6d",
-        "Walleye_12.cpfont": "84026d8fbb31681db4fd3984118f74a7a9cef208",
-        "Walleye_13.cpfont": "064c574f3cda03da28d4da64605cc33add874696",
-        "Walleye_14.cpfont": "f288e8a13b0d841589c415106e93b0a51fc0339f",
-        "Walleye_15.cpfont": "31454cb97b8e4870d29f3964422a598e66e0d6a8",
-        "Walleye_16.cpfont": "59b16ac1d0316fb454c52ba70249710e90645a92",
-        "Walleye_17.cpfont": "f96332e5882295fb074bfc360af85870f3648160",
-        "Walleye_18.cpfont": "dcb617345212b68ebcf1f8caa4c3d526d478c087"
+        "Vitreus_6.cpfont": "16605a6052fc81512a9103eba73f3fc652240cca",
+        "Vitreus_7.cpfont": "00e0ca1cc6f429d96d892b631e3730b27c0c4e18",
+        "Vitreus_8.cpfont": "41d26b1dd8fd4476a47b643dd5b5cc815a1142d2",
+        "Vitreus_9.cpfont": "fb85d4db2e3d0ff81c9ae62c0b9094065ec93709",
+        "Vitreus_10.cpfont": "8c68157ccfe0fd0b208c5237b3011eacf901538e",
+        "Vitreus_11.cpfont": "97a7f9c57c685da9a927e7c8da333d7f26591f6d",
+        "Vitreus_12.cpfont": "84026d8fbb31681db4fd3984118f74a7a9cef208",
+        "Vitreus_13.cpfont": "064c574f3cda03da28d4da64605cc33add874696",
+        "Vitreus_14.cpfont": "f288e8a13b0d841589c415106e93b0a51fc0339f",
+        "Vitreus_15.cpfont": "31454cb97b8e4870d29f3964422a598e66e0d6a8",
+        "Vitreus_16.cpfont": "59b16ac1d0316fb454c52ba70249710e90645a92",
+        "Vitreus_17.cpfont": "f96332e5882295fb074bfc360af85870f3648160",
+        "Vitreus_18.cpfont": "dcb617345212b68ebcf1f8caa4c3d526d478c087"
+      }
+    },
+    "AtkinsonHyperlegible": {
+      "fingerprint": "f7dc0f48244e8cabc981be81f3969e73906962be35bd64ee0f4b65ff693120fc",
+      "status": "built",
+      "group": "Reading",
+      "output": {
+        "AtkinsonHyperlegible_6.cpfont": "fc4c04fd61aafabebaf518b3bd2974522e22a53e",
+        "AtkinsonHyperlegible_7.cpfont": "e1a0f901e2009ac16ed9fa20532a845ec7957fb1",
+        "AtkinsonHyperlegible_8.cpfont": "e1b10212c06c99ff78ddadf69ff50ac06508f014",
+        "AtkinsonHyperlegible_9.cpfont": "f169afe506f656ba16c61c122af2cbb6a6dc0741",
+        "AtkinsonHyperlegible_10.cpfont": "7dc7006a609e2b6d98bec3c7833562a0d73489a7",
+        "AtkinsonHyperlegible_11.cpfont": "98797ab7836a9af546d513b15c05bf67a4d10ed9",
+        "AtkinsonHyperlegible_12.cpfont": "63c0d2ec6fd6221ddc06646eff9fb9490441498c",
+        "AtkinsonHyperlegible_13.cpfont": "e0142b4658c1c77964de538bc90e6101951cfaca",
+        "AtkinsonHyperlegible_14.cpfont": "bd78c93f3369440586cae1d5d9920774ee4cb4bf",
+        "AtkinsonHyperlegible_15.cpfont": "2ad6ebe234c307384264111a3d56d8210872126a",
+        "AtkinsonHyperlegible_16.cpfont": "b4bf87497d132def21fe41515d941e5a513633dd",
+        "AtkinsonHyperlegible_17.cpfont": "db6a6503d746314ed0875f9f2ff67da6ca5505fe",
+        "AtkinsonHyperlegible_18.cpfont": "4ad1264ba6771c9425bd82fa77c364b38259dc81"
       }
     }
   }

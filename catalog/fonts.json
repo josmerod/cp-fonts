@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "generator": "cp-fonts build-fonts.mjs (crossglyph 0.9.1)",
   "baseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/fonts/assets/",
   "rawBase": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/",
@@ -2808,13 +2808,13 @@
       "totalBytes": 3640712
     },
     {
-      "name": "Andika",
-      "title": "Andika",
-      "description": "SIL's literacy sans, with simple, open letterforms for beginner readers.",
+      "name": "Cartilla",
+      "title": "Cartilla",
+      "description": "Andika, rasterized: SIL's literacy sans, with simple, open letterforms for beginner readers.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Andika-OFL.txt",
-      "licensePath": "licenses/Andika-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Cartilla-OFL.txt",
+      "licensePath": "licenses/Cartilla-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Andika)",
       "styles": [
         "regular",
@@ -2839,79 +2839,79 @@
       ],
       "files": [
         {
-          "name": "Andika_6.cpfont",
+          "name": "Cartilla_6.cpfont",
           "pt": 6,
           "size": 244838,
           "crc32": 139315570
         },
         {
-          "name": "Andika_7.cpfont",
+          "name": "Cartilla_7.cpfont",
           "pt": 7,
           "size": 279301,
           "crc32": 2201215450
         },
         {
-          "name": "Andika_8.cpfont",
+          "name": "Cartilla_8.cpfont",
           "pt": 8,
           "size": 322777,
           "crc32": 865021154
         },
         {
-          "name": "Andika_9.cpfont",
+          "name": "Cartilla_9.cpfont",
           "pt": 9,
           "size": 368056,
           "crc32": 3285152092
         },
         {
-          "name": "Andika_10.cpfont",
+          "name": "Cartilla_10.cpfont",
           "pt": 10,
           "size": 414507,
           "crc32": 2800858605
         },
         {
-          "name": "Andika_11.cpfont",
+          "name": "Cartilla_11.cpfont",
           "pt": 11,
           "size": 472520,
           "crc32": 156325486
         },
         {
-          "name": "Andika_12.cpfont",
+          "name": "Cartilla_12.cpfont",
           "pt": 12,
           "size": 529221,
           "crc32": 2239058537
         },
         {
-          "name": "Andika_13.cpfont",
+          "name": "Cartilla_13.cpfont",
           "pt": 13,
           "size": 599772,
           "crc32": 1216686362
         },
         {
-          "name": "Andika_14.cpfont",
+          "name": "Cartilla_14.cpfont",
           "pt": 14,
           "size": 663744,
           "crc32": 2629520558
         },
         {
-          "name": "Andika_15.cpfont",
+          "name": "Cartilla_15.cpfont",
           "pt": 15,
           "size": 737257,
           "crc32": 4254755076
         },
         {
-          "name": "Andika_16.cpfont",
+          "name": "Cartilla_16.cpfont",
           "pt": 16,
           "size": 822228,
           "crc32": 1039204891
         },
         {
-          "name": "Andika_17.cpfont",
+          "name": "Cartilla_17.cpfont",
           "pt": 17,
           "size": 898830,
           "crc32": 790942111
         },
         {
-          "name": "Andika_18.cpfont",
+          "name": "Cartilla_18.cpfont",
           "pt": 18,
           "size": 1023742,
           "crc32": 2065170395
@@ -2920,14 +2920,20 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Andika-6.png"
+          "path": "previews/Cartilla-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Andika-14.png"
+          "path": "previews/Cartilla-14.png"
         }
       ],
-      "totalBytes": 7376793
+      "totalBytes": 7376793,
+      "tags": [
+        "literacy"
+      ],
+      "previousNames": [
+        "Andika"
+      ]
     },
     {
       "name": "WPFourChan",
@@ -3780,7 +3786,7 @@
     {
       "name": "WPSuperlegible",
       "title": "Atkinson Hyperlegible Mono",
-      "description": "Monospace cut of Atkinson Hyperlegible, the Braille Institute's low-vision face.",
+      "description": "Atkinson Hyperlegible Mono: a new monospace face inspired by the Braille Institute's low-vision sans, made for tables and code.",
       "group": "Mono",
       "license": "OFL",
       "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPSuperlegible-OFL.txt",
@@ -4507,13 +4513,13 @@
       "totalBytes": 1867934
     },
     {
-      "name": "BadComic",
-      "title": "Bad Comic",
-      "description": "Bad Comic: hand-lettered comic face by GGBotNet; regular and italic.",
+      "name": "GagPanel",
+      "title": "Gag Panel",
+      "description": "Bad Comic, rasterized: hand-lettered comic face by GGBotNet; regular and italic.",
       "group": "Script",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/BadComic-OFL.txt",
-      "licensePath": "licenses/BadComic-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/GagPanel-OFL.txt",
+      "licensePath": "licenses/GagPanel-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Bad Comic)",
       "styles": [
         "regular",
@@ -4536,79 +4542,79 @@
       ],
       "files": [
         {
-          "name": "BadComic_6.cpfont",
+          "name": "GagPanel_6.cpfont",
           "pt": 6,
           "size": 72968,
           "crc32": 1078412134
         },
         {
-          "name": "BadComic_7.cpfont",
+          "name": "GagPanel_7.cpfont",
           "pt": 7,
           "size": 84435,
           "crc32": 738111617
         },
         {
-          "name": "BadComic_8.cpfont",
+          "name": "GagPanel_8.cpfont",
           "pt": 8,
           "size": 97370,
           "crc32": 2710918371
         },
         {
-          "name": "BadComic_9.cpfont",
+          "name": "GagPanel_9.cpfont",
           "pt": 9,
           "size": 111661,
           "crc32": 85267593
         },
         {
-          "name": "BadComic_10.cpfont",
+          "name": "GagPanel_10.cpfont",
           "pt": 10,
           "size": 126544,
           "crc32": 3100123767
         },
         {
-          "name": "BadComic_11.cpfont",
+          "name": "GagPanel_11.cpfont",
           "pt": 11,
           "size": 154513,
           "crc32": 1172238703
         },
         {
-          "name": "BadComic_12.cpfont",
+          "name": "GagPanel_12.cpfont",
           "pt": 12,
           "size": 173349,
           "crc32": 2742187082
         },
         {
-          "name": "BadComic_13.cpfont",
+          "name": "GagPanel_13.cpfont",
           "pt": 13,
           "size": 194640,
           "crc32": 1148155403
         },
         {
-          "name": "BadComic_14.cpfont",
+          "name": "GagPanel_14.cpfont",
           "pt": 14,
           "size": 216977,
           "crc32": 1460002403
         },
         {
-          "name": "BadComic_15.cpfont",
+          "name": "GagPanel_15.cpfont",
           "pt": 15,
           "size": 244350,
           "crc32": 1027315143
         },
         {
-          "name": "BadComic_16.cpfont",
+          "name": "GagPanel_16.cpfont",
           "pt": 16,
           "size": 269514,
           "crc32": 469112014
         },
         {
-          "name": "BadComic_17.cpfont",
+          "name": "GagPanel_17.cpfont",
           "pt": 17,
           "size": 296839,
           "crc32": 1489853964
         },
         {
-          "name": "BadComic_18.cpfont",
+          "name": "GagPanel_18.cpfont",
           "pt": 18,
           "size": 340141,
           "crc32": 1787217401
@@ -4617,14 +4623,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/BadComic-6.png"
+          "path": "previews/GagPanel-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/BadComic-14.png"
+          "path": "previews/GagPanel-14.png"
         }
       ],
-      "totalBytes": 2383301
+      "totalBytes": 2383301,
+      "previousNames": [
+        "BadComic"
+      ]
     },
     {
       "name": "WPBasilisk",
@@ -5237,13 +5246,13 @@
       "totalBytes": 3444942
     },
     {
-      "name": "Bezovka",
-      "title": "Bezovka",
-      "description": "Bezovka: grotesque with an Art Nouveau lean, by Ondřej Trégler (Pils Type).",
+      "name": "Elderberry",
+      "title": "Elderberry",
+      "description": "Bezovka, rasterized: grotesque with an Art Nouveau lean, by Ondřej Trégler (Pils Type).",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Bezovka-OFL.txt",
-      "licensePath": "licenses/Bezovka-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Elderberry-OFL.txt",
+      "licensePath": "licenses/Elderberry-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Bezovka)",
       "styles": [
         "regular",
@@ -5266,79 +5275,79 @@
       ],
       "files": [
         {
-          "name": "Bezovka_6.cpfont",
+          "name": "Elderberry_6.cpfont",
           "pt": 6,
           "size": 43723,
           "crc32": 3335092088
         },
         {
-          "name": "Bezovka_7.cpfont",
+          "name": "Elderberry_7.cpfont",
           "pt": 7,
           "size": 48904,
           "crc32": 1107101725
         },
         {
-          "name": "Bezovka_8.cpfont",
+          "name": "Elderberry_8.cpfont",
           "pt": 8,
           "size": 52804,
           "crc32": 3623770604
         },
         {
-          "name": "Bezovka_9.cpfont",
+          "name": "Elderberry_9.cpfont",
           "pt": 9,
           "size": 57511,
           "crc32": 1849620390
         },
         {
-          "name": "Bezovka_10.cpfont",
+          "name": "Elderberry_10.cpfont",
           "pt": 10,
           "size": 64354,
           "crc32": 1986322599
         },
         {
-          "name": "Bezovka_11.cpfont",
+          "name": "Elderberry_11.cpfont",
           "pt": 11,
           "size": 70574,
           "crc32": 857480633
         },
         {
-          "name": "Bezovka_12.cpfont",
+          "name": "Elderberry_12.cpfont",
           "pt": 12,
           "size": 78516,
           "crc32": 784802873
         },
         {
-          "name": "Bezovka_13.cpfont",
+          "name": "Elderberry_13.cpfont",
           "pt": 13,
           "size": 85732,
           "crc32": 1076015240
         },
         {
-          "name": "Bezovka_14.cpfont",
+          "name": "Elderberry_14.cpfont",
           "pt": 14,
           "size": 93853,
           "crc32": 1063213029
         },
         {
-          "name": "Bezovka_15.cpfont",
+          "name": "Elderberry_15.cpfont",
           "pt": 15,
           "size": 103146,
           "crc32": 2415257023
         },
         {
-          "name": "Bezovka_16.cpfont",
+          "name": "Elderberry_16.cpfont",
           "pt": 16,
           "size": 112844,
           "crc32": 389428271
         },
         {
-          "name": "Bezovka_17.cpfont",
+          "name": "Elderberry_17.cpfont",
           "pt": 17,
           "size": 128175,
           "crc32": 1746075174
         },
         {
-          "name": "Bezovka_18.cpfont",
+          "name": "Elderberry_18.cpfont",
           "pt": 18,
           "size": 138701,
           "crc32": 1529851492
@@ -5347,14 +5356,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Bezovka-6.png"
+          "path": "previews/Elderberry-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Bezovka-14.png"
+          "path": "previews/Elderberry-14.png"
         }
       ],
-      "totalBytes": 1078837
+      "totalBytes": 1078837,
+      "previousNames": [
+        "Bezovka"
+      ]
     },
     {
       "name": "WPBxtter",
@@ -5842,13 +5854,13 @@
       "totalBytes": 4556418
     },
     {
-      "name": "CabinSketch",
-      "title": "Cabin Sketch",
-      "description": "Hand-drawn sketch variant of Impallari's Cabin; regular and bold.",
+      "name": "Aframe",
+      "title": "Aframe",
+      "description": "Cabin Sketch, rasterized: hand-drawn sketch variant of Impallari's Cabin; regular and bold.",
       "group": "Interface",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/CabinSketch-OFL.txt",
-      "licensePath": "licenses/CabinSketch-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Aframe-OFL.txt",
+      "licensePath": "licenses/Aframe-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Cabin Sketch)",
       "styles": [
         "regular",
@@ -5871,79 +5883,79 @@
       ],
       "files": [
         {
-          "name": "CabinSketch_6.cpfont",
+          "name": "Aframe_6.cpfont",
           "pt": 6,
           "size": 34645,
           "crc32": 122755096
         },
         {
-          "name": "CabinSketch_7.cpfont",
+          "name": "Aframe_7.cpfont",
           "pt": 7,
           "size": 36604,
           "crc32": 2518256351
         },
         {
-          "name": "CabinSketch_8.cpfont",
+          "name": "Aframe_8.cpfont",
           "pt": 8,
           "size": 39328,
           "crc32": 3748774530
         },
         {
-          "name": "CabinSketch_9.cpfont",
+          "name": "Aframe_9.cpfont",
           "pt": 9,
           "size": 41390,
           "crc32": 3382912107
         },
         {
-          "name": "CabinSketch_10.cpfont",
+          "name": "Aframe_10.cpfont",
           "pt": 10,
           "size": 44008,
           "crc32": 1393058903
         },
         {
-          "name": "CabinSketch_11.cpfont",
+          "name": "Aframe_11.cpfont",
           "pt": 11,
           "size": 47265,
           "crc32": 1324987491
         },
         {
-          "name": "CabinSketch_12.cpfont",
+          "name": "Aframe_12.cpfont",
           "pt": 12,
           "size": 50436,
           "crc32": 12114388
         },
         {
-          "name": "CabinSketch_13.cpfont",
+          "name": "Aframe_13.cpfont",
           "pt": 13,
           "size": 53828,
           "crc32": 1127397385
         },
         {
-          "name": "CabinSketch_14.cpfont",
+          "name": "Aframe_14.cpfont",
           "pt": 14,
           "size": 57934,
           "crc32": 1477176630
         },
         {
-          "name": "CabinSketch_15.cpfont",
+          "name": "Aframe_15.cpfont",
           "pt": 15,
           "size": 61748,
           "crc32": 3183866820
         },
         {
-          "name": "CabinSketch_16.cpfont",
+          "name": "Aframe_16.cpfont",
           "pt": 16,
           "size": 65658,
           "crc32": 4155250761
         },
         {
-          "name": "CabinSketch_17.cpfont",
+          "name": "Aframe_17.cpfont",
           "pt": 17,
           "size": 70419,
           "crc32": 2557847774
         },
         {
-          "name": "CabinSketch_18.cpfont",
+          "name": "Aframe_18.cpfont",
           "pt": 18,
           "size": 75242,
           "crc32": 3939518343
@@ -5952,14 +5964,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/CabinSketch-6.png"
+          "path": "previews/Aframe-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/CabinSketch-14.png"
+          "path": "previews/Aframe-14.png"
         }
       ],
-      "totalBytes": 678505
+      "totalBytes": 678505,
+      "previousNames": [
+        "CabinSketch"
+      ]
     },
     {
       "name": "Cabin",
@@ -6692,13 +6707,13 @@
       "totalBytes": 3199119
     },
     {
-      "name": "Charis",
-      "title": "Charis",
-      "description": "Charis SIL: Charter-derived text font by SIL for Latin and Cyrillic.",
+      "name": "Gratia",
+      "title": "Gratia",
+      "description": "Charis SIL, rasterized: Charter-derived text font by SIL for Latin and Cyrillic.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Charis-OFL.txt",
-      "licensePath": "licenses/Charis-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Gratia-OFL.txt",
+      "licensePath": "licenses/Gratia-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Charis)",
       "styles": [
         "regular",
@@ -6723,79 +6738,79 @@
       ],
       "files": [
         {
-          "name": "Charis_6.cpfont",
+          "name": "Gratia_6.cpfont",
           "pt": 6,
           "size": 238986,
           "crc32": 202351679
         },
         {
-          "name": "Charis_7.cpfont",
+          "name": "Gratia_7.cpfont",
           "pt": 7,
           "size": 272473,
           "crc32": 2185152054
         },
         {
-          "name": "Charis_8.cpfont",
+          "name": "Gratia_8.cpfont",
           "pt": 8,
           "size": 311912,
           "crc32": 1899873017
         },
         {
-          "name": "Charis_9.cpfont",
+          "name": "Gratia_9.cpfont",
           "pt": 9,
           "size": 359838,
           "crc32": 930848047
         },
         {
-          "name": "Charis_10.cpfont",
+          "name": "Gratia_10.cpfont",
           "pt": 10,
           "size": 403441,
           "crc32": 1002045530
         },
         {
-          "name": "Charis_11.cpfont",
+          "name": "Gratia_11.cpfont",
           "pt": 11,
           "size": 442303,
           "crc32": 4259758866
         },
         {
-          "name": "Charis_12.cpfont",
+          "name": "Gratia_12.cpfont",
           "pt": 12,
           "size": 495572,
           "crc32": 3422523639
         },
         {
-          "name": "Charis_13.cpfont",
+          "name": "Gratia_13.cpfont",
           "pt": 13,
           "size": 560116,
           "crc32": 3508577305
         },
         {
-          "name": "Charis_14.cpfont",
+          "name": "Gratia_14.cpfont",
           "pt": 14,
           "size": 627577,
           "crc32": 3778535901
         },
         {
-          "name": "Charis_15.cpfont",
+          "name": "Gratia_15.cpfont",
           "pt": 15,
           "size": 695691,
           "crc32": 4202602724
         },
         {
-          "name": "Charis_16.cpfont",
+          "name": "Gratia_16.cpfont",
           "pt": 16,
           "size": 771538,
           "crc32": 112397062
         },
         {
-          "name": "Charis_17.cpfont",
+          "name": "Gratia_17.cpfont",
           "pt": 17,
           "size": 849896,
           "crc32": 2805753904
         },
         {
-          "name": "Charis_18.cpfont",
+          "name": "Gratia_18.cpfont",
           "pt": 18,
           "size": 990037,
           "crc32": 856483137
@@ -6804,14 +6819,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Charis-6.png"
+          "path": "previews/Gratia-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Charis-14.png"
+          "path": "previews/Gratia-14.png"
         }
       ],
-      "totalBytes": 7019380
+      "totalBytes": 7019380,
+      "previousNames": [
+        "Charis"
+      ]
     },
     {
       "name": "WPRedDye",
@@ -6936,13 +6954,13 @@
       "totalBytes": 5003273
     },
     {
-      "name": "Cochineal",
-      "title": "Cochineal",
-      "description": "Cochineal: Michael Sharpe's fork of Crimson (Sebastian Kosch), a garalde book serif for TeX.",
+      "name": "Kermes",
+      "title": "Kermes",
+      "description": "Cochineal, rasterized: Michael Sharpe's fork of Crimson (Sebastian Kosch), a garalde book serif for TeX.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Cochineal-OFL.txt",
-      "licensePath": "licenses/Cochineal-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Kermes-OFL.txt",
+      "licensePath": "licenses/Kermes-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Cochineal)",
       "styles": [
         "regular",
@@ -6967,79 +6985,79 @@
       ],
       "files": [
         {
-          "name": "Cochineal_6.cpfont",
+          "name": "Kermes_6.cpfont",
           "pt": 6,
           "size": 200538,
           "crc32": 868136470
         },
         {
-          "name": "Cochineal_7.cpfont",
+          "name": "Kermes_7.cpfont",
           "pt": 7,
           "size": 222677,
           "crc32": 1143866699
         },
         {
-          "name": "Cochineal_8.cpfont",
+          "name": "Kermes_8.cpfont",
           "pt": 8,
           "size": 245499,
           "crc32": 3140131726
         },
         {
-          "name": "Cochineal_9.cpfont",
+          "name": "Kermes_9.cpfont",
           "pt": 9,
           "size": 270868,
           "crc32": 43306529
         },
         {
-          "name": "Cochineal_10.cpfont",
+          "name": "Kermes_10.cpfont",
           "pt": 10,
           "size": 300388,
           "crc32": 2645140449
         },
         {
-          "name": "Cochineal_11.cpfont",
+          "name": "Kermes_11.cpfont",
           "pt": 11,
           "size": 331191,
           "crc32": 1015507857
         },
         {
-          "name": "Cochineal_12.cpfont",
+          "name": "Kermes_12.cpfont",
           "pt": 12,
           "size": 366161,
           "crc32": 2780667536
         },
         {
-          "name": "Cochineal_13.cpfont",
+          "name": "Kermes_13.cpfont",
           "pt": 13,
           "size": 402950,
           "crc32": 3729014607
         },
         {
-          "name": "Cochineal_14.cpfont",
+          "name": "Kermes_14.cpfont",
           "pt": 14,
           "size": 443288,
           "crc32": 462498289
         },
         {
-          "name": "Cochineal_15.cpfont",
+          "name": "Kermes_15.cpfont",
           "pt": 15,
           "size": 484959,
           "crc32": 2876819348
         },
         {
-          "name": "Cochineal_16.cpfont",
+          "name": "Kermes_16.cpfont",
           "pt": 16,
           "size": 529680,
           "crc32": 117364315
         },
         {
-          "name": "Cochineal_17.cpfont",
+          "name": "Kermes_17.cpfont",
           "pt": 17,
           "size": 576670,
           "crc32": 1749601478
         },
         {
-          "name": "Cochineal_18.cpfont",
+          "name": "Kermes_18.cpfont",
           "pt": 18,
           "size": 628537,
           "crc32": 3746217123
@@ -7048,14 +7066,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Cochineal-6.png"
+          "path": "previews/Kermes-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Cochineal-14.png"
+          "path": "previews/Kermes-14.png"
         }
       ],
-      "totalBytes": 5003406
+      "totalBytes": 5003406,
+      "previousNames": [
+        "Cochineal"
+      ]
     },
     {
       "name": "WPCoherent",
@@ -7661,13 +7682,13 @@
       "totalBytes": 3420794
     },
     {
-      "name": "CooperHewitt",
-      "title": "Cooper Hewitt",
-      "description": "The Cooper Hewitt museum's geometric sans, drawn by Village Type.",
+      "name": "East91",
+      "title": "East 91",
+      "description": "Cooper Hewitt, rasterized: the museum's geometric sans, drawn by Village Type.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/CooperHewitt-OFL.txt",
-      "licensePath": "licenses/CooperHewitt-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/East91-OFL.txt",
+      "licensePath": "licenses/East91-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Cooper Hewitt)",
       "styles": [
         "regular",
@@ -7692,79 +7713,79 @@
       ],
       "files": [
         {
-          "name": "CooperHewitt_6.cpfont",
+          "name": "East91_6.cpfont",
           "pt": 6,
           "size": 76418,
           "crc32": 1129787957
         },
         {
-          "name": "CooperHewitt_7.cpfont",
+          "name": "East91_7.cpfont",
           "pt": 7,
           "size": 87979,
           "crc32": 4271648084
         },
         {
-          "name": "CooperHewitt_8.cpfont",
+          "name": "East91_8.cpfont",
           "pt": 8,
           "size": 100561,
           "crc32": 2866418294
         },
         {
-          "name": "CooperHewitt_9.cpfont",
+          "name": "East91_9.cpfont",
           "pt": 9,
           "size": 113691,
           "crc32": 1211730387
         },
         {
-          "name": "CooperHewitt_10.cpfont",
+          "name": "East91_10.cpfont",
           "pt": 10,
           "size": 130679,
           "crc32": 3325948663
         },
         {
-          "name": "CooperHewitt_11.cpfont",
+          "name": "East91_11.cpfont",
           "pt": 11,
           "size": 147093,
           "crc32": 1203347305
         },
         {
-          "name": "CooperHewitt_12.cpfont",
+          "name": "East91_12.cpfont",
           "pt": 12,
           "size": 165543,
           "crc32": 1095800123
         },
         {
-          "name": "CooperHewitt_13.cpfont",
+          "name": "East91_13.cpfont",
           "pt": 13,
           "size": 186727,
           "crc32": 1714540446
         },
         {
-          "name": "CooperHewitt_14.cpfont",
+          "name": "East91_14.cpfont",
           "pt": 14,
           "size": 207317,
           "crc32": 2242199341
         },
         {
-          "name": "CooperHewitt_15.cpfont",
+          "name": "East91_15.cpfont",
           "pt": 15,
           "size": 231034,
           "crc32": 2696930961
         },
         {
-          "name": "CooperHewitt_16.cpfont",
+          "name": "East91_16.cpfont",
           "pt": 16,
           "size": 254934,
           "crc32": 1227603053
         },
         {
-          "name": "CooperHewitt_17.cpfont",
+          "name": "East91_17.cpfont",
           "pt": 17,
           "size": 281586,
           "crc32": 2158237205
         },
         {
-          "name": "CooperHewitt_18.cpfont",
+          "name": "East91_18.cpfont",
           "pt": 18,
           "size": 309382,
           "crc32": 4290751149
@@ -7773,14 +7794,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/CooperHewitt-6.png"
+          "path": "previews/East91-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/CooperHewitt-14.png"
+          "path": "previews/East91-14.png"
         }
       ],
-      "totalBytes": 2292944
+      "totalBytes": 2292944,
+      "previousNames": [
+        "CooperHewitt"
+      ]
     },
     {
       "name": "WPPrimeTime",
@@ -11164,13 +11188,13 @@
       "totalBytes": 7486673
     },
     {
-      "name": "Flamenco",
-      "title": "Flamenco",
-      "description": "Flamenco: monoline semi-serif slab with long extenders, by Luciano Vergara (Latinotype).",
+      "name": "Taranto",
+      "title": "Taranto",
+      "description": "Flamenco, rasterized: monoline semi-serif slab with long extenders, by Luciano Vergara (Latinotype).",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Flamenco-OFL.txt",
-      "licensePath": "licenses/Flamenco-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Taranto-OFL.txt",
+      "licensePath": "licenses/Taranto-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Flamenco)",
       "styles": [
         "regular"
@@ -11192,79 +11216,79 @@
       ],
       "files": [
         {
-          "name": "Flamenco_6.cpfont",
+          "name": "Taranto_6.cpfont",
           "pt": 6,
           "size": 14580,
           "crc32": 2045509189
         },
         {
-          "name": "Flamenco_7.cpfont",
+          "name": "Taranto_7.cpfont",
           "pt": 7,
           "size": 15657,
           "crc32": 3155355378
         },
         {
-          "name": "Flamenco_8.cpfont",
+          "name": "Taranto_8.cpfont",
           "pt": 8,
           "size": 16612,
           "crc32": 1288953348
         },
         {
-          "name": "Flamenco_9.cpfont",
+          "name": "Taranto_9.cpfont",
           "pt": 9,
           "size": 17560,
           "crc32": 1761429942
         },
         {
-          "name": "Flamenco_10.cpfont",
+          "name": "Taranto_10.cpfont",
           "pt": 10,
           "size": 18849,
           "crc32": 3948415629
         },
         {
-          "name": "Flamenco_11.cpfont",
+          "name": "Taranto_11.cpfont",
           "pt": 11,
           "size": 20087,
           "crc32": 1190306010
         },
         {
-          "name": "Flamenco_12.cpfont",
+          "name": "Taranto_12.cpfont",
           "pt": 12,
           "size": 21064,
           "crc32": 2087630985
         },
         {
-          "name": "Flamenco_13.cpfont",
+          "name": "Taranto_13.cpfont",
           "pt": 13,
           "size": 22719,
           "crc32": 3694863023
         },
         {
-          "name": "Flamenco_14.cpfont",
+          "name": "Taranto_14.cpfont",
           "pt": 14,
           "size": 24296,
           "crc32": 2044883092
         },
         {
-          "name": "Flamenco_15.cpfont",
+          "name": "Taranto_15.cpfont",
           "pt": 15,
           "size": 25988,
           "crc32": 3086767846
         },
         {
-          "name": "Flamenco_16.cpfont",
+          "name": "Taranto_16.cpfont",
           "pt": 16,
           "size": 28215,
           "crc32": 60143107
         },
         {
-          "name": "Flamenco_17.cpfont",
+          "name": "Taranto_17.cpfont",
           "pt": 17,
           "size": 29925,
           "crc32": 1450978654
         },
         {
-          "name": "Flamenco_18.cpfont",
+          "name": "Taranto_18.cpfont",
           "pt": 18,
           "size": 33040,
           "crc32": 3413207508
@@ -11273,14 +11297,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Flamenco-6.png"
+          "path": "previews/Taranto-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Flamenco-14.png"
+          "path": "previews/Taranto-14.png"
         }
       ],
-      "totalBytes": 288592
+      "totalBytes": 288592,
+      "previousNames": [
+        "Flamenco"
+      ]
     },
     {
       "name": "WPOrElse",
@@ -12488,13 +12515,13 @@
       "totalBytes": 204051
     },
     {
-      "name": "GentiumBook",
-      "title": "Gentium Book",
-      "description": "Gentium Book: SIL's literate serif in a slightly heavier weight, for Latin, Cyrillic and Greek.",
+      "name": "LatiumText",
+      "title": "Latium Text",
+      "description": "Gentium Book, rasterized: SIL's literate serif in a slightly heavier weight, for Latin, Cyrillic and Greek.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/GentiumBook-OFL.txt",
-      "licensePath": "licenses/GentiumBook-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/LatiumText-OFL.txt",
+      "licensePath": "licenses/LatiumText-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Gentium Book)",
       "styles": [
         "regular",
@@ -12519,104 +12546,107 @@
       ],
       "files": [
         {
-          "name": "GentiumBook_6.cpfont",
+          "name": "LatiumText_6.cpfont",
           "pt": 6,
-          "size": 60555,
-          "crc32": 2295761219
+          "size": 245238,
+          "crc32": 2576888966
         },
         {
-          "name": "GentiumBook_7.cpfont",
+          "name": "LatiumText_7.cpfont",
           "pt": 7,
-          "size": 67680,
-          "crc32": 3237307220
+          "size": 276246,
+          "crc32": 838750579
         },
         {
-          "name": "GentiumBook_8.cpfont",
+          "name": "LatiumText_8.cpfont",
           "pt": 8,
-          "size": 76333,
-          "crc32": 1406543518
+          "size": 312050,
+          "crc32": 3866544533
         },
         {
-          "name": "GentiumBook_9.cpfont",
+          "name": "LatiumText_9.cpfont",
           "pt": 9,
-          "size": 86478,
-          "crc32": 3223723791
+          "size": 354642,
+          "crc32": 146402615
         },
         {
-          "name": "GentiumBook_10.cpfont",
+          "name": "LatiumText_10.cpfont",
           "pt": 10,
-          "size": 97138,
-          "crc32": 3592850874
+          "size": 398368,
+          "crc32": 2267044844
         },
         {
-          "name": "GentiumBook_11.cpfont",
+          "name": "LatiumText_11.cpfont",
           "pt": 11,
-          "size": 108935,
-          "crc32": 3202828963
+          "size": 448125,
+          "crc32": 200448836
         },
         {
-          "name": "GentiumBook_12.cpfont",
+          "name": "LatiumText_12.cpfont",
           "pt": 12,
-          "size": 122785,
-          "crc32": 1322279235
+          "size": 502565,
+          "crc32": 3399307949
         },
         {
-          "name": "GentiumBook_13.cpfont",
+          "name": "LatiumText_13.cpfont",
           "pt": 13,
-          "size": 135931,
-          "crc32": 1427002018
+          "size": 557479,
+          "crc32": 601006544
         },
         {
-          "name": "GentiumBook_14.cpfont",
+          "name": "LatiumText_14.cpfont",
           "pt": 14,
-          "size": 150573,
-          "crc32": 847146676
+          "size": 618512,
+          "crc32": 16582357
         },
         {
-          "name": "GentiumBook_15.cpfont",
+          "name": "LatiumText_15.cpfont",
           "pt": 15,
-          "size": 165937,
-          "crc32": 4062597046
+          "size": 687256,
+          "crc32": 3445954088
         },
         {
-          "name": "GentiumBook_16.cpfont",
+          "name": "LatiumText_16.cpfont",
           "pt": 16,
-          "size": 184609,
-          "crc32": 184285429
+          "size": 763052,
+          "crc32": 2826890275
         },
         {
-          "name": "GentiumBook_17.cpfont",
+          "name": "LatiumText_17.cpfont",
           "pt": 17,
-          "size": 202832,
-          "crc32": 1170712012
+          "size": 834464,
+          "crc32": 2090785856
         },
         {
-          "name": "GentiumBook_18.cpfont",
+          "name": "LatiumText_18.cpfont",
           "pt": 18,
-          "size": 229118,
-          "crc32": 2444645838
+          "size": 947179,
+          "crc32": 2917483086
         }
       ],
       "previews": [
         {
           "pt": 6,
-          "path": "previews/GentiumBook-6.png"
+          "path": "previews/LatiumText-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/GentiumBook-14.png"
+          "path": "previews/LatiumText-14.png"
         }
       ],
-      "totalBytes": 1688904
+      "totalBytes": 6945176,
+      "previousNames": [
+        "GentiumBook"
+      ]
     },
     {
-      "name": "Gentium",
-      "title": "Gentium",
-      "description": "Gentium: SIL's book serif for Latin, Cyrillic and Greek.",
+      "name": "Latium",
+      "title": "Latium",
+      "description": "Gentium, rasterized: SIL's book serif for Latin, Cyrillic and Greek.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Gentium-OFL.txt",
-      "licensePath": "licenses/Gentium-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Latium-OFL.txt",
+      "licensePath": "licenses/Latium-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Gentium)",
       "styles": [
         "regular",
@@ -12641,79 +12671,79 @@
       ],
       "files": [
         {
-          "name": "Gentium_6.cpfont",
+          "name": "Latium_6.cpfont",
           "pt": 6,
           "size": 242203,
           "crc32": 3107589584
         },
         {
-          "name": "Gentium_7.cpfont",
+          "name": "Latium_7.cpfont",
           "pt": 7,
           "size": 271959,
           "crc32": 1596461092
         },
         {
-          "name": "Gentium_8.cpfont",
+          "name": "Latium_8.cpfont",
           "pt": 8,
           "size": 305957,
           "crc32": 1329602449
         },
         {
-          "name": "Gentium_9.cpfont",
+          "name": "Latium_9.cpfont",
           "pt": 9,
           "size": 348813,
           "crc32": 2299436342
         },
         {
-          "name": "Gentium_10.cpfont",
+          "name": "Latium_10.cpfont",
           "pt": 10,
           "size": 390567,
           "crc32": 1042077360
         },
         {
-          "name": "Gentium_11.cpfont",
+          "name": "Latium_11.cpfont",
           "pt": 11,
           "size": 438001,
           "crc32": 2409583415
         },
         {
-          "name": "Gentium_12.cpfont",
+          "name": "Latium_12.cpfont",
           "pt": 12,
           "size": 492806,
           "crc32": 1203459857
         },
         {
-          "name": "Gentium_13.cpfont",
+          "name": "Latium_13.cpfont",
           "pt": 13,
           "size": 544879,
           "crc32": 1001992375
         },
         {
-          "name": "Gentium_14.cpfont",
+          "name": "Latium_14.cpfont",
           "pt": 14,
           "size": 603657,
           "crc32": 3205491248
         },
         {
-          "name": "Gentium_15.cpfont",
+          "name": "Latium_15.cpfont",
           "pt": 15,
           "size": 671992,
           "crc32": 2660787804
         },
         {
-          "name": "Gentium_16.cpfont",
+          "name": "Latium_16.cpfont",
           "pt": 16,
           "size": 744555,
           "crc32": 4253368408
         },
         {
-          "name": "Gentium_17.cpfont",
+          "name": "Latium_17.cpfont",
           "pt": 17,
           "size": 813331,
           "crc32": 396390913
         },
         {
-          "name": "Gentium_18.cpfont",
+          "name": "Latium_18.cpfont",
           "pt": 18,
           "size": 922784,
           "crc32": 3322469707
@@ -12722,14 +12752,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Gentium-6.png"
+          "path": "previews/Latium-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Gentium-14.png"
+          "path": "previews/Latium-14.png"
         }
       ],
-      "totalBytes": 6791504
+      "totalBytes": 6791504,
+      "previousNames": [
+        "Gentium"
+      ]
     },
     {
       "name": "WPGeometry",
@@ -16481,13 +16514,13 @@
       "totalBytes": 4147037
     },
     {
-      "name": "JosefinSans",
-      "title": "Josefin Sans",
-      "description": "Geometric vintage sans in the 1920s style, by Santiago Orozco.",
+      "name": "LunaSans",
+      "title": "Luna Sans",
+      "description": "Josefin Sans, rasterized: geometric vintage sans in the 1920s style, by Santiago Orozco.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/JosefinSans-OFL.txt",
-      "licensePath": "licenses/JosefinSans-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/LunaSans-OFL.txt",
+      "licensePath": "licenses/LunaSans-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Josefin Sans)",
       "styles": [
         "regular",
@@ -16512,79 +16545,79 @@
       ],
       "files": [
         {
-          "name": "JosefinSans_6.cpfont",
+          "name": "LunaSans_6.cpfont",
           "pt": 6,
           "size": 98483,
           "crc32": 2243346473
         },
         {
-          "name": "JosefinSans_7.cpfont",
+          "name": "LunaSans_7.cpfont",
           "pt": 7,
           "size": 112033,
           "crc32": 2021530745
         },
         {
-          "name": "JosefinSans_8.cpfont",
+          "name": "LunaSans_8.cpfont",
           "pt": 8,
           "size": 128201,
           "crc32": 2983895091
         },
         {
-          "name": "JosefinSans_9.cpfont",
+          "name": "LunaSans_9.cpfont",
           "pt": 9,
           "size": 145214,
           "crc32": 4230014256
         },
         {
-          "name": "JosefinSans_10.cpfont",
+          "name": "LunaSans_10.cpfont",
           "pt": 10,
           "size": 164007,
           "crc32": 3863254624
         },
         {
-          "name": "JosefinSans_11.cpfont",
+          "name": "LunaSans_11.cpfont",
           "pt": 11,
           "size": 185072,
           "crc32": 3848692032
         },
         {
-          "name": "JosefinSans_12.cpfont",
+          "name": "LunaSans_12.cpfont",
           "pt": 12,
           "size": 208089,
           "crc32": 1065335102
         },
         {
-          "name": "JosefinSans_13.cpfont",
+          "name": "LunaSans_13.cpfont",
           "pt": 13,
           "size": 231276,
           "crc32": 3318470173
         },
         {
-          "name": "JosefinSans_14.cpfont",
+          "name": "LunaSans_14.cpfont",
           "pt": 14,
           "size": 259724,
           "crc32": 3111203914
         },
         {
-          "name": "JosefinSans_15.cpfont",
+          "name": "LunaSans_15.cpfont",
           "pt": 15,
           "size": 286758,
           "crc32": 882565812
         },
         {
-          "name": "JosefinSans_16.cpfont",
+          "name": "LunaSans_16.cpfont",
           "pt": 16,
           "size": 317046,
           "crc32": 2468235977
         },
         {
-          "name": "JosefinSans_17.cpfont",
+          "name": "LunaSans_17.cpfont",
           "pt": 17,
           "size": 350366,
           "crc32": 264940386
         },
         {
-          "name": "JosefinSans_18.cpfont",
+          "name": "LunaSans_18.cpfont",
           "pt": 18,
           "size": 385447,
           "crc32": 3696900707
@@ -16593,14 +16626,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/JosefinSans-6.png"
+          "path": "previews/LunaSans-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/JosefinSans-14.png"
+          "path": "previews/LunaSans-14.png"
         }
       ],
-      "totalBytes": 2871716
+      "totalBytes": 2871716,
+      "previousNames": [
+        "JosefinSans"
+      ]
     },
     {
       "name": "WPJasper",
@@ -18175,13 +18211,13 @@
       "totalBytes": 946160
     },
     {
-      "name": "Kurland",
-      "title": "Kurland",
-      "description": "Kurland: grunge sans by GGBotNet; regular and italic.",
+      "name": "Daugava",
+      "title": "Daugava",
+      "description": "Kurland, rasterized: grunge sans by GGBotNet; regular and italic.",
       "group": "Script",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Kurland-License.txt",
-      "licensePath": "licenses/Kurland-License.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Daugava-License.txt",
+      "licensePath": "licenses/Daugava-License.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Kurland)",
       "styles": [
         "regular",
@@ -18204,79 +18240,79 @@
       ],
       "files": [
         {
-          "name": "Kurland_6.cpfont",
+          "name": "Daugava_6.cpfont",
           "pt": 6,
           "size": 119890,
           "crc32": 4287067737
         },
         {
-          "name": "Kurland_7.cpfont",
+          "name": "Daugava_7.cpfont",
           "pt": 7,
           "size": 136158,
           "crc32": 3416036805
         },
         {
-          "name": "Kurland_8.cpfont",
+          "name": "Daugava_8.cpfont",
           "pt": 8,
           "size": 156337,
           "crc32": 4198417105
         },
         {
-          "name": "Kurland_9.cpfont",
+          "name": "Daugava_9.cpfont",
           "pt": 9,
           "size": 178439,
           "crc32": 1218529898
         },
         {
-          "name": "Kurland_10.cpfont",
+          "name": "Daugava_10.cpfont",
           "pt": 10,
           "size": 200906,
           "crc32": 3480681738
         },
         {
-          "name": "Kurland_11.cpfont",
+          "name": "Daugava_11.cpfont",
           "pt": 11,
           "size": 227665,
           "crc32": 1786058590
         },
         {
-          "name": "Kurland_12.cpfont",
+          "name": "Daugava_12.cpfont",
           "pt": 12,
           "size": 255807,
           "crc32": 3869077755
         },
         {
-          "name": "Kurland_13.cpfont",
+          "name": "Daugava_13.cpfont",
           "pt": 13,
           "size": 287574,
           "crc32": 4061905204
         },
         {
-          "name": "Kurland_14.cpfont",
+          "name": "Daugava_14.cpfont",
           "pt": 14,
           "size": 319168,
           "crc32": 3471336362
         },
         {
-          "name": "Kurland_15.cpfont",
+          "name": "Daugava_15.cpfont",
           "pt": 15,
           "size": 352263,
           "crc32": 2685546728
         },
         {
-          "name": "Kurland_16.cpfont",
+          "name": "Daugava_16.cpfont",
           "pt": 16,
           "size": 390916,
           "crc32": 1249144199
         },
         {
-          "name": "Kurland_17.cpfont",
+          "name": "Daugava_17.cpfont",
           "pt": 17,
           "size": 430321,
           "crc32": 3830574475
         },
         {
-          "name": "Kurland_18.cpfont",
+          "name": "Daugava_18.cpfont",
           "pt": 18,
           "size": 485762,
           "crc32": 587827784
@@ -18285,14 +18321,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Kurland-6.png"
+          "path": "previews/Daugava-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Kurland-14.png"
+          "path": "previews/Daugava-14.png"
         }
       ],
-      "totalBytes": 3541206
+      "totalBytes": 3541206,
+      "previousNames": [
+        "Kurland"
+      ]
     },
     {
       "name": "LINESeedJP",
@@ -19016,13 +19055,13 @@
       "totalBytes": 495758
     },
     {
-      "name": "Lato",
-      "title": "Lato",
-      "description": "Warm humanist sans by Łukasz Dziedzic, named after a Polish summer.",
+      "name": "Estio",
+      "title": "Estío",
+      "description": "Lato, rasterized: warm humanist sans by Łukasz Dziedzic, named after a Polish summer.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Lato-OFL.txt",
-      "licensePath": "licenses/Lato-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Estio-OFL.txt",
+      "licensePath": "licenses/Estio-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Lato)",
       "styles": [
         "regular",
@@ -19047,79 +19086,79 @@
       ],
       "files": [
         {
-          "name": "Lato_6.cpfont",
+          "name": "Estio_6.cpfont",
           "pt": 6,
           "size": 42002,
           "crc32": 3568638105
         },
         {
-          "name": "Lato_7.cpfont",
+          "name": "Estio_7.cpfont",
           "pt": 7,
           "size": 46529,
           "crc32": 4073359
         },
         {
-          "name": "Lato_8.cpfont",
+          "name": "Estio_8.cpfont",
           "pt": 8,
           "size": 52276,
           "crc32": 3536622595
         },
         {
-          "name": "Lato_9.cpfont",
+          "name": "Estio_9.cpfont",
           "pt": 9,
           "size": 58159,
           "crc32": 2051042973
         },
         {
-          "name": "Lato_10.cpfont",
+          "name": "Estio_10.cpfont",
           "pt": 10,
           "size": 64705,
           "crc32": 4204688541
         },
         {
-          "name": "Lato_11.cpfont",
+          "name": "Estio_11.cpfont",
           "pt": 11,
           "size": 72375,
           "crc32": 547626345
         },
         {
-          "name": "Lato_12.cpfont",
+          "name": "Estio_12.cpfont",
           "pt": 12,
           "size": 79621,
           "crc32": 3805249688
         },
         {
-          "name": "Lato_13.cpfont",
+          "name": "Estio_13.cpfont",
           "pt": 13,
           "size": 88330,
           "crc32": 3920935286
         },
         {
-          "name": "Lato_14.cpfont",
+          "name": "Estio_14.cpfont",
           "pt": 14,
           "size": 97415,
           "crc32": 2034984443
         },
         {
-          "name": "Lato_15.cpfont",
+          "name": "Estio_15.cpfont",
           "pt": 15,
           "size": 106364,
           "crc32": 1640405529
         },
         {
-          "name": "Lato_16.cpfont",
+          "name": "Estio_16.cpfont",
           "pt": 16,
           "size": 117683,
           "crc32": 1368646519
         },
         {
-          "name": "Lato_17.cpfont",
+          "name": "Estio_17.cpfont",
           "pt": 17,
           "size": 128026,
           "crc32": 448860360
         },
         {
-          "name": "Lato_18.cpfont",
+          "name": "Estio_18.cpfont",
           "pt": 18,
           "size": 148897,
           "crc32": 372699959
@@ -19128,14 +19167,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Lato-6.png"
+          "path": "previews/Estio-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Lato-14.png"
+          "path": "previews/Estio-14.png"
         }
       ],
-      "totalBytes": 1102382
+      "totalBytes": 1102382,
+      "previousNames": [
+        "Lato"
+      ]
     },
     {
       "name": "LeagueSpartan",
@@ -19618,7 +19660,10 @@
           "path": "previews/WPLuthor-14.png"
         }
       ],
-      "totalBytes": 1920742
+      "totalBytes": 1920742,
+      "tags": [
+        "dyslexia"
+      ]
     },
     {
       "name": "WPLibertinoMono",
@@ -20962,7 +21007,7 @@
     {
       "name": "Luciole",
       "title": "Luciole",
-      "description": "Luciole: sans with a large x-height by Laurent Bourcellier, made for low-vision readers.",
+      "description": "Luciole, rasterized: sans with a large x-height by Laurent Bourcellier and Jonathan Perez, made for low-vision readers.",
       "group": "Interface",
       "license": "CC-BY-4.0",
       "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Luciole-LICENSE.txt",
@@ -21079,7 +21124,10 @@
           "path": "previews/Luciole-14.png"
         }
       ],
-      "totalBytes": 3338192
+      "totalBytes": 3338192,
+      "tags": [
+        "low-vision"
+      ]
     },
     {
       "name": "WPMMINUS",
@@ -23268,13 +23316,13 @@
       "totalBytes": 2047453
     },
     {
-      "name": "Neuton",
-      "title": "Neuton",
-      "description": "Neuton: dark, compact serif with a Dutch flavour, by Brian M. Zick.",
+      "name": "Axiom",
+      "title": "Axiom",
+      "description": "Neuton, rasterized: dark, compact serif with a Dutch flavour, by Brian M. Zick.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Neuton-OFL.txt",
-      "licensePath": "licenses/Neuton-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Axiom-OFL.txt",
+      "licensePath": "licenses/Axiom-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Neuton)",
       "styles": [
         "regular",
@@ -23298,79 +23346,79 @@
       ],
       "files": [
         {
-          "name": "Neuton_6.cpfont",
+          "name": "Axiom_6.cpfont",
           "pt": 6,
           "size": 20691,
           "crc32": 2328773938
         },
         {
-          "name": "Neuton_7.cpfont",
+          "name": "Axiom_7.cpfont",
           "pt": 7,
           "size": 23237,
           "crc32": 867897408
         },
         {
-          "name": "Neuton_8.cpfont",
+          "name": "Axiom_8.cpfont",
           "pt": 8,
           "size": 26040,
           "crc32": 1899138824
         },
         {
-          "name": "Neuton_9.cpfont",
+          "name": "Axiom_9.cpfont",
           "pt": 9,
           "size": 29411,
           "crc32": 3545657953
         },
         {
-          "name": "Neuton_10.cpfont",
+          "name": "Axiom_10.cpfont",
           "pt": 10,
           "size": 33343,
           "crc32": 2273274308
         },
         {
-          "name": "Neuton_11.cpfont",
+          "name": "Axiom_11.cpfont",
           "pt": 11,
           "size": 37000,
           "crc32": 1477339553
         },
         {
-          "name": "Neuton_12.cpfont",
+          "name": "Axiom_12.cpfont",
           "pt": 12,
           "size": 41707,
           "crc32": 4099616930
         },
         {
-          "name": "Neuton_13.cpfont",
+          "name": "Axiom_13.cpfont",
           "pt": 13,
           "size": 46936,
           "crc32": 2280005281
         },
         {
-          "name": "Neuton_14.cpfont",
+          "name": "Axiom_14.cpfont",
           "pt": 14,
           "size": 52163,
           "crc32": 3418538981
         },
         {
-          "name": "Neuton_15.cpfont",
+          "name": "Axiom_15.cpfont",
           "pt": 15,
           "size": 58124,
           "crc32": 3152044811
         },
         {
-          "name": "Neuton_16.cpfont",
+          "name": "Axiom_16.cpfont",
           "pt": 16,
           "size": 64240,
           "crc32": 771351958
         },
         {
-          "name": "Neuton_17.cpfont",
+          "name": "Axiom_17.cpfont",
           "pt": 17,
           "size": 71518,
           "crc32": 3519495006
         },
         {
-          "name": "Neuton_18.cpfont",
+          "name": "Axiom_18.cpfont",
           "pt": 18,
           "size": 77208,
           "crc32": 1403802390
@@ -23379,14 +23427,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Neuton-6.png"
+          "path": "previews/Axiom-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Neuton-14.png"
+          "path": "previews/Axiom-14.png"
         }
       ],
-      "totalBytes": 581618
+      "totalBytes": 581618,
+      "previousNames": [
+        "Neuton"
+      ]
     },
     {
       "name": "NeverMindHand",
@@ -25196,7 +25247,10 @@
           "path": "previews/WPOD2-14.png"
         }
       ],
-      "totalBytes": 2852982
+      "totalBytes": 2852982,
+      "tags": [
+        "dyslexia"
+      ]
     },
     {
       "name": "WPOD4",
@@ -25318,7 +25372,10 @@
           "path": "previews/WPOD4-14.png"
         }
       ],
-      "totalBytes": 8149804
+      "totalBytes": 8149804,
+      "tags": [
+        "dyslexia"
+      ]
     },
     {
       "name": "WPGalaxy",
@@ -27617,13 +27674,13 @@
       "totalBytes": 797417
     },
     {
-      "name": "Raleway",
-      "title": "Raleway",
-      "description": "Elegant light sans begun by Matt McInerney, completed by Impallari Type.",
+      "name": "Boardwalk",
+      "title": "Boardwalk",
+      "description": "Raleway, rasterized: elegant light sans begun by Matt McInerney, completed by Impallari Type.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Raleway-OFL.txt",
-      "licensePath": "licenses/Raleway-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Boardwalk-OFL.txt",
+      "licensePath": "licenses/Boardwalk-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Raleway)",
       "styles": [
         "regular",
@@ -27648,79 +27705,79 @@
       ],
       "files": [
         {
-          "name": "Raleway_6.cpfont",
+          "name": "Boardwalk_6.cpfont",
           "pt": 6,
           "size": 232716,
           "crc32": 2970053904
         },
         {
-          "name": "Raleway_7.cpfont",
+          "name": "Boardwalk_7.cpfont",
           "pt": 7,
           "size": 255258,
           "crc32": 643798028
         },
         {
-          "name": "Raleway_8.cpfont",
+          "name": "Boardwalk_8.cpfont",
           "pt": 8,
           "size": 278737,
           "crc32": 3006869752
         },
         {
-          "name": "Raleway_9.cpfont",
+          "name": "Boardwalk_9.cpfont",
           "pt": 9,
           "size": 306576,
           "crc32": 2226397136
         },
         {
-          "name": "Raleway_10.cpfont",
+          "name": "Boardwalk_10.cpfont",
           "pt": 10,
           "size": 338229,
           "crc32": 964028285
         },
         {
-          "name": "Raleway_11.cpfont",
+          "name": "Boardwalk_11.cpfont",
           "pt": 11,
           "size": 370319,
           "crc32": 2883222325
         },
         {
-          "name": "Raleway_12.cpfont",
+          "name": "Boardwalk_12.cpfont",
           "pt": 12,
           "size": 410580,
           "crc32": 2778727349
         },
         {
-          "name": "Raleway_13.cpfont",
+          "name": "Boardwalk_13.cpfont",
           "pt": 13,
           "size": 445948,
           "crc32": 1941991936
         },
         {
-          "name": "Raleway_14.cpfont",
+          "name": "Boardwalk_14.cpfont",
           "pt": 14,
           "size": 488966,
           "crc32": 3356036651
         },
         {
-          "name": "Raleway_15.cpfont",
+          "name": "Boardwalk_15.cpfont",
           "pt": 15,
           "size": 535275,
           "crc32": 4245604446
         },
         {
-          "name": "Raleway_16.cpfont",
+          "name": "Boardwalk_16.cpfont",
           "pt": 16,
           "size": 578595,
           "crc32": 1144475644
         },
         {
-          "name": "Raleway_17.cpfont",
+          "name": "Boardwalk_17.cpfont",
           "pt": 17,
           "size": 633504,
           "crc32": 2047363420
         },
         {
-          "name": "Raleway_18.cpfont",
+          "name": "Boardwalk_18.cpfont",
           "pt": 18,
           "size": 717423,
           "crc32": 3078903964
@@ -27729,14 +27786,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Raleway-6.png"
+          "path": "previews/Boardwalk-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Raleway-14.png"
+          "path": "previews/Boardwalk-14.png"
         }
       ],
-      "totalBytes": 5592126
+      "totalBytes": 5592126,
+      "previousNames": [
+        "Raleway"
+      ]
     },
     {
       "name": "Readerly",
@@ -29564,13 +29624,13 @@
       "totalBytes": 2211156
     },
     {
-      "name": "Sanchez",
-      "title": "Sanchez",
-      "description": "Sanchez: rounded slab serif in the Rockwell manner, by Daniel Hernández (Latinotype).",
+      "name": "Ladrillo",
+      "title": "Ladrillo",
+      "description": "Sanchez, rasterized: rounded slab serif in the Rockwell manner, by Daniel Hernández (Latinotype).",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Sanchez-OFL.txt",
-      "licensePath": "licenses/Sanchez-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Ladrillo-OFL.txt",
+      "licensePath": "licenses/Ladrillo-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Sanchez)",
       "styles": [
         "regular",
@@ -29593,79 +29653,79 @@
       ],
       "files": [
         {
-          "name": "Sanchez_6.cpfont",
+          "name": "Ladrillo_6.cpfont",
           "pt": 6,
           "size": 35648,
           "crc32": 2261078608
         },
         {
-          "name": "Sanchez_7.cpfont",
+          "name": "Ladrillo_7.cpfont",
           "pt": 7,
           "size": 39808,
           "crc32": 2499013113
         },
         {
-          "name": "Sanchez_8.cpfont",
+          "name": "Ladrillo_8.cpfont",
           "pt": 8,
           "size": 45169,
           "crc32": 425254781
         },
         {
-          "name": "Sanchez_9.cpfont",
+          "name": "Ladrillo_9.cpfont",
           "pt": 9,
           "size": 50679,
           "crc32": 3492984789
         },
         {
-          "name": "Sanchez_10.cpfont",
+          "name": "Ladrillo_10.cpfont",
           "pt": 10,
           "size": 56530,
           "crc32": 2634100934
         },
         {
-          "name": "Sanchez_11.cpfont",
+          "name": "Ladrillo_11.cpfont",
           "pt": 11,
           "size": 62691,
           "crc32": 550471155
         },
         {
-          "name": "Sanchez_12.cpfont",
+          "name": "Ladrillo_12.cpfont",
           "pt": 12,
           "size": 69743,
           "crc32": 485821064
         },
         {
-          "name": "Sanchez_13.cpfont",
+          "name": "Ladrillo_13.cpfont",
           "pt": 13,
           "size": 76793,
           "crc32": 1387808531
         },
         {
-          "name": "Sanchez_14.cpfont",
+          "name": "Ladrillo_14.cpfont",
           "pt": 14,
           "size": 84435,
           "crc32": 2478615126
         },
         {
-          "name": "Sanchez_15.cpfont",
+          "name": "Ladrillo_15.cpfont",
           "pt": 15,
           "size": 93738,
           "crc32": 2494267197
         },
         {
-          "name": "Sanchez_16.cpfont",
+          "name": "Ladrillo_16.cpfont",
           "pt": 16,
           "size": 103057,
           "crc32": 3412676988
         },
         {
-          "name": "Sanchez_17.cpfont",
+          "name": "Ladrillo_17.cpfont",
           "pt": 17,
           "size": 113377,
           "crc32": 1062926211
         },
         {
-          "name": "Sanchez_18.cpfont",
+          "name": "Ladrillo_18.cpfont",
           "pt": 18,
           "size": 129031,
           "crc32": 1652316199
@@ -29674,14 +29734,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Sanchez-6.png"
+          "path": "previews/Ladrillo-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Sanchez-14.png"
+          "path": "previews/Ladrillo-14.png"
         }
       ],
-      "totalBytes": 960699
+      "totalBytes": 960699,
+      "previousNames": [
+        "Sanchez"
+      ]
     },
     {
       "name": "WPZenith",
@@ -30527,13 +30590,13 @@
       "totalBytes": 213476
     },
     {
-      "name": "Share",
-      "title": "Share",
-      "description": "Share: square-shouldered sans by Ralph du Carrois, with bold and italics.",
+      "name": "Reparto",
+      "title": "Reparto",
+      "description": "Share, rasterized: square-shouldered sans by Ralph du Carrois, with bold and italics.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Share-OFL.txt",
-      "licensePath": "licenses/Share-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Reparto-OFL.txt",
+      "licensePath": "licenses/Reparto-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Share)",
       "styles": [
         "regular",
@@ -30558,79 +30621,79 @@
       ],
       "files": [
         {
-          "name": "Share_6.cpfont",
+          "name": "Reparto_6.cpfont",
           "pt": 6,
           "size": 39699,
           "crc32": 3424020903
         },
         {
-          "name": "Share_7.cpfont",
+          "name": "Reparto_7.cpfont",
           "pt": 7,
           "size": 43699,
           "crc32": 2340135004
         },
         {
-          "name": "Share_8.cpfont",
+          "name": "Reparto_8.cpfont",
           "pt": 8,
           "size": 47077,
           "crc32": 2151708523
         },
         {
-          "name": "Share_9.cpfont",
+          "name": "Reparto_9.cpfont",
           "pt": 9,
           "size": 51614,
           "crc32": 628653682
         },
         {
-          "name": "Share_10.cpfont",
+          "name": "Reparto_10.cpfont",
           "pt": 10,
           "size": 57359,
           "crc32": 2012735825
         },
         {
-          "name": "Share_11.cpfont",
+          "name": "Reparto_11.cpfont",
           "pt": 11,
           "size": 62747,
           "crc32": 498962282
         },
         {
-          "name": "Share_12.cpfont",
+          "name": "Reparto_12.cpfont",
           "pt": 12,
           "size": 69415,
           "crc32": 1813836653
         },
         {
-          "name": "Share_13.cpfont",
+          "name": "Reparto_13.cpfont",
           "pt": 13,
           "size": 75875,
           "crc32": 648502243
         },
         {
-          "name": "Share_14.cpfont",
+          "name": "Reparto_14.cpfont",
           "pt": 14,
           "size": 81909,
           "crc32": 788329988
         },
         {
-          "name": "Share_15.cpfont",
+          "name": "Reparto_15.cpfont",
           "pt": 15,
           "size": 90261,
           "crc32": 2170099675
         },
         {
-          "name": "Share_16.cpfont",
+          "name": "Reparto_16.cpfont",
           "pt": 16,
           "size": 98340,
           "crc32": 3509041771
         },
         {
-          "name": "Share_17.cpfont",
+          "name": "Reparto_17.cpfont",
           "pt": 17,
           "size": 106307,
           "crc32": 2354903782
         },
         {
-          "name": "Share_18.cpfont",
+          "name": "Reparto_18.cpfont",
           "pt": 18,
           "size": 120777,
           "crc32": 1970284212
@@ -30639,14 +30702,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Share-6.png"
+          "path": "previews/Reparto-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Share-14.png"
+          "path": "previews/Reparto-14.png"
         }
       ],
-      "totalBytes": 945079
+      "totalBytes": 945079,
+      "previousNames": [
+        "Share"
+      ]
     },
     {
       "name": "WPSMincho",
@@ -35133,7 +35199,10 @@
           "path": "previews/WPSuperlegibleNext-14.png"
         }
       ],
-      "totalBytes": 2090642
+      "totalBytes": 2090642,
+      "tags": [
+        "low-vision"
+      ]
     },
     {
       "name": "WPBane",
@@ -36955,16 +37024,19 @@
           "path": "previews/Cadman-14.png"
         }
       ],
-      "totalBytes": 5310189
+      "totalBytes": 5310189,
+      "tags": [
+        "dyslexia"
+      ]
     },
     {
-      "name": "Coelacanth",
-      "title": "Coelacanth",
-      "description": "Coelacanth: Venetian-style book serif honouring Bruce Rogers' Centaur, by Ben Whitmore.",
+      "name": "Celacanto",
+      "title": "Celacanto",
+      "description": "Coelacanth, rasterized: Venetian-style book serif honouring Bruce Rogers' Centaur, by Ben Whitmore.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Coelacanth-LICENSE.md",
-      "licensePath": "licenses/Coelacanth-LICENSE.md",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Celacanto-LICENSE.md",
+      "licensePath": "licenses/Celacanto-LICENSE.md",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Coelacanth)",
       "styles": [
         "regular",
@@ -36989,79 +37061,79 @@
       ],
       "files": [
         {
-          "name": "Coelacanth_6.cpfont",
+          "name": "Celacanto_6.cpfont",
           "pt": 6,
           "size": 218453,
           "crc32": 3856387372
         },
         {
-          "name": "Coelacanth_7.cpfont",
+          "name": "Celacanto_7.cpfont",
           "pt": 7,
           "size": 251896,
           "crc32": 1259789870
         },
         {
-          "name": "Coelacanth_8.cpfont",
+          "name": "Celacanto_8.cpfont",
           "pt": 8,
           "size": 294705,
           "crc32": 666553655
         },
         {
-          "name": "Coelacanth_9.cpfont",
+          "name": "Celacanto_9.cpfont",
           "pt": 9,
           "size": 337020,
           "crc32": 2576809654
         },
         {
-          "name": "Coelacanth_10.cpfont",
+          "name": "Celacanto_10.cpfont",
           "pt": 10,
           "size": 383925,
           "crc32": 784489822
         },
         {
-          "name": "Coelacanth_11.cpfont",
+          "name": "Celacanto_11.cpfont",
           "pt": 11,
           "size": 442279,
           "crc32": 1853155581
         },
         {
-          "name": "Coelacanth_12.cpfont",
+          "name": "Celacanto_12.cpfont",
           "pt": 12,
           "size": 495743,
           "crc32": 923774835
         },
         {
-          "name": "Coelacanth_13.cpfont",
+          "name": "Celacanto_13.cpfont",
           "pt": 13,
           "size": 564309,
           "crc32": 2597753564
         },
         {
-          "name": "Coelacanth_14.cpfont",
+          "name": "Celacanto_14.cpfont",
           "pt": 14,
           "size": 629439,
           "crc32": 1125722098
         },
         {
-          "name": "Coelacanth_15.cpfont",
+          "name": "Celacanto_15.cpfont",
           "pt": 15,
           "size": 696946,
           "crc32": 3127933425
         },
         {
-          "name": "Coelacanth_16.cpfont",
+          "name": "Celacanto_16.cpfont",
           "pt": 16,
           "size": 778234,
           "crc32": 127881959
         },
         {
-          "name": "Coelacanth_17.cpfont",
+          "name": "Celacanto_17.cpfont",
           "pt": 17,
           "size": 858152,
           "crc32": 1432085290
         },
         {
-          "name": "Coelacanth_18.cpfont",
+          "name": "Celacanto_18.cpfont",
           "pt": 18,
           "size": 951636,
           "crc32": 676626102
@@ -37070,14 +37142,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Coelacanth-6.png"
+          "path": "previews/Celacanto-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Coelacanth-14.png"
+          "path": "previews/Celacanto-14.png"
         }
       ],
-      "totalBytes": 6902737
+      "totalBytes": 6902737,
+      "previousNames": [
+        "Coelacanth"
+      ]
     },
     {
       "name": "Giphurs",
@@ -37202,13 +37277,13 @@
       "totalBytes": 9309737
     },
     {
-      "name": "IBMPlexSans",
-      "title": "IBM Plex Sans",
-      "description": "IBM Plex Sans in its Text weight, IBM's interface sans by Bold Monday.",
+      "name": "StrandSans",
+      "title": "Strand Sans",
+      "description": "IBM Plex Sans, rasterized: in its Text weight, IBM's interface sans by Bold Monday.",
       "group": "Interface",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/IBMPlexSans-OFL.txt",
-      "licensePath": "licenses/IBMPlexSans-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/StrandSans-OFL.txt",
+      "licensePath": "licenses/StrandSans-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/IBM Plex Sans)",
       "styles": [
         "regular",
@@ -37233,79 +37308,79 @@
       ],
       "files": [
         {
-          "name": "IBMPlexSans_6.cpfont",
+          "name": "StrandSans_6.cpfont",
           "pt": 6,
           "size": 308268,
           "crc32": 811624874
         },
         {
-          "name": "IBMPlexSans_7.cpfont",
+          "name": "StrandSans_7.cpfont",
           "pt": 7,
           "size": 327267,
           "crc32": 2939988139
         },
         {
-          "name": "IBMPlexSans_8.cpfont",
+          "name": "StrandSans_8.cpfont",
           "pt": 8,
           "size": 352904,
           "crc32": 4019164039
         },
         {
-          "name": "IBMPlexSans_9.cpfont",
+          "name": "StrandSans_9.cpfont",
           "pt": 9,
           "size": 375992,
           "crc32": 528081679
         },
         {
-          "name": "IBMPlexSans_10.cpfont",
+          "name": "StrandSans_10.cpfont",
           "pt": 10,
           "size": 406676,
           "crc32": 2428782992
         },
         {
-          "name": "IBMPlexSans_11.cpfont",
+          "name": "StrandSans_11.cpfont",
           "pt": 11,
           "size": 435511,
           "crc32": 2905968313
         },
         {
-          "name": "IBMPlexSans_12.cpfont",
+          "name": "StrandSans_12.cpfont",
           "pt": 12,
           "size": 467966,
           "crc32": 2035232638
         },
         {
-          "name": "IBMPlexSans_13.cpfont",
+          "name": "StrandSans_13.cpfont",
           "pt": 13,
           "size": 505639,
           "crc32": 1074072016
         },
         {
-          "name": "IBMPlexSans_14.cpfont",
+          "name": "StrandSans_14.cpfont",
           "pt": 14,
           "size": 540883,
           "crc32": 1659299595
         },
         {
-          "name": "IBMPlexSans_15.cpfont",
+          "name": "StrandSans_15.cpfont",
           "pt": 15,
           "size": 586769,
           "crc32": 614256871
         },
         {
-          "name": "IBMPlexSans_16.cpfont",
+          "name": "StrandSans_16.cpfont",
           "pt": 16,
           "size": 627623,
           "crc32": 2004228135
         },
         {
-          "name": "IBMPlexSans_17.cpfont",
+          "name": "StrandSans_17.cpfont",
           "pt": 17,
           "size": 675733,
           "crc32": 411733202
         },
         {
-          "name": "IBMPlexSans_18.cpfont",
+          "name": "StrandSans_18.cpfont",
           "pt": 18,
           "size": 756520,
           "crc32": 2082638597
@@ -37314,14 +37389,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/IBMPlexSans-6.png"
+          "path": "previews/StrandSans-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/IBMPlexSans-14.png"
+          "path": "previews/StrandSans-14.png"
         }
       ],
-      "totalBytes": 6367751
+      "totalBytes": 6367751,
+      "previousNames": [
+        "IBMPlexSans"
+      ]
     },
     {
       "name": "Irradiant",
@@ -37931,13 +38009,13 @@
       "totalBytes": 1682516
     },
     {
-      "name": "Marta",
-      "title": "Marta",
-      "description": "Marta: sturdy serif by Michael Chereda; regular, bold and italic.",
+      "name": "Paloma",
+      "title": "Paloma",
+      "description": "Marta, rasterized: sturdy serif by Michael Chereda; regular, bold and italic.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Marta-OFL.txt",
-      "licensePath": "licenses/Marta-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Paloma-OFL.txt",
+      "licensePath": "licenses/Paloma-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Marta)",
       "styles": [
         "regular",
@@ -37961,79 +38039,79 @@
       ],
       "files": [
         {
-          "name": "Marta_6.cpfont",
+          "name": "Paloma_6.cpfont",
           "pt": 6,
           "size": 76516,
           "crc32": 4294639874
         },
         {
-          "name": "Marta_7.cpfont",
+          "name": "Paloma_7.cpfont",
           "pt": 7,
           "size": 87353,
           "crc32": 481612876
         },
         {
-          "name": "Marta_8.cpfont",
+          "name": "Paloma_8.cpfont",
           "pt": 8,
           "size": 97633,
           "crc32": 3979349898
         },
         {
-          "name": "Marta_9.cpfont",
+          "name": "Paloma_9.cpfont",
           "pt": 9,
           "size": 109794,
           "crc32": 2196318529
         },
         {
-          "name": "Marta_10.cpfont",
+          "name": "Paloma_10.cpfont",
           "pt": 10,
           "size": 125309,
           "crc32": 2663341537
         },
         {
-          "name": "Marta_11.cpfont",
+          "name": "Paloma_11.cpfont",
           "pt": 11,
           "size": 139625,
           "crc32": 655581559
         },
         {
-          "name": "Marta_12.cpfont",
+          "name": "Paloma_12.cpfont",
           "pt": 12,
           "size": 158288,
           "crc32": 29251389
         },
         {
-          "name": "Marta_13.cpfont",
+          "name": "Paloma_13.cpfont",
           "pt": 13,
           "size": 174266,
           "crc32": 4179619552
         },
         {
-          "name": "Marta_14.cpfont",
+          "name": "Paloma_14.cpfont",
           "pt": 14,
           "size": 194304,
           "crc32": 3198971979
         },
         {
-          "name": "Marta_15.cpfont",
+          "name": "Paloma_15.cpfont",
           "pt": 15,
           "size": 214435,
           "crc32": 511144112
         },
         {
-          "name": "Marta_16.cpfont",
+          "name": "Paloma_16.cpfont",
           "pt": 16,
           "size": 235862,
           "crc32": 1443383215
         },
         {
-          "name": "Marta_17.cpfont",
+          "name": "Paloma_17.cpfont",
           "pt": 17,
           "size": 260563,
           "crc32": 3265000319
         },
         {
-          "name": "Marta_18.cpfont",
+          "name": "Paloma_18.cpfont",
           "pt": 18,
           "size": 284715,
           "crc32": 2105025448
@@ -38042,14 +38120,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Marta-6.png"
+          "path": "previews/Paloma-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Marta-14.png"
+          "path": "previews/Paloma-14.png"
         }
       ],
-      "totalBytes": 2158663
+      "totalBytes": 2158663,
+      "previousNames": [
+        "Marta"
+      ]
     },
     {
       "name": "MinyaNouvelle",
@@ -39019,13 +39100,13 @@
       "totalBytes": 1575724
     },
     {
-      "name": "Temprano",
-      "title": "Temprano",
-      "description": "Temprano: slab serif by Sergio Navarro; regular and bold.",
+      "name": "Madrugada",
+      "title": "Madrugada",
+      "description": "Temprano, rasterized: slab serif by Sergio Navarro; regular and bold.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Temprano-OFL.txt",
-      "licensePath": "licenses/Temprano-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Madrugada-OFL.txt",
+      "licensePath": "licenses/Madrugada-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Temprano)",
       "styles": [
         "regular",
@@ -39048,79 +39129,79 @@
       ],
       "files": [
         {
-          "name": "Temprano_6.cpfont",
+          "name": "Madrugada_6.cpfont",
           "pt": 6,
           "size": 22623,
           "crc32": 1814989328
         },
         {
-          "name": "Temprano_7.cpfont",
+          "name": "Madrugada_7.cpfont",
           "pt": 7,
           "size": 25013,
           "crc32": 3964148341
         },
         {
-          "name": "Temprano_8.cpfont",
+          "name": "Madrugada_8.cpfont",
           "pt": 8,
           "size": 27105,
           "crc32": 1841657037
         },
         {
-          "name": "Temprano_9.cpfont",
+          "name": "Madrugada_9.cpfont",
           "pt": 9,
           "size": 30092,
           "crc32": 408952112
         },
         {
-          "name": "Temprano_10.cpfont",
+          "name": "Madrugada_10.cpfont",
           "pt": 10,
           "size": 32544,
           "crc32": 1191189815
         },
         {
-          "name": "Temprano_11.cpfont",
+          "name": "Madrugada_11.cpfont",
           "pt": 11,
           "size": 36223,
           "crc32": 141618657
         },
         {
-          "name": "Temprano_12.cpfont",
+          "name": "Madrugada_12.cpfont",
           "pt": 12,
           "size": 39539,
           "crc32": 1428987043
         },
         {
-          "name": "Temprano_13.cpfont",
+          "name": "Madrugada_13.cpfont",
           "pt": 13,
           "size": 43527,
           "crc32": 3739990305
         },
         {
-          "name": "Temprano_14.cpfont",
+          "name": "Madrugada_14.cpfont",
           "pt": 14,
           "size": 47486,
           "crc32": 69780539
         },
         {
-          "name": "Temprano_15.cpfont",
+          "name": "Madrugada_15.cpfont",
           "pt": 15,
           "size": 52306,
           "crc32": 1335525490
         },
         {
-          "name": "Temprano_16.cpfont",
+          "name": "Madrugada_16.cpfont",
           "pt": 16,
           "size": 56769,
           "crc32": 3263693228
         },
         {
-          "name": "Temprano_17.cpfont",
+          "name": "Madrugada_17.cpfont",
           "pt": 17,
           "size": 62461,
           "crc32": 2710717791
         },
         {
-          "name": "Temprano_18.cpfont",
+          "name": "Madrugada_18.cpfont",
           "pt": 18,
           "size": 67012,
           "crc32": 411415847
@@ -39129,23 +39210,26 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Temprano-6.png"
+          "path": "previews/Madrugada-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Temprano-14.png"
+          "path": "previews/Madrugada-14.png"
         }
       ],
-      "totalBytes": 542700
+      "totalBytes": 542700,
+      "previousNames": [
+        "Temprano"
+      ]
     },
     {
-      "name": "Turpis",
-      "title": "Turpis",
-      "description": "Turpis: narrow sans by GGBotNet.",
+      "name": "Gracilis",
+      "title": "Gracilis",
+      "description": "Turpis, rasterized: narrow sans by GGBotNet.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Turpis-OFL.txt",
-      "licensePath": "licenses/Turpis-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Gracilis-OFL.txt",
+      "licensePath": "licenses/Gracilis-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Turpis)",
       "styles": [
         "regular",
@@ -39168,79 +39252,79 @@
       ],
       "files": [
         {
-          "name": "Turpis_6.cpfont",
+          "name": "Gracilis_6.cpfont",
           "pt": 6,
           "size": 32988,
           "crc32": 3371962851
         },
         {
-          "name": "Turpis_7.cpfont",
+          "name": "Gracilis_7.cpfont",
           "pt": 7,
           "size": 35375,
           "crc32": 1284583022
         },
         {
-          "name": "Turpis_8.cpfont",
+          "name": "Gracilis_8.cpfont",
           "pt": 8,
           "size": 44087,
           "crc32": 4096614732
         },
         {
-          "name": "Turpis_9.cpfont",
+          "name": "Gracilis_9.cpfont",
           "pt": 9,
           "size": 49538,
           "crc32": 3497629620
         },
         {
-          "name": "Turpis_10.cpfont",
+          "name": "Gracilis_10.cpfont",
           "pt": 10,
           "size": 55414,
           "crc32": 117691446
         },
         {
-          "name": "Turpis_11.cpfont",
+          "name": "Gracilis_11.cpfont",
           "pt": 11,
           "size": 62709,
           "crc32": 897363825
         },
         {
-          "name": "Turpis_12.cpfont",
+          "name": "Gracilis_12.cpfont",
           "pt": 12,
           "size": 68781,
           "crc32": 1707281655
         },
         {
-          "name": "Turpis_13.cpfont",
+          "name": "Gracilis_13.cpfont",
           "pt": 13,
           "size": 76470,
           "crc32": 3520035781
         },
         {
-          "name": "Turpis_14.cpfont",
+          "name": "Gracilis_14.cpfont",
           "pt": 14,
           "size": 84533,
           "crc32": 2471367469
         },
         {
-          "name": "Turpis_15.cpfont",
+          "name": "Gracilis_15.cpfont",
           "pt": 15,
           "size": 93851,
           "crc32": 3308295953
         },
         {
-          "name": "Turpis_16.cpfont",
+          "name": "Gracilis_16.cpfont",
           "pt": 16,
           "size": 104701,
           "crc32": 2785413765
         },
         {
-          "name": "Turpis_17.cpfont",
+          "name": "Gracilis_17.cpfont",
           "pt": 17,
           "size": 119683,
           "crc32": 1128703856
         },
         {
-          "name": "Turpis_18.cpfont",
+          "name": "Gracilis_18.cpfont",
           "pt": 18,
           "size": 133692,
           "crc32": 3638568027
@@ -39249,23 +39333,26 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Turpis-6.png"
+          "path": "previews/Gracilis-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Turpis-14.png"
+          "path": "previews/Gracilis-14.png"
         }
       ],
-      "totalBytes": 961822
+      "totalBytes": 961822,
+      "previousNames": [
+        "Turpis"
+      ]
     },
     {
-      "name": "Walleye",
-      "title": "Walleye",
-      "description": "Walleye: narrow serif by Nathanael Bonnell.",
+      "name": "Vitreus",
+      "title": "Vitreus",
+      "description": "Walleye, rasterized: narrow serif by Nathanael Bonnell.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Walleye-OFL.txt",
-      "licensePath": "licenses/Walleye-OFL.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Vitreus-OFL.txt",
+      "licensePath": "licenses/Vitreus-OFL.txt",
       "source": "Chairzard/WP-Fonts (Unmodified Fonts/Walleye)",
       "styles": [
         "regular",
@@ -39290,79 +39377,79 @@
       ],
       "files": [
         {
-          "name": "Walleye_6.cpfont",
+          "name": "Vitreus_6.cpfont",
           "pt": 6,
           "size": 219012,
           "crc32": 28894529
         },
         {
-          "name": "Walleye_7.cpfont",
+          "name": "Vitreus_7.cpfont",
           "pt": 7,
           "size": 234145,
           "crc32": 2199646546
         },
         {
-          "name": "Walleye_8.cpfont",
+          "name": "Vitreus_8.cpfont",
           "pt": 8,
           "size": 248854,
           "crc32": 348199170
         },
         {
-          "name": "Walleye_9.cpfont",
+          "name": "Vitreus_9.cpfont",
           "pt": 9,
           "size": 264826,
           "crc32": 4283047674
         },
         {
-          "name": "Walleye_10.cpfont",
+          "name": "Vitreus_10.cpfont",
           "pt": 10,
           "size": 286044,
           "crc32": 1996623304
         },
         {
-          "name": "Walleye_11.cpfont",
+          "name": "Vitreus_11.cpfont",
           "pt": 11,
           "size": 306353,
           "crc32": 607417761
         },
         {
-          "name": "Walleye_12.cpfont",
+          "name": "Vitreus_12.cpfont",
           "pt": 12,
           "size": 326971,
           "crc32": 2784381104
         },
         {
-          "name": "Walleye_13.cpfont",
+          "name": "Vitreus_13.cpfont",
           "pt": 13,
           "size": 352361,
           "crc32": 3957572117
         },
         {
-          "name": "Walleye_14.cpfont",
+          "name": "Vitreus_14.cpfont",
           "pt": 14,
           "size": 379412,
           "crc32": 2304741820
         },
         {
-          "name": "Walleye_15.cpfont",
+          "name": "Vitreus_15.cpfont",
           "pt": 15,
           "size": 414054,
           "crc32": 3215372051
         },
         {
-          "name": "Walleye_16.cpfont",
+          "name": "Vitreus_16.cpfont",
           "pt": 16,
           "size": 444991,
           "crc32": 3498045596
         },
         {
-          "name": "Walleye_17.cpfont",
+          "name": "Vitreus_17.cpfont",
           "pt": 17,
           "size": 479318,
           "crc32": 1772166027
         },
         {
-          "name": "Walleye_18.cpfont",
+          "name": "Vitreus_18.cpfont",
           "pt": 18,
           "size": 510999,
           "crc32": 2704013781
@@ -39371,14 +39458,142 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/Walleye-6.png"
+          "path": "previews/Vitreus-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/Walleye-14.png"
+          "path": "previews/Vitreus-14.png"
         }
       ],
-      "totalBytes": 4467340
+      "totalBytes": 4467340,
+      "previousNames": [
+        "Walleye"
+      ]
+    },
+    {
+      "name": "AtkinsonHyperlegible",
+      "title": "Atkinson Hyperlegible",
+      "description": "Atkinson Hyperlegible: the Braille Institute's low-vision sans of 2020, told apart by shape rather than size.",
+      "group": "Reading",
+      "license": "OFL",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/AtkinsonHyperlegible-OFL.txt",
+      "licensePath": "licenses/AtkinsonHyperlegible-OFL.txt",
+      "source": "google/fonts@5e5a3e04a1af8effa6e5708e4e963a49faff93ab (ofl/atkinsonhyperlegible)",
+      "styles": [
+        "regular",
+        "bold",
+        "italic",
+        "bolditalic"
+      ],
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "files": [
+        {
+          "name": "AtkinsonHyperlegible_6.cpfont",
+          "pt": 6,
+          "size": 60880,
+          "crc32": 3482078533
+        },
+        {
+          "name": "AtkinsonHyperlegible_7.cpfont",
+          "pt": 7,
+          "size": 67853,
+          "crc32": 50471422
+        },
+        {
+          "name": "AtkinsonHyperlegible_8.cpfont",
+          "pt": 8,
+          "size": 75605,
+          "crc32": 3589890889
+        },
+        {
+          "name": "AtkinsonHyperlegible_9.cpfont",
+          "pt": 9,
+          "size": 83767,
+          "crc32": 1872301675
+        },
+        {
+          "name": "AtkinsonHyperlegible_10.cpfont",
+          "pt": 10,
+          "size": 92902,
+          "crc32": 2492179321
+        },
+        {
+          "name": "AtkinsonHyperlegible_11.cpfont",
+          "pt": 11,
+          "size": 103300,
+          "crc32": 4127115423
+        },
+        {
+          "name": "AtkinsonHyperlegible_12.cpfont",
+          "pt": 12,
+          "size": 113769,
+          "crc32": 3440606167
+        },
+        {
+          "name": "AtkinsonHyperlegible_13.cpfont",
+          "pt": 13,
+          "size": 126277,
+          "crc32": 817893016
+        },
+        {
+          "name": "AtkinsonHyperlegible_14.cpfont",
+          "pt": 14,
+          "size": 139422,
+          "crc32": 1931806335
+        },
+        {
+          "name": "AtkinsonHyperlegible_15.cpfont",
+          "pt": 15,
+          "size": 151978,
+          "crc32": 212666665
+        },
+        {
+          "name": "AtkinsonHyperlegible_16.cpfont",
+          "pt": 16,
+          "size": 165963,
+          "crc32": 4093261614
+        },
+        {
+          "name": "AtkinsonHyperlegible_17.cpfont",
+          "pt": 17,
+          "size": 182031,
+          "crc32": 2492136391
+        },
+        {
+          "name": "AtkinsonHyperlegible_18.cpfont",
+          "pt": 18,
+          "size": 206538,
+          "crc32": 2147877336
+        }
+      ],
+      "previews": [
+        {
+          "pt": 6,
+          "path": "previews/AtkinsonHyperlegible-6.png"
+        },
+        {
+          "pt": 14,
+          "path": "previews/AtkinsonHyperlegible-14.png"
+        }
+      ],
+      "totalBytes": 1570285,
+      "tags": [
+        "low-vision"
+      ]
     }
   ]
 }
