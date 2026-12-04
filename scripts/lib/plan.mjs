@@ -8,6 +8,26 @@ export const STYLES = ['Regular', 'Bold', 'Italic', 'BoldItalic'];
 // What families.json may say in a family's `hinting`, CrossGlyph's values.
 export const HINTING_MODES = ['normal', 'light', 'none', 'auto'];
 
+// The tags a family may carry, each resting on its designers' own statement.
+export const TAGS = ['dyslexia', 'low-vision', 'literacy'];
+
+// The one spelling of a family name the reader can show.
+export const NAME_RE = /^[A-Za-z0-9_-]+$/;
+
+// True for a family built from a repository of its own (or at a fixed commit
+// of it), every download checked against the hashes it declares.
+export const isPinned = (fam) => Boolean(fam.upstream || fam.upstreamRef);
+
+// What a catalogue entry carries beyond the fields every entry has: `tags`,
+// and the names the family was published under before it was renamed.
+export function catalogExtras(fam) {
+  const out = {};
+  // Lists only: a kept entry passes through here too.
+  if (Array.isArray(fam.tags) && fam.tags.length) out.tags = [...fam.tags];
+  if (Array.isArray(fam.renamedFrom) && fam.renamedFrom.length) out.previousNames = [...fam.renamedFrom];
+  return out;
+}
+
 // The upstream file a style comes from. families.json may map styles to exact
 // upstream filenames (OTF extensions, TeX-style -Roman base faces).
 export function sourceFile(fam, style) {
