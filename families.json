@@ -274,10 +274,10 @@
       }
     },
     {
-      "name": "Andika",
+      "name": "Cartilla",
       "source": "Unmodified Fonts/Andika",
-      "title": "Andika",
-      "description": "SIL's literacy sans, with simple, open letterforms for beginner readers.",
+      "title": "Cartilla",
+      "description": "Andika, rasterized: SIL's literacy sans, with simple, open letterforms for beginner readers.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "tags": [
@@ -288,7 +288,10 @@
         "bold": "Andika-Bold.ttf",
         "italic": "Andika-Italic.ttf",
         "bolditalic": "Andika-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Andika"
+      ]
     },
     {
       "name": "WPFourChan",
@@ -464,16 +467,19 @@
       }
     },
     {
-      "name": "BadComic",
+      "name": "GagPanel",
       "source": "Unmodified Fonts/Bad Comic",
-      "title": "Bad Comic",
-      "description": "Bad Comic: hand-lettered comic face by GGBotNet; regular and italic.",
+      "title": "Gag Panel",
+      "description": "Bad Comic, rasterized: hand-lettered comic face by GGBotNet; regular and italic.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "BadComic-Regular.ttf",
         "italic": "BadComic-Italic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "BadComic"
+      ]
     },
     {
       "name": "WPBasilisk",
@@ -546,16 +552,19 @@
       }
     },
     {
-      "name": "Bezovka",
+      "name": "Elderberry",
       "source": "Unmodified Fonts/Bezovka",
-      "title": "Bezovka",
-      "description": "Bezovka: grotesque with an Art Nouveau lean, by Ondřej Trégler (Pils Type).",
+      "title": "Elderberry",
+      "description": "Bezovka, rasterized: grotesque with an Art Nouveau lean, by Ondřej Trégler (Pils Type).",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Bezovka-Regular.ttf",
         "bold": "Bezovka-Bold.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Bezovka"
+      ]
     },
     {
       "name": "WPBxtter",
@@ -611,16 +620,19 @@
       }
     },
     {
-      "name": "CabinSketch",
+      "name": "Aframe",
       "source": "Unmodified Fonts/Cabin Sketch",
-      "title": "Cabin Sketch",
-      "description": "Hand-drawn sketch variant of Impallari's Cabin; regular and bold.",
+      "title": "Aframe",
+      "description": "Cabin Sketch, rasterized: hand-drawn sketch variant of Impallari's Cabin; regular and bold.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "CabinSketch-Regular.ttf",
         "bold": "CabinSketch-Bold.ttf"
-      }
+      },
+      "renamedFrom": [
+        "CabinSketch"
+      ]
     },
     {
       "name": "Cabin",
@@ -705,10 +717,10 @@
       }
     },
     {
-      "name": "Charis",
+      "name": "Gratia",
       "source": "Unmodified Fonts/Charis",
-      "title": "Charis",
-      "description": "Charis SIL: Charter-derived text font by SIL for Latin and Cyrillic.",
+      "title": "Gratia",
+      "description": "Charis SIL, rasterized: Charter-derived text font by SIL for Latin and Cyrillic.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -716,7 +728,10 @@
         "bold": "Charis-Bold.ttf",
         "italic": "Charis-Italic.ttf",
         "bolditalic": "Charis-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Charis"
+      ]
     },
     {
       "name": "WPRedDye",
@@ -733,10 +748,10 @@
       }
     },
     {
-      "name": "Cochineal",
+      "name": "Kermes",
       "source": "Unmodified Fonts/Cochineal",
-      "title": "Cochineal",
-      "description": "Cochineal: Michael Sharpe's fork of Crimson (Sebastian Kosch), a garalde book serif for TeX.",
+      "title": "Kermes",
+      "description": "Cochineal, rasterized: Michael Sharpe's fork of Crimson (Sebastian Kosch), a garalde book serif for TeX.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -744,7 +759,10 @@
         "bold": "Cochineal-Bold.otf",
         "italic": "Cochineal-Italic.otf",
         "bolditalic": "Cochineal-BoldItalic.otf"
-      }
+      },
+      "renamedFrom": [
+        "Cochineal"
+      ]
     },
     {
       "name": "WPCoherent",
@@ -810,10 +828,10 @@
       }
     },
     {
-      "name": "CooperHewitt",
+      "name": "East91",
       "source": "Unmodified Fonts/Cooper Hewitt",
-      "title": "Cooper Hewitt",
-      "description": "The Cooper Hewitt museum's geometric sans, drawn by Village Type.",
+      "title": "East 91",
+      "description": "Cooper Hewitt, rasterized: the museum's geometric sans, drawn by Village Type.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -821,7 +839,10 @@
         "bold": "CooperHewitt-Bold.otf",
         "italic": "CooperHewitt-BookItalic.otf",
         "bolditalic": "CooperHewitt-BoldItalic.otf"
-      }
+      },
+      "renamedFrom": [
+        "CooperHewitt"
+      ]
     },
     {
       "name": "WPPrimeTime",
@@ -1181,15 +1202,18 @@
       }
     },
     {
-      "name": "Flamenco",
+      "name": "Taranto",
       "source": "Unmodified Fonts/Flamenco",
-      "title": "Flamenco",
-      "description": "Flamenco: monoline semi-serif slab with long extenders, by Luciano Vergara (Latinotype).",
+      "title": "Taranto",
+      "description": "Flamenco, rasterized: monoline semi-serif slab with long extenders, by Luciano Vergara (Latinotype).",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Flamenco-Regular.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Flamenco"
+      ]
     },
     {
       "name": "WPOrElse",
@@ -1319,10 +1343,10 @@
       }
     },
     {
-      "name": "GentiumBook",
+      "name": "LatiumText",
       "source": "Unmodified Fonts/Gentium Book",
-      "title": "Gentium Book",
-      "description": "Gentium Book: SIL's literate serif in a slightly heavier weight, for Latin, Cyrillic and Greek.",
+      "title": "Latium Text",
+      "description": "Gentium Book, rasterized: SIL's literate serif in a slightly heavier weight, for Latin, Cyrillic and Greek.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -1330,13 +1354,16 @@
         "bold": "GentiumBook-Bold.ttf",
         "italic": "GentiumBook-Italic.ttf",
         "bolditalic": "GentiumBook-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "GentiumBook"
+      ]
     },
     {
-      "name": "Gentium",
+      "name": "Latium",
       "source": "Unmodified Fonts/Gentium",
-      "title": "Gentium",
-      "description": "Gentium: SIL's book serif for Latin, Cyrillic and Greek.",
+      "title": "Latium",
+      "description": "Gentium, rasterized: SIL's book serif for Latin, Cyrillic and Greek.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -1344,7 +1371,10 @@
         "bold": "Gentium-Bold.ttf",
         "italic": "Gentium-Italic.ttf",
         "bolditalic": "Gentium-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Gentium"
+      ]
     },
     {
       "name": "WPGeometry",
@@ -1750,10 +1780,10 @@
       }
     },
     {
-      "name": "JosefinSans",
+      "name": "LunaSans",
       "source": "Unmodified Fonts/Josefin Sans",
-      "title": "Josefin Sans",
-      "description": "Geometric vintage sans in the 1920s style, by Santiago Orozco.",
+      "title": "Luna Sans",
+      "description": "Josefin Sans, rasterized: geometric vintage sans in the 1920s style, by Santiago Orozco.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -1761,7 +1791,10 @@
         "bold": "JosefinSans-Bold.ttf",
         "italic": "JosefinSans-Italic.ttf",
         "bolditalic": "JosefinSans-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "JosefinSans"
+      ]
     },
     {
       "name": "WPJasper",
@@ -1932,16 +1965,19 @@
       }
     },
     {
-      "name": "Kurland",
+      "name": "Daugava",
       "source": "Unmodified Fonts/Kurland",
-      "title": "Kurland",
-      "description": "Kurland: grunge sans by GGBotNet; regular and italic.",
+      "title": "Daugava",
+      "description": "Kurland, rasterized: grunge sans by GGBotNet; regular and italic.",
       "license": "see license file",
       "licenseFile": "License.txt",
       "files": {
         "regular": "Kurland-Regular.ttf",
         "italic": "Kurland-Italic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Kurland"
+      ]
     },
     {
       "name": "LINESeedJP",
@@ -2019,10 +2055,10 @@
       }
     },
     {
-      "name": "Lato",
+      "name": "Estio",
       "source": "Unmodified Fonts/Lato",
-      "title": "Lato",
-      "description": "Warm humanist sans by Łukasz Dziedzic, named after a Polish summer.",
+      "title": "Estío",
+      "description": "Lato, rasterized: warm humanist sans by Łukasz Dziedzic, named after a Polish summer.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -2030,7 +2066,10 @@
         "bold": "Lato-Bold.ttf",
         "italic": "Lato-Italic.ttf",
         "bolditalic": "Lato-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Lato"
+      ]
     },
     {
       "name": "LeagueSpartan",
@@ -2497,17 +2536,20 @@
       }
     },
     {
-      "name": "Neuton",
+      "name": "Axiom",
       "source": "Unmodified Fonts/Neuton",
-      "title": "Neuton",
-      "description": "Neuton: dark, compact serif with a Dutch flavour, by Brian M. Zick.",
+      "title": "Axiom",
+      "description": "Neuton, rasterized: dark, compact serif with a Dutch flavour, by Brian M. Zick.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Neuton-Regular.ttf",
         "bold": "Neuton-Bold.ttf",
         "italic": "Neuton-Italic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Neuton"
+      ]
     },
     {
       "name": "NeverMindHand",
@@ -2964,10 +3006,10 @@
       }
     },
     {
-      "name": "Raleway",
+      "name": "Boardwalk",
       "source": "Unmodified Fonts/Raleway",
-      "title": "Raleway",
-      "description": "Elegant light sans begun by Matt McInerney, completed by Impallari Type.",
+      "title": "Boardwalk",
+      "description": "Raleway, rasterized: elegant light sans begun by Matt McInerney, completed by Impallari Type.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -2975,7 +3017,10 @@
         "bold": "Raleway-Bold.ttf",
         "italic": "Raleway-Italic.ttf",
         "bolditalic": "Raleway-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Raleway"
+      ]
     },
     {
       "name": "Readerly",
@@ -3183,16 +3228,19 @@
       }
     },
     {
-      "name": "Sanchez",
+      "name": "Ladrillo",
       "source": "Unmodified Fonts/Sanchez",
-      "title": "Sanchez",
-      "description": "Sanchez: rounded slab serif in the Rockwell manner, by Daniel Hernández (Latinotype).",
+      "title": "Ladrillo",
+      "description": "Sanchez, rasterized: rounded slab serif in the Rockwell manner, by Daniel Hernández (Latinotype).",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Sanchez-Regular.ttf",
         "italic": "Sanchez-Italic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Sanchez"
+      ]
     },
     {
       "name": "WPZenith",
@@ -3282,10 +3330,10 @@
       }
     },
     {
-      "name": "Share",
+      "name": "Reparto",
       "source": "Unmodified Fonts/Share",
-      "title": "Share",
-      "description": "Share: square-shouldered sans by Ralph du Carrois, with bold and italics.",
+      "title": "Reparto",
+      "description": "Share, rasterized: square-shouldered sans by Ralph du Carrois, with bold and italics.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
@@ -3293,7 +3341,10 @@
         "bold": "Share-Bold.ttf",
         "italic": "Share-Italic.ttf",
         "bolditalic": "Share-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Share"
+      ]
     },
     {
       "name": "WPSMincho",
@@ -3997,10 +4048,10 @@
       }
     },
     {
-      "name": "Coelacanth",
+      "name": "Celacanto",
       "source": "Unmodified Fonts/Coelacanth",
-      "title": "Coelacanth",
-      "description": "Coelacanth: Venetian-style book serif honouring Bruce Rogers' Centaur, by Ben Whitmore.",
+      "title": "Celacanto",
+      "description": "Coelacanth, rasterized: Venetian-style book serif honouring Bruce Rogers' Centaur, by Ben Whitmore.",
       "license": "see license file",
       "licenseFile": "LICENSE.md",
       "files": {
@@ -4008,7 +4059,10 @@
         "bold": "Coelacanth-Bold.otf",
         "italic": "Coelacanth-It.otf",
         "bolditalic": "Coelacanth-BoldIt.otf"
-      }
+      },
+      "renamedFrom": [
+        "Coelacanth"
+      ]
     },
     {
       "name": "Giphurs",
@@ -4025,10 +4079,10 @@
       }
     },
     {
-      "name": "IBMPlexSans",
+      "name": "StrandSans",
       "source": "Unmodified Fonts/IBM Plex Sans",
-      "title": "IBM Plex Sans",
-      "description": "IBM Plex Sans in its Text weight, IBM's interface sans by Bold Monday.",
+      "title": "Strand Sans",
+      "description": "IBM Plex Sans, rasterized: in its Text weight, IBM's interface sans by Bold Monday.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
       "files": {
@@ -4036,7 +4090,10 @@
         "bold": "IBMPlexSans-Bold.ttf",
         "italic": "IBMPlexSans-TextItalic.ttf",
         "bolditalic": "IBMPlexSans-BoldItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "IBMPlexSans"
+      ]
     },
     {
       "name": "Irradiant",
@@ -4112,17 +4169,20 @@
       }
     },
     {
-      "name": "Marta",
+      "name": "Paloma",
       "source": "Unmodified Fonts/Marta",
-      "title": "Marta",
-      "description": "Marta: sturdy serif by Michael Chereda; regular, bold and italic.",
+      "title": "Paloma",
+      "description": "Marta, rasterized: sturdy serif by Michael Chereda; regular, bold and italic.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Marta_Regular.otf",
         "bold": "Marta_Bold.otf",
         "italic": "Marta_Italic.otf"
-      }
+      },
+      "renamedFrom": [
+        "Marta"
+      ]
     },
     {
       "name": "MinyaNouvelle",
@@ -4234,34 +4294,40 @@
       }
     },
     {
-      "name": "Temprano",
+      "name": "Madrugada",
       "source": "Unmodified Fonts/Temprano",
-      "title": "Temprano",
-      "description": "Temprano: slab serif by Sergio Navarro; regular and bold.",
+      "title": "Madrugada",
+      "description": "Temprano, rasterized: slab serif by Sergio Navarro; regular and bold.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Temprano.otf",
         "bold": "TempranoBold.otf"
-      }
+      },
+      "renamedFrom": [
+        "Temprano"
+      ]
     },
     {
-      "name": "Turpis",
+      "name": "Gracilis",
       "source": "Unmodified Fonts/Turpis",
-      "title": "Turpis",
-      "description": "Turpis: narrow sans by GGBotNet.",
+      "title": "Gracilis",
+      "description": "Turpis, rasterized: narrow sans by GGBotNet.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "Turpis.ttf",
         "italic": "TurpisItalic.ttf"
-      }
+      },
+      "renamedFrom": [
+        "Turpis"
+      ]
     },
     {
-      "name": "Walleye",
+      "name": "Vitreus",
       "source": "Unmodified Fonts/Walleye",
-      "title": "Walleye",
-      "description": "Walleye: narrow serif by Nathanael Bonnell.",
+      "title": "Vitreus",
+      "description": "Walleye, rasterized: narrow serif by Nathanael Bonnell.",
       "license": "OFL",
       "licenseFile": "OFL.txt",
       "files": {
@@ -4269,7 +4335,10 @@
         "bold": "Walleye-Bold.otf",
         "italic": "Walleye-Italic.otf",
         "bolditalic": "Walleye-BoldItalic.otf"
-      }
+      },
+      "renamedFrom": [
+        "Walleye"
+      ]
     },
     {
       "name": "AtkinsonHyperlegible",
