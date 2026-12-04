@@ -21,9 +21,10 @@ selected families and sizes straight to `/.fonts/<Familia>/` on the SD card.
 |---|---|
 | `families.json` | Curated allowlist + build settings. **This is the input you edit.** |
 | `scripts/gen-families.mjs` | Resyncs `families.json` with the upstream WP-Fonts tree. |
+| `scripts/rename-family.mjs` | Renames a family in `families.json`, keeping its former name. |
 | `scripts/build-fonts.mjs` | Plans and builds what changed (dependency-free Node 20+). |
 | `scripts/publish-binaries.mjs` | Publishes the changed binaries to the `fonts` branch. |
-| `scripts/lib/` | The parts that are unit-tested: plan, license, publishing, upstream tree, `.cpfont` reader. |
+| `scripts/lib/` | The parts that are unit-tested: the plan, the families and their validation, the resync, licenses and reserved names, publishing, the upstream tree, the `.cpfont` reader. |
 | `scripts/preview-page.py` | Renders a preview with the family's own settings (used for a family that sets `hinting`). |
 | `catalog/fonts.json` | Generated catalog: families, sizes, files with `size`+`crc32`, preview paths. |
 | `catalog/build-state.json` | What each published family was built from (its input fingerprint). |
@@ -43,12 +44,22 @@ selected families and sizes straight to `/.fonts/<Familia>/` on the SD card.
    It lists every folder upstream that ships a Regular face and a license and
    is not declared yet, the entries whose styles upstream changed, and the
    ones whose folder is gone. Run it without `--dry-run` to add them
-   (`--prune` also drops the stale ones). For a source that is not WP-Fonts,
-   add an entry to `families.json` by hand.
+   (`--prune` also drops the stale ones). A family pinned to another
+   repository (below) is not looked for in WP-Fonts.
+
+   **From another repository.** Add the entry by hand, pinned to a commit of
+   that repository: `upstream` and `upstreamRef` (a full commit sha), `source`
+   as the folder inside it, `files` as for any family, and `sha256` with the
+   hash of every file the build fetches — `regular` and `license` at the
+   least, the other styles when the family has them. Nothing of a pinned
+   family is used unchecked: a file that is missing, or whose hash differs,
+   fails the family by name. Its fingerprint is made of those hashes, so a new
+   commit means a new `upstreamRef`, and a rebuild of that family alone.
 
 2. Write its `description` — one line on what the typeface is and how it
-   reads — and check that `name` matches `[A-Za-z0-9_-]+` (firmware
-   constraint).
+   reads — check that `name` matches `[A-Za-z0-9_-]+` (firmware
+   constraint), and that its license does not reserve that name (see
+   [Licenses](#licenses)).
 
 3. Try it locally:
 
@@ -67,6 +78,13 @@ selected families and sizes straight to `/.fonts/<Familia>/` on the SD card.
 4. Commit. CI builds the new family, publishes its `.cpfont` files to the
    `fonts` branch and commits the regenerated catalog, previews and licenses
    back to `main`.
+
+### Tags
+
+`tags` says what a family is for: `dyslexia`, `low-vision` or `literacy`.
+The catalog carries them as they are, for the plugin to filter on. They rest
+on the designers' own statements about a typeface, not on this catalog's
+judgement of it.
 
 ## How the build stays incremental
 
@@ -87,6 +105,11 @@ families were verified with. A new CrossGlyph version therefore means a new
 
 A family that fails to build is retried on every run and reported by name; a
 family removed from `families.json` leaves the catalog and the published set.
+An entry that does not validate, or that fails the name check under
+[Licenses](#licenses), is kept as published and reported with its reason,
+and never built. A renamed family's former name leaves the catalog and the
+published set only once the new name is published: until then the old files
+keep serving, and the run says which names it kept.
 The run goes red only for a problem it has not reported before, so one broken
 upstream folder cannot turn every weekly run red.
 
@@ -133,5 +156,25 @@ File Transfer opens), then pick the family under Settings → Font on the reader
 Fonts keep their upstream licenses; the per-family files live in
 [`licenses/`](licenses/). The catalog names each license from the text of
 that file, not from its name, and links to it. The build and CI code in this
-repo are MIT. WP-Fonts renames its modified families to respect the reserved
-font names of the originals — keep those names when adding families from it.
+repo are MIT.
+
+A font converted to `.cpfont` is a Modified Version under the OFL, and a
+Modified Version may not carry a Reserved Font Name of its license as the
+name the reader shows. So a family of this catalog that is named after one —
+its own, or one an ancestor of it reserves — is renamed:
+
+```sh
+node scripts/rename-family.mjs <from> <to> --description "…"
+```
+
+The entry keeps its former name in `renamedFrom`, the catalog lists it as
+`previousNames`, and the build retires the old files once the new name is
+published. Where the holder of the name agreed in writing that it stays,
+that agreement is recorded in the entry's `rfnOverride` and quoted here (no
+entry carries one today).
+
+The build reads every family's license and checks its name against the
+Reserved Font Names it declares: a family not yet published under one is not
+built; one already published is kept and listed while `rfnStrict` is `false`
+in `families.json`. The names of the families WP-Fonts renamed itself are
+kept under that flag until their author has answered for them.
