@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createHash } from 'node:crypto';
-import { carriedOver, familyFingerprint, planBuild, STYLES, toRetire } from '../scripts/lib/plan.mjs';
+import { carriedOver, familyConfs, familyFingerprint, planBuild, STYLES, toRetire } from '../scripts/lib/plan.mjs';
 
 const TOOL = '0.9.1';
 const fam = (name, extra = {}) => ({
@@ -323,4 +323,13 @@ test('a renamed family retires its old name once the new one is published', () =
   assert.deepEqual(retire({ full: false }), []);
   // A name nobody renames from goes as before; the union is sorted and single.
   assert.deepEqual(retire({ planRetired: ['C', 'Lato'], undeclared: ['C'] }), ['C']);
+});
+
+test('only a hinted family that this run builds gets a conf of its own', () => {
+  const cfg = config([fam('WPGalatians', { hinting: 'auto' }), fam('AtkinsonHyperlegible'), fam('Light', { hinting: 'light' })]);
+  // CrossGlyph resolves every conf in the folder against the fonts on disk: one
+  // for a family whose sources an incremental run did not download fails all.
+  assert.deepEqual(familyConfs(cfg, ['AtkinsonHyperlegible']), {});
+  assert.deepEqual(familyConfs(cfg, ['AtkinsonHyperlegible', 'WPGalatians']), { WPGalatians: 'auto' });
+  assert.deepEqual(familyConfs(cfg, ['WPGalatians', 'Light']), { WPGalatians: 'auto', Light: 'light' });
 });

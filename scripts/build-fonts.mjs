@@ -19,6 +19,12 @@
 // what it is built with: it becomes a conf of its own for CrossGlyph, and a
 // change to it rebuilds the family.
 //
+// A family may be pinned to a repository of its own (`upstream`, `upstreamRef`)
+// and then declares the sha256 of each of its files: nothing of it is used
+// unchecked. An entry that does not validate is reported and never built. A
+// family may not carry a Reserved Font Name of its licence: a new one is
+// refused, one already published is kept and listed while `rfnStrict` is off.
+//
 // Usage:
 //   node scripts/build-fonts.mjs [--base-url URL] [--raw-base URL]
 //       [--jobs N] [--only name,name] [--force] [--catalog-only]
@@ -43,8 +49,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { blankGlyphs, isUnusable, readCpfont } from './lib/cpfont.mjs';
 import { fetchTree } from './lib/github-tree.mjs';
-import { classifyLicense, licenseLink } from './lib/license.mjs';
-import { carriedOver, HINTING_MODES, isNewProblem, planBuild, sourceFile, STYLES } from './lib/plan.mjs';
+import { checkDownload, validateConfig } from './lib/families.mjs';
+import { classifyLicense, licenseLink, reservedNameHits, rfnDecision, rfnMessage } from './lib/license.mjs';
+import { carriedOver, catalogExtras, familyConfs, HINTING_MODES, isNewProblem, isPinned, planBuild, sourceFile, STYLES, toRetire } from './lib/plan.mjs';
 import { fetchPublished } from './lib/published.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -260,13 +267,16 @@ function said(text) {
 // an earlier copy can never leak into the new build. A family without a
 // Regular face is reported, not thrown: it must not sink the other families.
 async function fetchSources(config, families) {
-  const raw = `https://raw.githubusercontent.com/${config.upstream}/${config.upstreamRef}/`;
   const summary = [];
   await mapLimit(families, OPTS.jobs, async (fam) => {
     const famDir = join(ROOT, 'workspace', 'fonts', fam.name);
     await rm(famDir, { recursive: true, force: true });
     await rm(join(CPFONTS, fam.name), { recursive: true, force: true });
     await mkdir(famDir, { recursive: true });
+    // A pinned family comes from a repository of its own, at a fixed commit.
+    const raw = `https://raw.githubusercontent.com/${fam.upstream || config.upstream}/${fam.upstreamRef || config.upstreamRef}/`;
+    const pinned = isPinned(fam);
+    const hashes = (pinned && fam.sha256) || {};
     const styles = [];
     let error = null;
     for (const style of STYLES) {
@@ -275,21 +285,44 @@ async function fetchSources(config, families) {
       // the standard <Name>-<Style> stem so crossglyph resolves the family.
       const src = sourceFile(fam, style);
       const local = `${fam.name}-${style}.${src.toLowerCase().endsWith('.otf') ? 'otf' : 'ttf'}`;
+      // A pinned family fetches what it declares a hash for, and nothing else.
+      if (pinned && hashes[style.toLowerCase()] === undefined) {
+        if (style === 'Regular') error = 'a pinned family must declare sha256.regular';
+        continue;
+      }
       try {
-        await fetchBin(`${raw}${encPath(fam.source)}/${encPath(src)}`, join(famDir, local));
+        const bytes = await fetchBin(`${raw}${encPath(fam.source)}/${encPath(src)}`, join(famDir, local));
+        const problem = pinned ? checkDownload(src, bytes, hashes[style.toLowerCase()]) : null;
+        if (problem) throw new Error(problem);
         styles.push(style);
       } catch (e) {
-        if (style === 'Regular') { error = `no Regular face upstream (${e.message})`; break; }
+        if (style === 'Regular' || pinned) {
+          error = pinned ? e.message : `no Regular face upstream (${e.message})`;
+          break;
+        }
       }
     }
+    const licFile = join(ROOT, 'licenses', `${fam.name}-${fam.licenseFile}`);
     if (!error && fam.licenseFile) {
       try {
         await mkdir(join(ROOT, 'licenses'), { recursive: true });
         // licenseUrl overrides the WP-Fonts folder (for families whose
         // upstream folder ships no license file).
         const licUrl = fam.licenseUrl || `${raw}${encPath(fam.source)}/${encPath(fam.licenseFile)}`;
-        await fetchBin(licUrl, join(ROOT, 'licenses', `${fam.name}-${fam.licenseFile}`));
-      } catch (e) { log(`  note: ${fam.name}: license file not fetched (${e.message})`); }
+        const bytes = await fetchBin(licUrl, licFile);
+        if (pinned) {
+          const problem = checkDownload(fam.licenseFile, bytes, hashes.license);
+          if (problem) throw new Error(problem);
+        }
+      } catch (e) {
+        if (!pinned) log(`  note: ${fam.name}: license file not fetched (${e.message})`);
+        else {
+          // One of a pinned family's checked files: unchecked, it is not left
+          // in licenses/ either.
+          error = `license file: ${e.message}`;
+          await rm(licFile, { force: true });
+        }
+      }
     }
     summary.push({ fam, styles, error });
     log(`  ${fam.name}: ${error ? 'FAILED: ' + error : styles.join(', ')}`);
@@ -300,8 +333,11 @@ async function fetchSources(config, families) {
 // `all.conf` holds what every family shares. A family with a `hinting` of its
 // own gets a conf that inherits from it and overrides that one key — for a
 // font whose instructions make CrossGlyph's default hinting collapse its
-// outlines. One that no longer needs it loses the file.
-async function writeConf(config) {
+// outlines. Only the families this run builds get theirs, and every other
+// conf goes (one a family no longer needs included): CrossGlyph resolves each
+// conf against the fonts on disk, so one for a family whose sources were not
+// downloaded fails the whole build.
+async function writeConf(config, names) {
   const confDir = join(ROOT, 'workspace', 'fonts', 'conf');
   await mkdir(confDir, { recursive: true });
   const note = '# Generated by scripts/build-fonts.mjs — edit families.json instead.\n';
@@ -309,10 +345,13 @@ async function writeConf(config) {
     note +
     `sizes = ${config.sizes.join(' ')}\n` +
     `intervals = ${config.intervals}\n`);
-  for (const fam of config.families) {
-    const file = join(confDir, `${fam.name}.conf`);
-    if (fam.hinting) await writeFile(file, `${note}hinting = ${fam.hinting}\n`);
-    else await rm(file, { force: true });
+  const confs = familyConfs(config, names);
+  for (const file of await readdir(confDir)) {
+    if (file === 'all.conf' || !file.endsWith('.conf')) continue;
+    const path = join(confDir, file);
+    const hinting = confs[file.slice(0, -'.conf'.length)];
+    if (hinting) await writeFile(path, `${note}hinting = ${hinting}\n`);
+    else await rm(path, { force: true });
   }
 }
 
@@ -330,12 +369,12 @@ function hasCompleteOutput(config, name) {
 async function buildFamilies(config, sources, failed) {
   if (!sources.length) return;
   await ensureCrossglyph();
-  await writeConf(config);
+  const names = sources.map((s) => s.fam.name);
+  await writeConf(config, names);
   const buildArgs = ['build', '--force',
     '--fonts', join(ROOT, 'workspace', 'fonts'),
     '--out', CPFONTS,
     '-j', String(OPTS.jobs)];
-  const names = sources.map((s) => s.fam.name);
 
   // One invocation builds the whole batch; --force keeps a stale crossglyph
   // cache in a local workspace from passing an old rasterization off as new.
@@ -415,34 +454,52 @@ async function renderPreviews(config, sources) {
 
 // ---- catalog, state and report ---------------------------------------------
 
+// The text of a family's license file as this run has it — fetched now, or in
+// an earlier run. Null when there is none to read.
+async function licenseText(fam) {
+  if (!fam.licenseFile) return null;
+  try { return await readFile(join(ROOT, 'licenses', `${fam.name}-${fam.licenseFile}`), 'utf8'); } catch { return null; }
+}
+
 // What the catalog says of a family's license: the file shipped with the
 // binaries, classified by its text. What families.json asserts only stands
 // when there is no file to read.
 async function licenseOf(fam) {
-  try {
-    const path = `licenses/${fam.name}-${fam.licenseFile}`;
-    const text = await readFile(join(ROOT, path), 'utf8');
-    return { license: classifyLicense(text) || 'Other', licenseUrl: licenseLink(OPTS.rawBase, path) };
-  } catch (e) { return null; } // not fetched locally, or none declared
+  const text = await licenseText(fam);
+  if (text === null) return null; // not fetched locally, or none declared
+  const path = `licenses/${fam.name}-${fam.licenseFile}`;
+  return { license: classifyLicense(text) || 'Other', licenseUrl: licenseLink(OPTS.rawBase, path) };
 }
 
 // Joins what this run built with what earlier runs published: a family that
 // was not rebuilt keeps its catalog entry, its published files and its group.
-async function compose(config, plan, sources, failed, previousCatalog, published) {
+// `checks` says how the reserved-name check went for the report.
+async function compose(config, plan, sources, failed, previousCatalog, published, checks = {}) {
   await mkdir(join(DIST, 'assets'), { recursive: true });
   const previous = new Map((previousCatalog && previousCatalog.families || []).map((f) => [f.name, f]));
-  const built = new Set(sources.filter((s) => !s.error).map((s) => s.fam.name));
-  // Gone from families.json: leaves the catalog and the published set. Only
-  // a full build run retires — it is the one that can remove what was
-  // published; --catalog-only and --only carry the entry over as it was.
+  // Fetched without an error and not failed since: what this run publishes.
+  const built = new Set(sources.filter((s) => !s.error && !failed.has(s.fam.name)).map((s) => s.fam.name));
+  // Gone from families.json: leaves the catalog and the published set — unless
+  // it is a renamed family's former name whose new name is not out yet. Only
+  // a full build run retires: it is the one that can remove what was
+  // published; --catalog-only and --only carry the entries over as they were.
   const undeclared = carriedOver(config, previousCatalog);
   const full = !OPTS.catalogOnly && !OPTS.only;
-  const retired = full ? [...new Set([...plan.retired, ...undeclared.map((f) => f.name)])].sort() : [];
+  const retired = toRetire({
+    config, planRetired: plan.retired, undeclared: undeclared.map((f) => f.name),
+    built, catalogNames: new Set(previous.keys()), full,
+  });
+  const held = undeclared.filter((f) => !retired.includes(f.name));
+  const renamedTo = new Map(); // a former name -> the family that left it
+  for (const fam of config.families) for (const old of fam.renamedFrom || []) renamedTo.set(old, fam.name);
   const families = [];
   const stateFamilies = {};
   const add = [];
   const remove = new Set();
-  const report = { built: [], kept: 0, failed: [], missing: [], retired, newProblems: [] };
+  const report = {
+    built: [], kept: 0, failed: [], missing: [], invalid: [], rfn: [], held: [],
+    rfnKept: checks.rfnKept, rfnStrict: checks.rfnStrict, newProblems: [], retired,
+  };
 
   for (const name of retired) {
     const old = previous.get(name);
@@ -456,8 +513,12 @@ async function compose(config, plan, sources, failed, previousCatalog, published
   for (const row of plan.rows) {
     const fam = row.fam;
     const old = previous.get(fam.name);
-    const prev = row.prev; // what an earlier run recorded, if anything
-    const source = `${config.upstream} (${fam.source})`;
+    const prev = row.prev; // what an earlier run recorded, if any
+    // Where a family comes from, as the catalog says it: a pinned family from
+    // a repository of its own.
+    const source = isPinned(fam)
+      ? `${fam.upstream || config.upstream}@${fam.upstreamRef || config.upstreamRef} (${fam.source})`
+      : `${config.upstream} (${fam.source})`;
 
     if (row.action === 'build' && !failed.has(fam.name) && built.has(fam.name)) {
       const files = [];
@@ -492,6 +553,7 @@ async function compose(config, plan, sources, failed, previousCatalog, published
           .filter((pt) => existsSync(join(ROOT, 'previews', `${fam.name}-${pt}.png`)))
           .map((pt) => ({ pt, path: `previews/${fam.name}-${pt}.png` })),
         totalBytes: files.reduce((n, f) => n + f.size, 0),
+        ...catalogExtras(fam),
       });
       stateFamilies[fam.name] = { fingerprint: row.fingerprint, status: 'built', group, output: Object.fromEntries(files.map((f) => [f.name, f.sha])) };
       report.built.push(fam.name);
@@ -505,19 +567,24 @@ async function compose(config, plan, sources, failed, previousCatalog, published
     // users; only the record changes.
     const attempted = row.action === 'build' && !OPTS.catalogOnly;
     const problem = attempted ? 'failed' : row.problem;
+    // An entry the validator, or the name check, refused says why it did — this run.
     const reason = attempted ? failed.get(fam.name) || 'not built'
-      : (prev && prev.reason) || (problem === 'missing' ? `no longer in ${config.upstream} at "${fam.source}"` : undefined);
+      : row.reason || (prev && prev.reason) || (problem === 'missing' ? `no longer in ${config.upstream} at "${fam.source}"` : undefined);
     if (isNewProblem(row, problem)) report.newProblems.push({ name: fam.name, problem, reason });
     if (attempted) report.failed.push({ name: fam.name, reason });
     else if (problem === 'missing') report.missing.push({ name: fam.name, reason });
+    else if (problem === 'invalid') report.invalid.push({ name: fam.name, reason });
+    else if (problem === 'rfn') report.rfn.push({ name: fam.name, reason });
 
     if (old) {
       // A description, title or license edited in families.json reaches the
-      // catalog without a rebuild; so does a license text reclassified.
+      // catalog without a rebuild; so does a license text reclassified. Tags
+      // and former names come from families.json alone.
       const read = await licenseOf(fam);
-      families.push({ ...old, title: fam.title, description: fam.description || old.description, source,
+      const { tags, previousNames, ...rest } = old;
+      families.push({ ...rest, title: fam.title, description: fam.description || old.description, source,
         license: (read && read.license) || (fam.license !== 'see license file' && fam.license) || old.license,
-        licenseUrl: (read && read.licenseUrl) || old.licenseUrl });
+        licenseUrl: (read && read.licenseUrl) || old.licenseUrl, ...catalogExtras(fam) });
       report.kept++;
       if (attempted) log(`  kept the previous build of ${fam.name} (this run failed: ${reason})`);
     }
@@ -534,9 +601,16 @@ async function compose(config, plan, sources, failed, previousCatalog, published
     }
   }
 
-  if (!full) {
-    families.push(...undeclared);
-    report.kept += undeclared.length;
+  // What this run does not retire stays in the catalog as it was: the former
+  // name of a renamed family until its new name is out — readers still have
+  // the old one — and, in a run that retires nothing, everything else too.
+  families.push(...held);
+  report.kept += held.length;
+  for (const f of held) {
+    const until = renamedTo.get(f.name);
+    if (!until) continue;
+    report.held.push({ name: f.name, reason: `until ${until} is published` });
+    log(`  kept ${f.name} until ${until} is published`);
   }
 
   const unchanged = JSON.stringify(families) === JSON.stringify(previousCatalog && previousCatalog.families) && !add.length && !remove.size;
@@ -566,8 +640,15 @@ function summary(report) {
   };
   section('New problems', report.newProblems);
   section('Failed to build', report.failed);
+  section('Invalid in families.json', report.invalid || []);
+  section('Reserved Font Names', report.rfn || []);
   section('Missing upstream', report.missing);
   if (report.retired.length) out.push('', '**Retired**', '', `* ${report.retired.join(', ')}`);
+  section('Kept until renamed', report.held || []);
+  // A report from before the name check says nothing about it.
+  if (report.rfnKept !== undefined) {
+    out.push('', `Reserved Font Names: ${report.rfnKept} families are published under a reserved name (rfnStrict ${report.rfnStrict ? 'on' : 'off'})`);
+  }
   return out.join('\n');
 }
 
@@ -615,6 +696,9 @@ const badHinting = config.families.filter((f) => f.hinting && !HINTING_MODES.inc
 if (badHinting.length) {
   throw new Error(`hinting must be one of ${HINTING_MODES.join(', ')}: ${badHinting.map((f) => `${f.name} (${f.hinting})`).join(', ')}`);
 }
+// An entry that does not validate is reported and never built; the rest go on.
+const invalid = validateConfig(config);
+for (const [name, errs] of invalid) log(`  invalid ${name}: ${errs.join('; ')}`);
 
 log('1/5 plan…');
 const shas = fetchTree(config.upstream, config.upstreamRef);
@@ -622,9 +706,12 @@ const previousState = OPTS.force ? null : await readJsonOrNull(STATE);
 // What the `fonts` ref serves right now; nothing reads or writes it in a
 // catalog-only run.
 const published = OPTS.catalogOnly ? null : fetchPublished({ cwd: ROOT });
-const plan = planBuild({ config, state: previousState, shas, published: published ? published.files : new Map(),
-  tool: CROSSGLYPH_VERSION, only: OPTS.only, force: OPTS.force });
-const toBuild = plan.rows.filter((r) => r.action === 'build');
+const planArgs = {
+  config, state: previousState, shas, published: published ? published.files : new Map(),
+  tool: CROSSGLYPH_VERSION, only: OPTS.only, force: OPTS.force, invalid,
+};
+let plan = planBuild(planArgs);
+let toBuild = plan.rows.filter((r) => r.action === 'build');
 if (OPTS.catalogOnly) {
   log(`  catalog only: ${config.families.length} families, ${toBuild.length} of which a build run would rebuild`);
 } else {
@@ -635,8 +722,31 @@ if (OPTS.catalogOnly) {
 
 const failed = new Map();
 log('2/5 sources…');
-const sources = toBuild.length && !OPTS.catalogOnly ? await fetchSources(config, toBuild.map((r) => r.fam)) : [];
+let sources = toBuild.length && !OPTS.catalogOnly ? await fetchSources(config, toBuild.map((r) => r.fam)) : [];
 for (const s of sources) if (s.error) failed.set(s.fam.name, s.error);
+
+// Reserved Font Names, over the licence of every family — fetched now, or in
+// an earlier run — before anything a name refuses is built. A family not yet
+// published has to pass; one already out stays while families.json sets
+// rfnStrict off, and is counted.
+const rfnStrict = config.rfnStrict ?? true;
+const publishedNames = new Set(((previousCatalog && previousCatalog.families) || []).map((f) => f.name));
+const rfn = new Map();
+const rfnKept = new Set();
+for (const fam of config.families) {
+  const text = await licenseText(fam);
+  const decision = rfnDecision({
+    name: fam.name, text, strict: rfnStrict, published: publishedNames.has(fam.name), override: fam.rfnOverride,
+  });
+  if (decision === 'fail') rfn.set(fam.name, rfnMessage(fam.name, reservedNameHits(fam.name, text)));
+  else if (decision === 'kept') rfnKept.add(fam.name);
+}
+for (const [name, reason] of rfn) log(`  REFUSED ${name}: ${reason}`);
+if (rfn.size) {
+  // Planned again: a refused family is kept as published, and not built.
+  plan = planBuild({ ...planArgs, rfn });
+  sources = sources.filter((s) => !rfn.has(s.fam.name));
+}
 
 log('3/5 build…');
 await buildFamilies(config, sources.filter((s) => !s.error), failed);
@@ -646,7 +756,8 @@ log('4/5 previews…');
 await renderPreviews(config, sources.filter((s) => !failed.has(s.fam.name)));
 
 log('5/5 catalog…');
-const { catalog, state, publishPlan, report } = await compose(config, plan, sources, failed, previousCatalog, published);
+const { catalog, state, publishPlan, report } = await compose(config, plan, sources, failed, previousCatalog, published,
+  { rfnKept: rfnKept.size, rfnStrict });
 await writeFile(CATALOG, JSON.stringify(catalog, null, 2) + '\n');
 // A catalog-only run records nothing: a family it did not build must not be
 // stamped with an input it was never built from.

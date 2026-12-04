@@ -34,6 +34,17 @@ export function sourceFile(fam, style) {
   return (fam.files && fam.files[style.toLowerCase()]) || `${fam.name}-${style}.ttf`;
 }
 
+// The confs of a family's own, `name` to `hinting`, for the families a run
+// builds. CrossGlyph resolves every conf in the folder against the fonts on
+// disk, so a conf for a family whose sources were not downloaded — one an
+// incremental run leaves alone — fails the whole build.
+export function familyConfs(config, names) {
+  const building = new Set(names);
+  const out = {};
+  for (const fam of config.families) if (fam.hinting && building.has(fam.name)) out[fam.name] = fam.hinting;
+  return out;
+}
+
 // Everything that can change a family's output: its source files (by git blob
 // sha, so an upstream edit is detected without downloading anything), its
 // license file, the rasterization settings and the converter version. A
