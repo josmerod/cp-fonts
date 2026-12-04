@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createHash } from 'node:crypto';
-import { carriedOver, familyConfs, familyFingerprint, planBuild, STYLES, toRetire } from '../scripts/lib/plan.mjs';
+import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { CONF_NOTE, writeConfs } from '../scripts/lib/conf.mjs';
+import { carriedOver, confFiles, familyConfs, familyFingerprint, keptEntry, planBuild, STYLES, toRetire } from '../scripts/lib/plan.mjs';
+import { summary } from '../scripts/lib/report.mjs';
 
 const TOOL = '0.9.1';
 const fam = (name, extra = {}) => ({
@@ -332,4 +337,66 @@ test('only a hinted family that this run builds gets a conf of its own', () => {
   assert.deepEqual(familyConfs(cfg, ['AtkinsonHyperlegible']), {});
   assert.deepEqual(familyConfs(cfg, ['AtkinsonHyperlegible', 'WPGalatians']), { WPGalatians: 'auto' });
   assert.deepEqual(familyConfs(cfg, ['WPGalatians', 'Light']), { WPGalatians: 'auto', Light: 'light' });
+});
+
+test('a hinted family built in a run gets its conf written, on a clean checkout too', () => {
+  // `existing` is the conf folder as the run finds it, `confs` what familyConfs()
+  // says. A folder that never held the conf (a clean checkout, CI) gets it.
+  const confs = { WPGalatians: 'auto' };
+  assert.deepEqual(confFiles(['all.conf'], confs), { write: { 'WPGalatians.conf': 'auto' }, remove: [] });
+  assert.deepEqual(confFiles(['all.conf', 'WPGalatians.conf'], confs), { write: { 'WPGalatians.conf': 'auto' }, remove: [] });
+  // The conf of a family the run leaves alone goes; nothing else in the folder does.
+  assert.deepEqual(confFiles(['all.conf', 'Lato.conf', 'notes.txt'], {}), { write: {}, remove: ['Lato.conf'] });
+  assert.deepEqual(confFiles(['all.conf', 'Lato.conf'], confs), { write: { 'WPGalatians.conf': 'auto' }, remove: ['Lato.conf'] });
+});
+
+test('the conf folder of a run ends with all.conf and one conf per hinted family it built, whatever it held', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'cp-fonts-conf-'));
+  try {
+    const cfg = config([fam('WPGalatians', { hinting: 'auto' }), fam('Light', { hinting: 'light' }), fam('AtkinsonHyperlegible')]);
+    // A clean checkout: the folder is empty, and the conf is written.
+    await writeConfs(dir, cfg, ['AtkinsonHyperlegible', 'WPGalatians']);
+    assert.deepEqual((await readdir(dir)).sort(), ['WPGalatians.conf', 'all.conf']);
+    assert.equal(await readFile(join(dir, 'all.conf'), 'utf8'), CONF_NOTE + 'sizes = 6 14\nintervals = reading\n');
+    assert.equal(await readFile(join(dir, 'WPGalatians.conf'), 'utf8'), CONF_NOTE + 'hinting = auto\n');
+    // A run that leaves the family alone takes its conf out; a file that is no conf stays.
+    await writeFile(join(dir, 'notes.txt'), 'kept');
+    await writeConfs(dir, cfg, ['AtkinsonHyperlegible']);
+    assert.deepEqual((await readdir(dir)).sort(), ['all.conf', 'notes.txt']);
+    await writeConfs(dir, cfg, ['Light']);
+    assert.deepEqual((await readdir(dir)).sort(), ['Light.conf', 'all.conf', 'notes.txt']);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('the summary lists the families kept under a reserved name and the entries with an override', () => {
+  const report = { built: ['A'], kept: 2, failed: [], missing: [], invalid: [], rfn: [], held: [], newProblems: [], retired: [],
+    rfnKept: ['WPDSE', 'WPLuthor'], rfnStrict: false, rfnOverrides: ['Agreed'] };
+  const text = summary(report);
+  assert.match(text, /^## Font build\n\n1 built, 2 unchanged, 0 failed to build, 0 missing upstream, 0 retired, 0 new problems\./);
+  assert.match(text, /\nReserved Font Names: 2 families are published under a reserved name \(rfnStrict off\): WPDSE, WPLuthor\n/);
+  assert.match(text, /\nEntries with an rfnOverride: Agreed$/);
+  // One family reads as one; a report from before the list was written carries a count.
+  assert.match(summary({ ...report, rfnKept: ['Petrona'] }), /Reserved Font Names: 1 family is published under a reserved name \(rfnStrict off\): Petrona\n/);
+  assert.match(summary({ ...report, rfnKept: 173, rfnOverrides: undefined }),
+    /\nReserved Font Names: 173 families are published under a reserved name \(rfnStrict off\)$/);
+});
+
+test('a family that is not rebuilt keeps its published entry, refreshed from families.json alone for tags and former names', () => {
+  const old = { name: 'WPLuthor', title: 'Luthor', description: 'old', group: 'Reading', license: 'OFL',
+    licenseUrl: 'https://x/licenses/WPLuthor-OFL.txt', licensePath: 'licenses/WPLuthor-OFL.txt', source: 'someone/fonts (Modified Fonts/Lexend)',
+    styles: ['regular'], sizes: [6, 14], files: [], previews: [], totalBytes: 0, tags: ['dyslexia'], previousNames: ['Lexend'] };
+  const { tags, previousNames, ...rest } = old;
+  const source = 'someone/fonts@abc (Modified Fonts/Lexend)';
+  const read = { license: 'OFL', licenseUrl: 'https://y/licenses/WPLuthor-OFL.txt' };
+  // A tag and a former name taken out of families.json are gone from the entry.
+  assert.deepEqual(keptEntry(old, fam('WPLuthor', { title: 'WP Luthor' }), read, source),
+    { ...rest, title: 'WP Luthor', description: 'old', source, licenseUrl: read.licenseUrl });
+  // … and ones added there arrive.
+  assert.deepEqual(keptEntry(old, fam('WPLuthor', { tags: ['low-vision'], renamedFrom: ['Lexend', 'Older'] }), null, source),
+    { ...rest, title: 'WPLuthor', description: 'old', source, tags: ['low-vision'], previousNames: ['Lexend', 'Older'] });
+  // What families.json asserts of the licence only stands when it is not the placeholder.
+  assert.equal(keptEntry(old, fam('WPLuthor', { license: 'MIT' }), null, source).license, 'MIT');
+  assert.equal(keptEntry(old, fam('WPLuthor', { license: 'see license file' }), null, source).license, 'OFL');
 });

@@ -28,6 +28,24 @@ export function catalogExtras(fam) {
   return out;
 }
 
+// The catalogue entry of a family a run does not build: what was published
+// (`old`), with what families.json says refreshed — title, description,
+// licence, where it comes from — and tags and former names from families.json
+// alone. `read` is what the run could read of its licence file ({ license,
+// licenseUrl }), or null.
+export function keptEntry(old, fam, read, source) {
+  const { tags, previousNames, ...rest } = old;
+  return {
+    ...rest,
+    title: fam.title,
+    description: fam.description || old.description,
+    source,
+    license: (read && read.license) || (fam.license !== 'see license file' && fam.license) || old.license,
+    licenseUrl: (read && read.licenseUrl) || old.licenseUrl,
+    ...catalogExtras(fam),
+  };
+}
+
 // The upstream file a style comes from. families.json may map styles to exact
 // upstream filenames (OTF extensions, TeX-style -Roman base faces).
 export function sourceFile(fam, style) {
@@ -43,6 +61,16 @@ export function familyConfs(config, names) {
   const out = {};
   for (const fam of config.families) if (fam.hinting && building.has(fam.name)) out[fam.name] = fam.hinting;
   return out;
+}
+
+// What the conf folder must hold when the run is over: `write` is each conf
+// to write, file name to hinting — written whether or not one is there, as on
+// a clean checkout — and `remove` the confs of families the run leaves alone.
+// `existing` is the folder's listing, `all.conf` included.
+export function confFiles(existing, confs) {
+  const write = Object.fromEntries(Object.entries(confs).map(([name, hinting]) => [`${name}.conf`, hinting]));
+  const remove = existing.filter((file) => file !== 'all.conf' && file.endsWith('.conf') && !(file in write));
+  return { write, remove };
 }
 
 // Everything that can change a family's output: its source files (by git blob
