@@ -36,14 +36,19 @@ export function sourceFile(fam, style) {
 
 // Everything that can change a family's output: its source files (by git blob
 // sha, so an upstream edit is detected without downloading anything), its
-// license file, the rasterization settings and the converter version.
+// license file, the rasterization settings and the converter version. A
+// pinned family is not read from that tree: what it declares stands in — its
+// own upstream and ref, and the sha256 of each file.
 export function familyFingerprint(config, fam, shas, tool) {
+  const pinned = isPinned(fam);
+  // An entry that lacks its hashes is still fingerprinted: the validator reports it.
+  const content = (path, key) => (pinned ? (fam.sha256 || {})[key] || null : shas.get(path) ?? null);
   const files = STYLES.map((style) => {
     const path = `${fam.source}/${sourceFile(fam, style)}`;
-    return [style, shas.get(path) ?? null];
+    return [style, content(path, style.toLowerCase())];
   });
   const license = fam.licenseFile
-    ? [fam.licenseFile, shas.get(`${fam.source}/${fam.licenseFile}`) ?? null, fam.licenseUrl || null]
+    ? [fam.licenseFile, content(`${fam.source}/${fam.licenseFile}`, 'license'), fam.licenseUrl || null]
     : null;
   return createHash('sha256').update(JSON.stringify({
     tool,
@@ -56,6 +61,8 @@ export function familyFingerprint(config, fam, shas, tool) {
     files,
     license,
     hinting: fam.hinting || null,
+    // Where the build reads a pinned family from, as it names it: its own, or the catalog's.
+    ...(pinned && { upstream: fam.upstream || config.upstream, upstreamRef: fam.upstreamRef || config.upstreamRef }),
   })).digest('hex');
 }
 
@@ -67,14 +74,26 @@ export function familyFingerprint(config, fam, shas, tool) {
 // only on the run that first saw it, so a known issue does not turn every
 // weekly run red. `retired` lists recorded families that families.json no
 // longer declares: they leave the catalog and the published set.
-export function planBuild({ config, state, shas, published, tool, only = null, force = false }) {
+// `invalid` and `rfn` (Map(name -> reason)) hold the entries that may not be
+// built: one that does not validate, one that may not carry its name. Each
+// gets its `problem` and its `reason`, and what it published stays.
+export function planBuild({ config, state, shas, published, tool, only = null, force = false, invalid = new Map(), rfn = new Map() }) {
   const previous = new Map(Object.entries((state && state.families) || {}));
   const declared = new Set(config.families.map((f) => f.name));
 
   const rows = config.families.map((fam) => {
     const prev = previous.get(fam.name);
-    const row = { fam, fingerprint: familyFingerprint(config, fam, shas, tool), prev, action: 'keep', problem: null, isNewProblem: false };
-    const hasSource = shas.has(`${fam.source}/${sourceFile(fam, 'Regular')}`);
+    const row = { fam, fingerprint: familyFingerprint(config, fam, shas, tool), prev, action: 'keep', problem: null, reason: null, isNewProblem: false };
+    const rejected = invalid.has(fam.name) ? invalid : rfn.has(fam.name) ? rfn : null;
+    if (rejected) {
+      row.problem = rejected === invalid ? 'invalid' : 'rfn';
+      row.reason = rejected.get(fam.name);
+      row.action = prev ? 'keep' : 'skip';
+      return row;
+    }
+    // A pinned family's Regular face is declared, not looked up in the tree.
+    const hasSource = isPinned(fam) ? Boolean(fam.sha256 && fam.sha256.regular)
+      : shas.has(`${fam.source}/${sourceFile(fam, 'Regular')}`);
 
     if (only && !only.has(fam.name) && !prev) { row.action = 'skip'; return row; }
 
@@ -130,4 +149,19 @@ export function isNewProblem(row, problem = row.problem) {
   // A vanished source changes the fingerprint all by itself; that is the same
   // problem, not a new one.
   return problem !== 'missing' && prev.fingerprint !== row.fingerprint;
+}
+
+// What a run takes out of the catalogue and the published set: what the plan
+// retired and what earlier runs carried. Not the former name of a renamed
+// family until the new name is out — `built` in this run, or already in the
+// catalogue: until then the old name is what readers have.
+export function toRetire({ config, planRetired, undeclared, built, catalogNames, full }) {
+  if (!full) return [];
+  const held = new Set();
+  for (const fam of config.families) {
+    if (!built.has(fam.name) && !catalogNames.has(fam.name)) {
+      for (const old of fam.renamedFrom || []) held.add(old);
+    }
+  }
+  return [...new Set([...planRetired, ...undeclared])].filter((name) => !held.has(name)).sort();
 }

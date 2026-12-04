@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { carriedOver, familyFingerprint, planBuild, STYLES } from '../scripts/lib/plan.mjs';
+import { createHash } from 'node:crypto';
+import { carriedOver, familyFingerprint, planBuild, STYLES, toRetire } from '../scripts/lib/plan.mjs';
 
 const TOOL = '0.9.1';
 const fam = (name, extra = {}) => ({
@@ -225,4 +226,101 @@ test('--only builds the listed families and retires nothing', () => {
   const fresh = planBuild({ config: cfg, state: null, shas: upstream(cfg), published: new Map(), tool: TOOL, only: new Set(['B']) });
   assert.deepEqual(names(fresh, 'build'), ['B']);
   assert.deepEqual(names(fresh, 'skip'), ['A']);
+});
+
+test('the fingerprint of a family that is not pinned is what it has always been', () => {
+  const cfg = config();
+  assert.equal(familyFingerprint(cfg, fam('A'), upstream(cfg), TOOL), '56b8327b5f3e69578d0ece03a82e57eeb1ab2a50c7bffc4a174e35fe213431da');
+});
+
+const HEX = (seed) => createHash('sha256').update(seed).digest('hex');
+// A family built from a repository of its own, at a fixed commit: nothing of
+// it is read from the tree every other family is read from.
+const pin = (name, extra = {}) => fam(name, {
+  upstream: 'some/fonts', upstreamRef: 'abc123',
+  sha256: { regular: HEX(name + ' Regular'), bold: HEX(name + ' Bold'), license: HEX(name + ' license') }, ...extra,
+});
+
+test('a pinned family is fingerprinted by what it declares, not by the tree', () => {
+  const [p] = config([pin('P')]).families;
+  const cfg = config([p]);
+  const base = familyFingerprint(cfg, p, new Map(), TOOL);
+  assert.equal(familyFingerprint(cfg, p, new Map(), TOOL), base);
+  const other = (patch) => familyFingerprint(cfg, { ...p, ...patch }, new Map(), TOOL);
+  assert.notEqual(other({ upstreamRef: 'def456' }), base);
+  assert.notEqual(other({ sha256: { ...p.sha256, regular: HEX('other') } }), base);
+  assert.notEqual(other({ sha256: { ...p.sha256, license: HEX('other') } }), base);
+  assert.equal(other({ tags: ['low-vision'] }), base, 'a tag changes nothing in the output');
+
+  // Built on the first run, although the tree says nothing about it.
+  const empty = new Map();
+  assert.deepEqual(names(planBuild({ config: cfg, state: null, shas: empty, published: new Map(), tool: TOOL }), 'build'), ['P']);
+  // Without the hash of its Regular face there is nothing to check it against.
+  const hashless = config([fam('P', { upstream: 'some/fonts', upstreamRef: 'abc123' })]);
+  const row = planBuild({ config: hashless, state: null, shas: empty, published: new Map(), tool: TOOL }).rows[0];
+  assert.equal(row.action, 'skip');
+  assert.equal(row.problem, 'missing');
+});
+
+test('tags and former names do not rebuild a family', () => {
+  const tagged = config([fam('A', { tags: ['dyslexia'], renamedFrom: ['Z'] }), fam('B'), fam('C')]);
+  const shas = upstream(tagged);
+  const state = stateAfter(tagged, shas);
+  const plan = planBuild({ config: tagged, state, shas, published: publishedAfter(state), tool: TOOL });
+  assert.deepEqual(names(plan, 'keep'), ['A', 'B', 'C']);
+});
+
+test('an entry that does not validate is kept as published, reported, and never built', () => {
+  const cfg = config();
+  const shas = upstream(cfg);
+  const state = stateAfter(cfg, shas);
+  const published = publishedAfter(state);
+  const reason = 'tag "friendly" is not one of dyslexia, low-vision, literacy';
+  const invalid = new Map([['B', reason]]);
+  const plan = planBuild({ config: cfg, state, shas, published, tool: TOOL, invalid, force: true });
+  const b = plan.rows.find((r) => r.fam.name === 'B');
+  assert.equal(b.action, 'keep', 'not even --force builds it');
+  assert.equal(b.problem, 'invalid');
+  assert.equal(b.reason, reason);
+  assert.equal(b.isNewProblem, true);
+  assert.deepEqual(plan.retired, []);
+  assert.deepEqual(names(plan, 'build'), ['A', 'C']);
+
+  // Reported as new once: the state says this entry was already rejected.
+  state.families.B.status = 'invalid';
+  const later = planBuild({ config: cfg, state, shas, published, tool: TOOL, invalid });
+  assert.equal(later.rows.find((r) => r.fam.name === 'B').isNewProblem, false);
+
+  // Nothing published under its name: nothing to keep.
+  const fresh = planBuild({ config: cfg, state: null, shas, published: new Map(), tool: TOOL, invalid });
+  const unbuilt = fresh.rows.find((r) => r.fam.name === 'B');
+  assert.equal(unbuilt.action, 'skip');
+  assert.equal(unbuilt.problem, 'invalid');
+  assert.equal(unbuilt.reason, reason);
+});
+
+test('a family that may not carry its name is kept as published, and never built again', () => {
+  const cfg = config();
+  const shas = upstream(cfg);
+  const state = stateAfter(cfg, shas);
+  const reason = 'WPLuthor uses a Reserved Font Name of its licence (declared: WP Luthor): …';
+  const plan = planBuild({ config: cfg, state, shas, published: publishedAfter(state), tool: TOOL, rfn: new Map([['B', reason]]) });
+  const b = plan.rows.find((r) => r.fam.name === 'B');
+  assert.equal(b.action, 'keep');
+  assert.equal(b.problem, 'rfn');
+  assert.equal(b.reason, reason);
+  assert.equal(b.isNewProblem, true);
+  assert.deepEqual(names(plan, 'keep'), ['A', 'B', 'C']);
+});
+
+test('a renamed family retires its old name once the new one is published', () => {
+  const cfg = config([fam('Verano', { renamedFrom: ['Lato'] }), fam('C')]);
+  const retire = ({ planRetired = ['Lato'], undeclared = [], built = new Set(), catalogNames = new Set(), full = true } = {}) =>
+    toRetire({ config: cfg, planRetired, undeclared, built, catalogNames, full });
+  assert.deepEqual(retire({ built: new Set(['Verano']) }), ['Lato']);
+  assert.deepEqual(retire({}), [], 'neither built nor in the catalogue: Lato stays for its users');
+  assert.deepEqual(retire({ catalogNames: new Set(['Verano']) }), ['Lato']);
+  assert.deepEqual(retire({ full: false }), []);
+  // A name nobody renames from goes as before; the union is sorted and single.
+  assert.deepEqual(retire({ planRetired: ['C', 'Lato'], undeclared: ['C'] }), ['C']);
 });
