@@ -1,4 +1,4 @@
-# cp-fonts — design (updated 2026-11-26)
+# cp-fonts — design (updated 2026-12-03)
 
 Goal: precompiled `.cpfont` families (6–18 pt) for the Xteink X4 Pro, published
 from git, installable from the reader's web UI with previews and per-size
@@ -49,16 +49,21 @@ selection. Two repos: this one (fonts factory) and the **Fonts** plugin
 `families.json` (curated allowlist) → `scripts/build-fonts.mjs`:
 
 1. **Plan** (`scripts/lib/plan.mjs`). Every family gets a fingerprint of its
-   inputs: the blob shas of its source and license files upstream, the sizes,
-   the preview sizes, the device, its `hinting` setting and the CrossGlyph
-   version. Compared with `catalog/build-state.json` (what the last runs built
-   from) and with what the `fonts` branch actually holds, that gives per
-   family: build, keep, or nothing to keep. A failed build is retried on every
-   run; a family gone upstream stays in the catalog for its users and is
-   reported once.
+   inputs: the blob shas of its source and license files upstream (for a
+   family pinned to a commit of another repository, the sha256 its entry
+   declares), the sizes, the preview sizes, the device, its `hinting` setting
+   and the CrossGlyph version. Compared with `catalog/build-state.json` (what
+   the last runs built from) and with what the `fonts` branch actually holds,
+   that gives per family: build, keep, or nothing to keep. A failed build is
+   retried on every run; a family gone upstream stays in the catalog for its
+   users and is reported once.
 2. **Sources.** Only the families to build are downloaded, each into a clean
-   folder. `all.conf` carries the sizes and coverage; a family with a
+   folder; every file of a pinned family is checked against its declared
+   sha256. `all.conf` carries the sizes and coverage; a family with a
    `hinting` of its own gets a conf of its own that overrides that one key.
+   Once the licenses are on disk, each family's name is checked against the
+   Reserved Font Names its license declares (README, Licenses): a family that
+   is refused is not built, and the plan is made again without it.
 3. **Build.** One `crossglyph build` for the batch; what it could not build is
    retried alone, so one broken source is reported by name instead of sinking
    the run. CrossGlyph itself is unpacked only when its zip hashes to the
@@ -153,6 +158,8 @@ compare with. It uploads the whole set once; every run after it is a delta.
   "device": "x4",
   "families": [{
     "name": "WPCharter", "title": "…", "description": "…", "group": "Reading",
+    "tags": ["dyslexia"],                        // only on a family that has them
+    "previousNames": ["Andika"],                 // only on a family renamed here
     "license": "Bitstream", "licenseUrl": "…", "licensePath": "licenses/…", "source": "Chairzard/WP-Fonts (…)",
     "styles": ["regular", "bold", "italic", "bolditalic"],
     "sizes": [6,7,8,9,10,11,12,13,14,15,16,17,18],
@@ -168,7 +175,11 @@ per-file `crc32`), so a future firmware fork could point its built-in downloader
 at this catalog. `description` is curated by hand in `families.json`; a
 `--catalog-only` run brings title, description and license edits into the
 catalog without building anything, and keeps the entry of a family that
-`families.json` no longer declares: only a full build run retires it.
+`families.json` no longer declares: only a full build run retires it. `tags`
+(what a family is for: `dyslexia`, `low-vision` or `literacy`) and
+`previousNames` (the names a family was published under before it was renamed
+here) come from `families.json` the same way, and a former name is retired
+the same day the new one is published.
 
 ## Resyncing with upstream (`scripts/gen-families.mjs`)
 
@@ -194,7 +205,8 @@ settings.json write (`sdFontFamilyName`).
 ## Deferred
 
 - `device.json` on-device browse.
-- Other open-font sources beyond WP-Fonts (google/fonts and the foundries'
-  own repositories) — they need a quality filter first, since most of what is
-  published is not meant for long-form reading.
+- Other open-font sources beyond WP-Fonts: a family from one is pinned to a
+  commit of it (README, "From another repository"), as Atkinson Hyperlegible
+  is from google/fonts; the rest need a quality filter first, since most of
+  what is published is not meant for long-form reading.
 - Registry caps at 128 installed families; the plugin warns at the limit.
