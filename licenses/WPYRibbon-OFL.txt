@@ -1,12 +1,10 @@
-Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+﻿Copyright © 2021-2026 GGBotNet (https://ggbot.net), with Reserved Font Name "X Typewriter".
 
-(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts),
-with reserved font name WP Perplex Mono. Based on IBM Plex Mono 2.005.
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font name WP Y Ribbon. Based on X Typewriter version 0.96.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://openfontlicense.org
-
+http://scripts.sil.org/OFL
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007

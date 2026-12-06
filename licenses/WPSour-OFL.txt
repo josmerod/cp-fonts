@@ -2,7 +2,7 @@ Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro
 with Reserved Font Name "Bitter Pro".
 
 (c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with
-reserved font name WP Bittersweet. Based on Bitter v.3.021.
+reserved font name WP Sour. Based on Bitter v.3.021.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

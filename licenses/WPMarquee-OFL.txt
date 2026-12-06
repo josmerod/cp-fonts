@@ -1,10 +1,11 @@
-Copyright 2011 The Mate Project Authors (https://github.com/etunni/mate) with Reserved Font Name "Mate"
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
 
-(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font name WP Checkmate. Based on version 1.003 of Mate.
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font
+name WP Marquee. Based on IBM Plex Serif v.1.0.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
-This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------

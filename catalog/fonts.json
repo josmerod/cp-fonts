@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "generator": "cp-fonts build-fonts.mjs (crossglyph 0.9.1)",
   "baseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/fonts/assets/",
   "rawBase": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/",
@@ -1349,14 +1349,14 @@
       "totalBytes": 7264437
     },
     {
-      "name": "WPBittersweet",
+      "name": "WPSour",
       "title": "Bitter",
       "description": "Slab serif that reads like a crisper Bookerly.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPBittersweet-OFL.txt",
-      "licensePath": "licenses/WPBittersweet-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Bitter - WP Bittersweet)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPSour-OFL.txt",
+      "licensePath": "licenses/WPSour-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Bitter - WP Sour)",
       "styles": [
         "regular",
         "bold",
@@ -1380,79 +1380,79 @@
       ],
       "files": [
         {
-          "name": "WPBittersweet_6.cpfont",
+          "name": "WPSour_6.cpfont",
           "pt": 6,
           "size": 221430,
           "crc32": 1971189756
         },
         {
-          "name": "WPBittersweet_7.cpfont",
+          "name": "WPSour_7.cpfont",
           "pt": 7,
           "size": 244894,
           "crc32": 3452077939
         },
         {
-          "name": "WPBittersweet_8.cpfont",
+          "name": "WPSour_8.cpfont",
           "pt": 8,
           "size": 272794,
           "crc32": 149611991
         },
         {
-          "name": "WPBittersweet_9.cpfont",
+          "name": "WPSour_9.cpfont",
           "pt": 9,
           "size": 300206,
           "crc32": 3376863822
         },
         {
-          "name": "WPBittersweet_10.cpfont",
+          "name": "WPSour_10.cpfont",
           "pt": 10,
           "size": 338933,
           "crc32": 2807762883
         },
         {
-          "name": "WPBittersweet_11.cpfont",
+          "name": "WPSour_11.cpfont",
           "pt": 11,
           "size": 376945,
           "crc32": 1991305169
         },
         {
-          "name": "WPBittersweet_12.cpfont",
+          "name": "WPSour_12.cpfont",
           "pt": 12,
           "size": 422738,
           "crc32": 2193788379
         },
         {
-          "name": "WPBittersweet_13.cpfont",
+          "name": "WPSour_13.cpfont",
           "pt": 13,
           "size": 462453,
           "crc32": 988280580
         },
         {
-          "name": "WPBittersweet_14.cpfont",
+          "name": "WPSour_14.cpfont",
           "pt": 14,
           "size": 514110,
           "crc32": 1895028718
         },
         {
-          "name": "WPBittersweet_15.cpfont",
+          "name": "WPSour_15.cpfont",
           "pt": 15,
           "size": 560783,
           "crc32": 1637308753
         },
         {
-          "name": "WPBittersweet_16.cpfont",
+          "name": "WPSour_16.cpfont",
           "pt": 16,
           "size": 612753,
           "crc32": 2686018848
         },
         {
-          "name": "WPBittersweet_17.cpfont",
+          "name": "WPSour_17.cpfont",
           "pt": 17,
           "size": 672257,
           "crc32": 3286973244
         },
         {
-          "name": "WPBittersweet_18.cpfont",
+          "name": "WPSour_18.cpfont",
           "pt": 18,
           "size": 742076,
           "crc32": 1972320945
@@ -1461,14 +1461,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPBittersweet-6.png"
+          "path": "previews/WPSour-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPBittersweet-14.png"
+          "path": "previews/WPSour-14.png"
         }
       ],
-      "totalBytes": 5742372
+      "totalBytes": 5742372,
+      "previousNames": [
+        "WPBittersweet"
+      ]
     },
     {
       "name": "WPAffinity",
@@ -5369,14 +5372,14 @@
       ]
     },
     {
-      "name": "WPBxtter",
+      "name": "WPSxur",
       "title": "Bitter (traditional x)",
       "description": "Bitter, the slab serif, with its lowercase x swapped for the more traditional shape.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPBxtter-OFL.txt",
-      "licensePath": "licenses/WPBxtter-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Bitter (traditional x) - WP Bxtter)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPSxur-OFL.txt",
+      "licensePath": "licenses/WPSxur-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Bitter (traditional x) - WP Sxur)",
       "styles": [
         "regular",
         "bold",
@@ -5400,79 +5403,79 @@
       ],
       "files": [
         {
-          "name": "WPBxtter_6.cpfont",
+          "name": "WPSxur_6.cpfont",
           "pt": 6,
           "size": 232456,
           "crc32": 1985755008
         },
         {
-          "name": "WPBxtter_7.cpfont",
+          "name": "WPSxur_7.cpfont",
           "pt": 7,
           "size": 257360,
           "crc32": 3190135104
         },
         {
-          "name": "WPBxtter_8.cpfont",
+          "name": "WPSxur_8.cpfont",
           "pt": 8,
           "size": 285716,
           "crc32": 2494291262
         },
         {
-          "name": "WPBxtter_9.cpfont",
+          "name": "WPSxur_9.cpfont",
           "pt": 9,
           "size": 319987,
           "crc32": 1881918593
         },
         {
-          "name": "WPBxtter_10.cpfont",
+          "name": "WPSxur_10.cpfont",
           "pt": 10,
           "size": 353153,
           "crc32": 990935110
         },
         {
-          "name": "WPBxtter_11.cpfont",
+          "name": "WPSxur_11.cpfont",
           "pt": 11,
           "size": 391427,
           "crc32": 1720702507
         },
         {
-          "name": "WPBxtter_12.cpfont",
+          "name": "WPSxur_12.cpfont",
           "pt": 12,
           "size": 430844,
           "crc32": 3203417034
         },
         {
-          "name": "WPBxtter_13.cpfont",
+          "name": "WPSxur_13.cpfont",
           "pt": 13,
           "size": 476354,
           "crc32": 110449385
         },
         {
-          "name": "WPBxtter_14.cpfont",
+          "name": "WPSxur_14.cpfont",
           "pt": 14,
           "size": 523533,
           "crc32": 3766191590
         },
         {
-          "name": "WPBxtter_15.cpfont",
+          "name": "WPSxur_15.cpfont",
           "pt": 15,
           "size": 572891,
           "crc32": 1921066680
         },
         {
-          "name": "WPBxtter_16.cpfont",
+          "name": "WPSxur_16.cpfont",
           "pt": 16,
           "size": 629925,
           "crc32": 630071262
         },
         {
-          "name": "WPBxtter_17.cpfont",
+          "name": "WPSxur_17.cpfont",
           "pt": 17,
           "size": 684918,
           "crc32": 1635442404
         },
         {
-          "name": "WPBxtter_18.cpfont",
+          "name": "WPSxur_18.cpfont",
           "pt": 18,
           "size": 777452,
           "crc32": 1181224011
@@ -5481,14 +5484,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPBxtter-6.png"
+          "path": "previews/WPSxur-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPBxtter-14.png"
+          "path": "previews/WPSxur-14.png"
         }
       ],
-      "totalBytes": 5936016
+      "totalBytes": 5936016,
+      "previousNames": [
+        "WPBxtter"
+      ]
     },
     {
       "name": "WPBona",
@@ -8768,14 +8774,14 @@
       "totalBytes": 2120502
     },
     {
-      "name": "WPDSE",
+      "name": "WPETF",
       "title": "DSE Typewriter",
       "description": "DSE Typewriter: monospaced coding font with a pre-war typewriter look, by Darren Embry.",
       "group": "Mono",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPDSE-LICENSE.md",
-      "licensePath": "licenses/WPDSE-LICENSE.md",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/DSE Typewriter - WP DSE)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPETF-LICENSE.md",
+      "licensePath": "licenses/WPETF-LICENSE.md",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/DSE Typewriter - WP ETF)",
       "styles": [
         "regular"
       ],
@@ -8796,79 +8802,79 @@
       ],
       "files": [
         {
-          "name": "WPDSE_6.cpfont",
+          "name": "WPETF_6.cpfont",
           "pt": 6,
           "size": 32717,
           "crc32": 14176548
         },
         {
-          "name": "WPDSE_7.cpfont",
+          "name": "WPETF_7.cpfont",
           "pt": 7,
           "size": 36689,
           "crc32": 2265417213
         },
         {
-          "name": "WPDSE_8.cpfont",
+          "name": "WPETF_8.cpfont",
           "pt": 8,
           "size": 41746,
           "crc32": 533444375
         },
         {
-          "name": "WPDSE_9.cpfont",
+          "name": "WPETF_9.cpfont",
           "pt": 9,
           "size": 47557,
           "crc32": 1021167223
         },
         {
-          "name": "WPDSE_10.cpfont",
+          "name": "WPETF_10.cpfont",
           "pt": 10,
           "size": 52688,
           "crc32": 3338617703
         },
         {
-          "name": "WPDSE_11.cpfont",
+          "name": "WPETF_11.cpfont",
           "pt": 11,
           "size": 58329,
           "crc32": 1629013012
         },
         {
-          "name": "WPDSE_12.cpfont",
+          "name": "WPETF_12.cpfont",
           "pt": 12,
           "size": 65027,
           "crc32": 553089812
         },
         {
-          "name": "WPDSE_13.cpfont",
+          "name": "WPETF_13.cpfont",
           "pt": 13,
           "size": 72327,
           "crc32": 757130686
         },
         {
-          "name": "WPDSE_14.cpfont",
+          "name": "WPETF_14.cpfont",
           "pt": 14,
           "size": 80726,
           "crc32": 366769166
         },
         {
-          "name": "WPDSE_15.cpfont",
+          "name": "WPETF_15.cpfont",
           "pt": 15,
           "size": 89035,
           "crc32": 2923829249
         },
         {
-          "name": "WPDSE_16.cpfont",
+          "name": "WPETF_16.cpfont",
           "pt": 16,
           "size": 97049,
           "crc32": 3610226258
         },
         {
-          "name": "WPDSE_17.cpfont",
+          "name": "WPETF_17.cpfont",
           "pt": 17,
           "size": 106243,
           "crc32": 2723258577
         },
         {
-          "name": "WPDSE_18.cpfont",
+          "name": "WPETF_18.cpfont",
           "pt": 18,
           "size": 123343,
           "crc32": 3965528479
@@ -8877,14 +8883,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPDSE-6.png"
+          "path": "previews/WPETF-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPDSE-14.png"
+          "path": "previews/WPETF-14.png"
         }
       ],
-      "totalBytes": 903476
+      "totalBytes": 903476,
+      "previousNames": [
+        "WPDSE"
+      ]
     },
     {
       "name": "WPDRMono",
@@ -15062,14 +15071,14 @@
       "totalBytes": 846154
     },
     {
-      "name": "WPPerplexMono",
+      "name": "WPMarqueeMono",
       "title": "IBM Plex Mono",
       "description": "IBM Plex Mono: IBM's monospace by Bold Monday, for code and text.",
       "group": "Mono",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPPerplexMono-OFL.txt",
-      "licensePath": "licenses/WPPerplexMono-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/IBM Plex Mono - WP Perplex Mono)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPMarqueeMono-OFL.txt",
+      "licensePath": "licenses/WPMarqueeMono-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/IBM Plex Mono - WP Marquee Mono)",
       "styles": [
         "regular",
         "bold",
@@ -15093,79 +15102,79 @@
       ],
       "files": [
         {
-          "name": "WPPerplexMono_6.cpfont",
+          "name": "WPMarqueeMono_6.cpfont",
           "pt": 6,
           "size": 138706,
           "crc32": 2555637238
         },
         {
-          "name": "WPPerplexMono_7.cpfont",
+          "name": "WPMarqueeMono_7.cpfont",
           "pt": 7,
           "size": 157529,
           "crc32": 1114143558
         },
         {
-          "name": "WPPerplexMono_8.cpfont",
+          "name": "WPMarqueeMono_8.cpfont",
           "pt": 8,
           "size": 184242,
           "crc32": 2722368522
         },
         {
-          "name": "WPPerplexMono_9.cpfont",
+          "name": "WPMarqueeMono_9.cpfont",
           "pt": 9,
           "size": 210335,
           "crc32": 2246992954
         },
         {
-          "name": "WPPerplexMono_10.cpfont",
+          "name": "WPMarqueeMono_10.cpfont",
           "pt": 10,
           "size": 243213,
           "crc32": 1595838081
         },
         {
-          "name": "WPPerplexMono_11.cpfont",
+          "name": "WPMarqueeMono_11.cpfont",
           "pt": 11,
           "size": 273547,
           "crc32": 3709624143
         },
         {
-          "name": "WPPerplexMono_12.cpfont",
+          "name": "WPMarqueeMono_12.cpfont",
           "pt": 12,
           "size": 308457,
           "crc32": 2588159924
         },
         {
-          "name": "WPPerplexMono_13.cpfont",
+          "name": "WPMarqueeMono_13.cpfont",
           "pt": 13,
           "size": 348331,
           "crc32": 734720188
         },
         {
-          "name": "WPPerplexMono_14.cpfont",
+          "name": "WPMarqueeMono_14.cpfont",
           "pt": 14,
           "size": 387932,
           "crc32": 669274085
         },
         {
-          "name": "WPPerplexMono_15.cpfont",
+          "name": "WPMarqueeMono_15.cpfont",
           "pt": 15,
           "size": 442658,
           "crc32": 3254944009
         },
         {
-          "name": "WPPerplexMono_16.cpfont",
+          "name": "WPMarqueeMono_16.cpfont",
           "pt": 16,
           "size": 482855,
           "crc32": 3994758276
         },
         {
-          "name": "WPPerplexMono_17.cpfont",
+          "name": "WPMarqueeMono_17.cpfont",
           "pt": 17,
           "size": 531735,
           "crc32": 2947929310
         },
         {
-          "name": "WPPerplexMono_18.cpfont",
+          "name": "WPMarqueeMono_18.cpfont",
           "pt": 18,
           "size": 617008,
           "crc32": 1840874744
@@ -15174,24 +15183,27 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPPerplexMono-6.png"
+          "path": "previews/WPMarqueeMono-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPPerplexMono-14.png"
+          "path": "previews/WPMarqueeMono-14.png"
         }
       ],
-      "totalBytes": 4326548
+      "totalBytes": 4326548,
+      "previousNames": [
+        "WPPerplexMono"
+      ]
     },
     {
-      "name": "WPPerplexSerif",
+      "name": "WPMarquee",
       "title": "IBM Plex Serif",
       "description": "IBM Plex Serif in its Text weight, IBM's text serif by Bold Monday.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPPerplexSerif-OFL.txt",
-      "licensePath": "licenses/WPPerplexSerif-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/IBM Plex Serif - WP Perplex Serif)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPMarquee-OFL.txt",
+      "licensePath": "licenses/WPMarquee-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/IBM Plex Serif - WP Marquee)",
       "styles": [
         "regular",
         "bold",
@@ -15215,95 +15227,98 @@
       ],
       "files": [
         {
-          "name": "WPPerplexSerif_6.cpfont",
+          "name": "WPMarquee_6.cpfont",
           "pt": 6,
           "size": 324132,
-          "crc32": 2674398915
+          "crc32": 1547158264
         },
         {
-          "name": "WPPerplexSerif_7.cpfont",
+          "name": "WPMarquee_7.cpfont",
           "pt": 7,
           "size": 345478,
-          "crc32": 2969449792
+          "crc32": 2276611794
         },
         {
-          "name": "WPPerplexSerif_8.cpfont",
+          "name": "WPMarquee_8.cpfont",
           "pt": 8,
           "size": 373190,
-          "crc32": 1890637111
+          "crc32": 2058063067
         },
         {
-          "name": "WPPerplexSerif_9.cpfont",
+          "name": "WPMarquee_9.cpfont",
           "pt": 9,
           "size": 400320,
-          "crc32": 1878272605
+          "crc32": 1917356643
         },
         {
-          "name": "WPPerplexSerif_10.cpfont",
+          "name": "WPMarquee_10.cpfont",
           "pt": 10,
           "size": 433715,
-          "crc32": 121401983
+          "crc32": 336457059
         },
         {
-          "name": "WPPerplexSerif_11.cpfont",
+          "name": "WPMarquee_11.cpfont",
           "pt": 11,
           "size": 465779,
-          "crc32": 2991806219
+          "crc32": 2732868402
         },
         {
-          "name": "WPPerplexSerif_12.cpfont",
+          "name": "WPMarquee_12.cpfont",
           "pt": 12,
           "size": 500195,
-          "crc32": 2551118716
+          "crc32": 4033887915
         },
         {
-          "name": "WPPerplexSerif_13.cpfont",
+          "name": "WPMarquee_13.cpfont",
           "pt": 13,
           "size": 543237,
-          "crc32": 2129178292
+          "crc32": 3096981631
         },
         {
-          "name": "WPPerplexSerif_14.cpfont",
+          "name": "WPMarquee_14.cpfont",
           "pt": 14,
           "size": 585700,
-          "crc32": 3278106651
+          "crc32": 2716413323
         },
         {
-          "name": "WPPerplexSerif_15.cpfont",
+          "name": "WPMarquee_15.cpfont",
           "pt": 15,
           "size": 634592,
-          "crc32": 4279431099
+          "crc32": 131614852
         },
         {
-          "name": "WPPerplexSerif_16.cpfont",
+          "name": "WPMarquee_16.cpfont",
           "pt": 16,
           "size": 683257,
-          "crc32": 2322854520
+          "crc32": 1625215037
         },
         {
-          "name": "WPPerplexSerif_17.cpfont",
+          "name": "WPMarquee_17.cpfont",
           "pt": 17,
           "size": 731862,
-          "crc32": 1165536598
+          "crc32": 1922660325
         },
         {
-          "name": "WPPerplexSerif_18.cpfont",
+          "name": "WPMarquee_18.cpfont",
           "pt": 18,
           "size": 824002,
-          "crc32": 3361514641
+          "crc32": 2451061593
         }
       ],
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPPerplexSerif-6.png"
+          "path": "previews/WPMarquee-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPPerplexSerif-14.png"
+          "path": "previews/WPMarquee-14.png"
         }
       ],
-      "totalBytes": 6845459
+      "totalBytes": 6845459,
+      "previousNames": [
+        "WPPerplexSerif"
+      ]
     },
     {
       "name": "WPFellDWPica",
@@ -17366,14 +17381,14 @@
       "totalBytes": 799123
     },
     {
-      "name": "WPKaye",
+      "name": "WPJay",
       "title": "Kay Pho Du",
       "description": "Kay Pho Du: SIL's serif for the Kayah Li script, by Victor Gaultney and Khu Oo Reh; Latin only.",
       "group": "Interface",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPKaye-OFL.txt",
-      "licensePath": "licenses/WPKaye-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Kay Pho Du - WP Kaye)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPJay-OFL.txt",
+      "licensePath": "licenses/WPJay-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Kay Pho Du - WP Jay)",
       "styles": [
         "regular",
         "bold"
@@ -17395,79 +17410,79 @@
       ],
       "files": [
         {
-          "name": "WPKaye_6.cpfont",
+          "name": "WPJay_6.cpfont",
           "pt": 6,
           "size": 17083,
           "crc32": 3585374171
         },
         {
-          "name": "WPKaye_7.cpfont",
+          "name": "WPJay_7.cpfont",
           "pt": 7,
           "size": 19153,
           "crc32": 1971165613
         },
         {
-          "name": "WPKaye_8.cpfont",
+          "name": "WPJay_8.cpfont",
           "pt": 8,
           "size": 21026,
           "crc32": 3655178482
         },
         {
-          "name": "WPKaye_9.cpfont",
+          "name": "WPJay_9.cpfont",
           "pt": 9,
           "size": 23639,
           "crc32": 165542028
         },
         {
-          "name": "WPKaye_10.cpfont",
+          "name": "WPJay_10.cpfont",
           "pt": 10,
           "size": 27138,
           "crc32": 1374553798
         },
         {
-          "name": "WPKaye_11.cpfont",
+          "name": "WPJay_11.cpfont",
           "pt": 11,
           "size": 30713,
           "crc32": 3110768062
         },
         {
-          "name": "WPKaye_12.cpfont",
+          "name": "WPJay_12.cpfont",
           "pt": 12,
           "size": 33211,
           "crc32": 507627937
         },
         {
-          "name": "WPKaye_13.cpfont",
+          "name": "WPJay_13.cpfont",
           "pt": 13,
           "size": 36829,
           "crc32": 3965847452
         },
         {
-          "name": "WPKaye_14.cpfont",
+          "name": "WPJay_14.cpfont",
           "pt": 14,
           "size": 41163,
           "crc32": 3544972506
         },
         {
-          "name": "WPKaye_15.cpfont",
+          "name": "WPJay_15.cpfont",
           "pt": 15,
           "size": 45434,
           "crc32": 2297502181
         },
         {
-          "name": "WPKaye_16.cpfont",
+          "name": "WPJay_16.cpfont",
           "pt": 16,
           "size": 50039,
           "crc32": 356960925
         },
         {
-          "name": "WPKaye_17.cpfont",
+          "name": "WPJay_17.cpfont",
           "pt": 17,
           "size": 55427,
           "crc32": 485106704
         },
         {
-          "name": "WPKaye_18.cpfont",
+          "name": "WPJay_18.cpfont",
           "pt": 18,
           "size": 60483,
           "crc32": 1301535645
@@ -17476,14 +17491,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPKaye-6.png"
+          "path": "previews/WPJay-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPKaye-14.png"
+          "path": "previews/WPJay-14.png"
         }
       ],
-      "totalBytes": 461338
+      "totalBytes": 461338,
+      "previousNames": [
+        "WPKaye"
+      ]
     },
     {
       "name": "WPKazuki",
@@ -18454,14 +18472,14 @@
       "totalBytes": 2093614
     },
     {
-      "name": "WPSuperior",
+      "name": "WPUnmatched",
       "title": "LT Superior Serif",
       "description": "LT Superior Serif: book serif by Daniel Lyons (LyonsType).",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPSuperior-OFL.txt",
-      "licensePath": "licenses/WPSuperior-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/LT Superior Serif - WP Superior)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPUnmatched-OFL.txt",
+      "licensePath": "licenses/WPUnmatched-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/LT Superior Serif - WP Unmatched)",
       "styles": [
         "regular",
         "bold"
@@ -18483,95 +18501,98 @@
       ],
       "files": [
         {
-          "name": "WPSuperior_6.cpfont",
+          "name": "WPUnmatched_6.cpfont",
           "pt": 6,
-          "size": 77729,
-          "crc32": 1754314942
+          "size": 79031,
+          "crc32": 1198864047
         },
         {
-          "name": "WPSuperior_7.cpfont",
+          "name": "WPUnmatched_7.cpfont",
           "pt": 7,
-          "size": 91442,
-          "crc32": 2747809706
+          "size": 92138,
+          "crc32": 2726485365
         },
         {
-          "name": "WPSuperior_8.cpfont",
+          "name": "WPUnmatched_8.cpfont",
           "pt": 8,
-          "size": 104643,
-          "crc32": 650373604
+          "size": 106097,
+          "crc32": 983469209
         },
         {
-          "name": "WPSuperior_9.cpfont",
+          "name": "WPUnmatched_9.cpfont",
           "pt": 9,
-          "size": 119431,
-          "crc32": 1604737513
+          "size": 123582,
+          "crc32": 1420434741
         },
         {
-          "name": "WPSuperior_10.cpfont",
+          "name": "WPUnmatched_10.cpfont",
           "pt": 10,
-          "size": 138850,
-          "crc32": 516127543
+          "size": 140477,
+          "crc32": 4254497135
         },
         {
-          "name": "WPSuperior_11.cpfont",
+          "name": "WPUnmatched_11.cpfont",
           "pt": 11,
-          "size": 156219,
-          "crc32": 61373792
+          "size": 160996,
+          "crc32": 1137899199
         },
         {
-          "name": "WPSuperior_12.cpfont",
+          "name": "WPUnmatched_12.cpfont",
           "pt": 12,
-          "size": 179712,
-          "crc32": 3179422640
+          "size": 182545,
+          "crc32": 2149913457
         },
         {
-          "name": "WPSuperior_13.cpfont",
+          "name": "WPUnmatched_13.cpfont",
           "pt": 13,
-          "size": 200887,
-          "crc32": 639326190
+          "size": 205045,
+          "crc32": 1994697394
         },
         {
-          "name": "WPSuperior_14.cpfont",
+          "name": "WPUnmatched_14.cpfont",
           "pt": 14,
-          "size": 225043,
-          "crc32": 2903612717
+          "size": 228399,
+          "crc32": 3353116508
         },
         {
-          "name": "WPSuperior_15.cpfont",
+          "name": "WPUnmatched_15.cpfont",
           "pt": 15,
-          "size": 249680,
-          "crc32": 2164082944
+          "size": 254789,
+          "crc32": 1119946751
         },
         {
-          "name": "WPSuperior_16.cpfont",
+          "name": "WPUnmatched_16.cpfont",
           "pt": 16,
-          "size": 275215,
-          "crc32": 191470110
+          "size": 284260,
+          "crc32": 1900122162
         },
         {
-          "name": "WPSuperior_17.cpfont",
+          "name": "WPUnmatched_17.cpfont",
           "pt": 17,
-          "size": 307563,
-          "crc32": 1681022329
+          "size": 313977,
+          "crc32": 4270233645
         },
         {
-          "name": "WPSuperior_18.cpfont",
+          "name": "WPUnmatched_18.cpfont",
           "pt": 18,
-          "size": 344744,
-          "crc32": 2512526791
+          "size": 346426,
+          "crc32": 3069807682
         }
       ],
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPSuperior-6.png"
+          "path": "previews/WPUnmatched-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPSuperior-14.png"
+          "path": "previews/WPUnmatched-14.png"
         }
       ],
-      "totalBytes": 2471158
+      "totalBytes": 2517762,
+      "previousNames": [
+        "WPSuperior"
+      ]
     },
     {
       "name": "WPSingSong",
@@ -20552,80 +20573,80 @@
         {
           "name": "Libron_6.cpfont",
           "pt": 6,
-          "size": 231003,
-          "crc32": 3095679087
+          "size": 245594,
+          "crc32": 337642908
         },
         {
           "name": "Libron_7.cpfont",
           "pt": 7,
-          "size": 252596,
-          "crc32": 2235253107
+          "size": 268101,
+          "crc32": 1803620735
         },
         {
           "name": "Libron_8.cpfont",
           "pt": 8,
-          "size": 276905,
-          "crc32": 41670434
+          "size": 295587,
+          "crc32": 2501202466
         },
         {
           "name": "Libron_9.cpfont",
           "pt": 9,
-          "size": 310627,
-          "crc32": 3013328758
+          "size": 326320,
+          "crc32": 341449760
         },
         {
           "name": "Libron_10.cpfont",
           "pt": 10,
-          "size": 346610,
-          "crc32": 2885160373
+          "size": 358064,
+          "crc32": 3721043504
         },
         {
           "name": "Libron_11.cpfont",
           "pt": 11,
-          "size": 378029,
-          "crc32": 337037613
+          "size": 392689,
+          "crc32": 1398219494
         },
         {
           "name": "Libron_12.cpfont",
           "pt": 12,
-          "size": 411708,
-          "crc32": 2562651094
+          "size": 428779,
+          "crc32": 3443336203
         },
         {
           "name": "Libron_13.cpfont",
           "pt": 13,
-          "size": 449504,
-          "crc32": 2652120434
+          "size": 469144,
+          "crc32": 3863705940
         },
         {
           "name": "Libron_14.cpfont",
           "pt": 14,
-          "size": 489152,
-          "crc32": 1440276380
+          "size": 514863,
+          "crc32": 2727942175
         },
         {
           "name": "Libron_15.cpfont",
           "pt": 15,
-          "size": 532245,
-          "crc32": 3390688497
+          "size": 559440,
+          "crc32": 4069741839
         },
         {
           "name": "Libron_16.cpfont",
           "pt": 16,
-          "size": 575675,
-          "crc32": 1733497102
+          "size": 612711,
+          "crc32": 4016292114
         },
         {
           "name": "Libron_17.cpfont",
           "pt": 17,
-          "size": 624948,
-          "crc32": 2110469186
+          "size": 664507,
+          "crc32": 1811704574
         },
         {
           "name": "Libron_18.cpfont",
           "pt": 18,
-          "size": 713124,
-          "crc32": 2554810208
+          "size": 744332,
+          "crc32": 3931871559
         }
       ],
       "previews": [
@@ -20638,7 +20659,7 @@
           "path": "previews/Libron-14.png"
         }
       ],
-      "totalBytes": 5592126
+      "totalBytes": 5880131
     },
     {
       "name": "WPHillHouse",
@@ -21978,14 +21999,14 @@
       "totalBytes": 1264105
     },
     {
-      "name": "WPCheckmate",
+      "name": "WPCheck",
       "title": "Mate",
       "description": "Mate: narrow text serif by Eduardo Rodríguez Tunni, with true small caps.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPCheckmate-OFL.txt",
-      "licensePath": "licenses/WPCheckmate-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Mate - WP Checkmate)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPCheck-OFL.txt",
+      "licensePath": "licenses/WPCheck-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Mate - WP Check)",
       "styles": [
         "regular",
         "italic"
@@ -22007,79 +22028,79 @@
       ],
       "files": [
         {
-          "name": "WPCheckmate_6.cpfont",
+          "name": "WPCheck_6.cpfont",
           "pt": 6,
           "size": 29203,
           "crc32": 2811455
         },
         {
-          "name": "WPCheckmate_7.cpfont",
+          "name": "WPCheck_7.cpfont",
           "pt": 7,
           "size": 33333,
           "crc32": 2132155519
         },
         {
-          "name": "WPCheckmate_8.cpfont",
+          "name": "WPCheck_8.cpfont",
           "pt": 8,
           "size": 37852,
           "crc32": 3911519173
         },
         {
-          "name": "WPCheckmate_9.cpfont",
+          "name": "WPCheck_9.cpfont",
           "pt": 9,
           "size": 43190,
           "crc32": 2954190656
         },
         {
-          "name": "WPCheckmate_10.cpfont",
+          "name": "WPCheck_10.cpfont",
           "pt": 10,
           "size": 48434,
           "crc32": 1932244673
         },
         {
-          "name": "WPCheckmate_11.cpfont",
+          "name": "WPCheck_11.cpfont",
           "pt": 11,
           "size": 54689,
           "crc32": 2963648089
         },
         {
-          "name": "WPCheckmate_12.cpfont",
+          "name": "WPCheck_12.cpfont",
           "pt": 12,
           "size": 61020,
           "crc32": 4282795565
         },
         {
-          "name": "WPCheckmate_13.cpfont",
+          "name": "WPCheck_13.cpfont",
           "pt": 13,
           "size": 68524,
           "crc32": 3119529706
         },
         {
-          "name": "WPCheckmate_14.cpfont",
+          "name": "WPCheck_14.cpfont",
           "pt": 14,
           "size": 76433,
           "crc32": 1776218142
         },
         {
-          "name": "WPCheckmate_15.cpfont",
+          "name": "WPCheck_15.cpfont",
           "pt": 15,
           "size": 84930,
           "crc32": 3644901713
         },
         {
-          "name": "WPCheckmate_16.cpfont",
+          "name": "WPCheck_16.cpfont",
           "pt": 16,
           "size": 93867,
           "crc32": 2029281524
         },
         {
-          "name": "WPCheckmate_17.cpfont",
+          "name": "WPCheck_17.cpfont",
           "pt": 17,
           "size": 103118,
           "crc32": 1522447411
         },
         {
-          "name": "WPCheckmate_18.cpfont",
+          "name": "WPCheck_18.cpfont",
           "pt": 18,
           "size": 116325,
           "crc32": 3067121604
@@ -22088,14 +22109,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPCheckmate-6.png"
+          "path": "previews/WPCheck-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPCheckmate-14.png"
+          "path": "previews/WPCheck-14.png"
         }
       ],
-      "totalBytes": 850918
+      "totalBytes": 850918,
+      "previousNames": [
+        "WPCheckmate"
+      ]
     },
     {
       "name": "WPMerryWeather",
@@ -25617,14 +25641,14 @@
       "totalBytes": 898106
     },
     {
-      "name": "WPOverlocked",
+      "name": "WPFastenedUp",
       "title": "Overlock",
       "description": "Overlock: rounded display sans by Dario Muhafara, after the overlock stitch.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPOverlocked-OFL.txt",
-      "licensePath": "licenses/WPOverlocked-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Overlock - WP Overlocked)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPFastenedUp-OFL.txt",
+      "licensePath": "licenses/WPFastenedUp-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Overlock - WP Fastened Up)",
       "styles": [
         "regular",
         "bold",
@@ -25648,79 +25672,79 @@
       ],
       "files": [
         {
-          "name": "WPOverlocked_6.cpfont",
+          "name": "WPFastenedUp_6.cpfont",
           "pt": 6,
           "size": 42559,
           "crc32": 2674312191
         },
         {
-          "name": "WPOverlocked_7.cpfont",
+          "name": "WPFastenedUp_7.cpfont",
           "pt": 7,
           "size": 46961,
           "crc32": 2990017769
         },
         {
-          "name": "WPOverlocked_8.cpfont",
+          "name": "WPFastenedUp_8.cpfont",
           "pt": 8,
           "size": 51744,
           "crc32": 2531367854
         },
         {
-          "name": "WPOverlocked_9.cpfont",
+          "name": "WPFastenedUp_9.cpfont",
           "pt": 9,
           "size": 56722,
           "crc32": 369522645
         },
         {
-          "name": "WPOverlocked_10.cpfont",
+          "name": "WPFastenedUp_10.cpfont",
           "pt": 10,
           "size": 62666,
           "crc32": 3652761042
         },
         {
-          "name": "WPOverlocked_11.cpfont",
+          "name": "WPFastenedUp_11.cpfont",
           "pt": 11,
           "size": 68963,
           "crc32": 37710
         },
         {
-          "name": "WPOverlocked_12.cpfont",
+          "name": "WPFastenedUp_12.cpfont",
           "pt": 12,
           "size": 75330,
           "crc32": 325279680
         },
         {
-          "name": "WPOverlocked_13.cpfont",
+          "name": "WPFastenedUp_13.cpfont",
           "pt": 13,
           "size": 83048,
           "crc32": 4233300808
         },
         {
-          "name": "WPOverlocked_14.cpfont",
+          "name": "WPFastenedUp_14.cpfont",
           "pt": 14,
           "size": 91045,
           "crc32": 822750951
         },
         {
-          "name": "WPOverlocked_15.cpfont",
+          "name": "WPFastenedUp_15.cpfont",
           "pt": 15,
           "size": 99027,
           "crc32": 2108989853
         },
         {
-          "name": "WPOverlocked_16.cpfont",
+          "name": "WPFastenedUp_16.cpfont",
           "pt": 16,
           "size": 108998,
           "crc32": 1875318059
         },
         {
-          "name": "WPOverlocked_17.cpfont",
+          "name": "WPFastenedUp_17.cpfont",
           "pt": 17,
           "size": 117773,
           "crc32": 3573848446
         },
         {
-          "name": "WPOverlocked_18.cpfont",
+          "name": "WPFastenedUp_18.cpfont",
           "pt": 18,
           "size": 133406,
           "crc32": 269909941
@@ -25729,14 +25753,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPOverlocked-6.png"
+          "path": "previews/WPFastenedUp-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPOverlocked-14.png"
+          "path": "previews/WPFastenedUp-14.png"
         }
       ],
-      "totalBytes": 1038242
+      "totalBytes": 1038242,
+      "previousNames": [
+        "WPOverlocked"
+      ]
     },
     {
       "name": "WPUnderpass",
@@ -26827,14 +26854,14 @@
       "totalBytes": 2130445
     },
     {
-      "name": "WPPolybius",
+      "name": "WPGlot",
       "title": "Poly",
       "description": "Poly: medium-contrast serif with a very high x-height, by José Nicolás Silva Schwarzenberg.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPPolybius-OFL.txt",
-      "licensePath": "licenses/WPPolybius-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Poly - WP Polybius)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPGlot-OFL.txt",
+      "licensePath": "licenses/WPGlot-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Poly - WP Glot)",
       "styles": [
         "regular",
         "italic"
@@ -26856,79 +26883,79 @@
       ],
       "files": [
         {
-          "name": "WPPolybius_6.cpfont",
+          "name": "WPGlot_6.cpfont",
           "pt": 6,
           "size": 26932,
           "crc32": 1684251209
         },
         {
-          "name": "WPPolybius_7.cpfont",
+          "name": "WPGlot_7.cpfont",
           "pt": 7,
           "size": 30750,
           "crc32": 1769262163
         },
         {
-          "name": "WPPolybius_8.cpfont",
+          "name": "WPGlot_8.cpfont",
           "pt": 8,
           "size": 34680,
           "crc32": 368746890
         },
         {
-          "name": "WPPolybius_9.cpfont",
+          "name": "WPGlot_9.cpfont",
           "pt": 9,
           "size": 40041,
           "crc32": 3355456755
         },
         {
-          "name": "WPPolybius_10.cpfont",
+          "name": "WPGlot_10.cpfont",
           "pt": 10,
           "size": 45514,
           "crc32": 1449890637
         },
         {
-          "name": "WPPolybius_11.cpfont",
+          "name": "WPGlot_11.cpfont",
           "pt": 11,
           "size": 51656,
           "crc32": 1789220149
         },
         {
-          "name": "WPPolybius_12.cpfont",
+          "name": "WPGlot_12.cpfont",
           "pt": 12,
           "size": 58216,
           "crc32": 679594608
         },
         {
-          "name": "WPPolybius_13.cpfont",
+          "name": "WPGlot_13.cpfont",
           "pt": 13,
           "size": 65483,
           "crc32": 874090393
         },
         {
-          "name": "WPPolybius_14.cpfont",
+          "name": "WPGlot_14.cpfont",
           "pt": 14,
           "size": 73681,
           "crc32": 1584282758
         },
         {
-          "name": "WPPolybius_15.cpfont",
+          "name": "WPGlot_15.cpfont",
           "pt": 15,
           "size": 81240,
           "crc32": 1846772080
         },
         {
-          "name": "WPPolybius_16.cpfont",
+          "name": "WPGlot_16.cpfont",
           "pt": 16,
           "size": 90460,
           "crc32": 1657525288
         },
         {
-          "name": "WPPolybius_17.cpfont",
+          "name": "WPGlot_17.cpfont",
           "pt": 17,
           "size": 98953,
           "crc32": 1480436752
         },
         {
-          "name": "WPPolybius_18.cpfont",
+          "name": "WPGlot_18.cpfont",
           "pt": 18,
           "size": 112102,
           "crc32": 475516241
@@ -26937,14 +26964,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPPolybius-6.png"
+          "path": "previews/WPGlot-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPPolybius-14.png"
+          "path": "previews/WPGlot-14.png"
         }
       ],
-      "totalBytes": 809708
+      "totalBytes": 809708,
+      "previousNames": [
+        "WPPolybius"
+      ]
     },
     {
       "name": "WPMary",
@@ -29260,14 +29290,14 @@
       "totalBytes": 3000427
     },
     {
-      "name": "WPRosebud",
+      "name": "WPThorns",
       "title": "Rosarivo",
       "description": "Rosarivo: calligraphic text serif by Pablo Ugerman, in regular and italic.",
       "group": "Reading",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPRosebud-OFL.txt",
-      "licensePath": "licenses/WPRosebud-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Rosarivo - WP Rosebud)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPThorns-OFL.txt",
+      "licensePath": "licenses/WPThorns-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Rosarivo - WP Thorns)",
       "styles": [
         "regular",
         "italic"
@@ -29289,79 +29319,79 @@
       ],
       "files": [
         {
-          "name": "WPRosebud_6.cpfont",
+          "name": "WPThorns_6.cpfont",
           "pt": 6,
           "size": 19611,
           "crc32": 2022506263
         },
         {
-          "name": "WPRosebud_7.cpfont",
+          "name": "WPThorns_7.cpfont",
           "pt": 7,
           "size": 22139,
           "crc32": 1919331686
         },
         {
-          "name": "WPRosebud_8.cpfont",
+          "name": "WPThorns_8.cpfont",
           "pt": 8,
           "size": 24969,
           "crc32": 2737312342
         },
         {
-          "name": "WPRosebud_9.cpfont",
+          "name": "WPThorns_9.cpfont",
           "pt": 9,
           "size": 28079,
           "crc32": 3652834376
         },
         {
-          "name": "WPRosebud_10.cpfont",
+          "name": "WPThorns_10.cpfont",
           "pt": 10,
           "size": 31595,
           "crc32": 1873943149
         },
         {
-          "name": "WPRosebud_11.cpfont",
+          "name": "WPThorns_11.cpfont",
           "pt": 11,
           "size": 35275,
           "crc32": 3513238661
         },
         {
-          "name": "WPRosebud_12.cpfont",
+          "name": "WPThorns_12.cpfont",
           "pt": 12,
           "size": 39443,
           "crc32": 2811317608
         },
         {
-          "name": "WPRosebud_13.cpfont",
+          "name": "WPThorns_13.cpfont",
           "pt": 13,
           "size": 43909,
           "crc32": 1470280031
         },
         {
-          "name": "WPRosebud_14.cpfont",
+          "name": "WPThorns_14.cpfont",
           "pt": 14,
           "size": 48726,
           "crc32": 4001689284
         },
         {
-          "name": "WPRosebud_15.cpfont",
+          "name": "WPThorns_15.cpfont",
           "pt": 15,
           "size": 53839,
           "crc32": 458167157
         },
         {
-          "name": "WPRosebud_16.cpfont",
+          "name": "WPThorns_16.cpfont",
           "pt": 16,
           "size": 59176,
           "crc32": 3518954974
         },
         {
-          "name": "WPRosebud_17.cpfont",
+          "name": "WPThorns_17.cpfont",
           "pt": 17,
           "size": 64869,
           "crc32": 58432762
         },
         {
-          "name": "WPRosebud_18.cpfont",
+          "name": "WPThorns_18.cpfont",
           "pt": 18,
           "size": 73919,
           "crc32": 1548587489
@@ -29370,14 +29400,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPRosebud-6.png"
+          "path": "previews/WPThorns-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPRosebud-14.png"
+          "path": "previews/WPThorns-14.png"
         }
       ],
-      "totalBytes": 545549
+      "totalBytes": 545549,
+      "previousNames": [
+        "WPRosebud"
+      ]
     },
     {
       "name": "WPGeeko",
@@ -30471,14 +30504,14 @@
       "totalBytes": 4492098
     },
     {
-      "name": "WPSharedTechMono",
+      "name": "WPCommunal",
       "title": "Share Tech Mono",
       "description": "Share Tech Mono: monospaced companion to Carrois' Share, for technical text.",
       "group": "Mono",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPSharedTechMono-OFL.txt",
-      "licensePath": "licenses/WPSharedTechMono-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/Share Tech Mono - WP Shared Tech)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPCommunal-OFL.txt",
+      "licensePath": "licenses/WPCommunal-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/Share Tech Mono - WP Communal)",
       "styles": [
         "regular"
       ],
@@ -30499,79 +30532,79 @@
       ],
       "files": [
         {
-          "name": "WPSharedTechMono_6.cpfont",
+          "name": "WPCommunal_6.cpfont",
           "pt": 6,
           "size": 8247,
           "crc32": 2893021751
         },
         {
-          "name": "WPSharedTechMono_7.cpfont",
+          "name": "WPCommunal_7.cpfont",
           "pt": 7,
           "size": 9099,
           "crc32": 318572211
         },
         {
-          "name": "WPSharedTechMono_8.cpfont",
+          "name": "WPCommunal_8.cpfont",
           "pt": 8,
           "size": 10311,
           "crc32": 2139878493
         },
         {
-          "name": "WPSharedTechMono_9.cpfont",
+          "name": "WPCommunal_9.cpfont",
           "pt": 9,
           "size": 11394,
           "crc32": 1422738907
         },
         {
-          "name": "WPSharedTechMono_10.cpfont",
+          "name": "WPCommunal_10.cpfont",
           "pt": 10,
           "size": 12604,
           "crc32": 3635864441
         },
         {
-          "name": "WPSharedTechMono_11.cpfont",
+          "name": "WPCommunal_11.cpfont",
           "pt": 11,
           "size": 14071,
           "crc32": 1844133831
         },
         {
-          "name": "WPSharedTechMono_12.cpfont",
+          "name": "WPCommunal_12.cpfont",
           "pt": 12,
           "size": 15384,
           "crc32": 1608024097
         },
         {
-          "name": "WPSharedTechMono_13.cpfont",
+          "name": "WPCommunal_13.cpfont",
           "pt": 13,
           "size": 17325,
           "crc32": 1744510496
         },
         {
-          "name": "WPSharedTechMono_14.cpfont",
+          "name": "WPCommunal_14.cpfont",
           "pt": 14,
           "size": 18910,
           "crc32": 2462730215
         },
         {
-          "name": "WPSharedTechMono_15.cpfont",
+          "name": "WPCommunal_15.cpfont",
           "pt": 15,
           "size": 20607,
           "crc32": 3293500592
         },
         {
-          "name": "WPSharedTechMono_16.cpfont",
+          "name": "WPCommunal_16.cpfont",
           "pt": 16,
           "size": 22840,
           "crc32": 3207680039
         },
         {
-          "name": "WPSharedTechMono_17.cpfont",
+          "name": "WPCommunal_17.cpfont",
           "pt": 17,
           "size": 24928,
           "crc32": 1530620446
         },
         {
-          "name": "WPSharedTechMono_18.cpfont",
+          "name": "WPCommunal_18.cpfont",
           "pt": 18,
           "size": 27756,
           "crc32": 2334732878
@@ -30580,14 +30613,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPSharedTechMono-6.png"
+          "path": "previews/WPCommunal-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPSharedTechMono-14.png"
+          "path": "previews/WPCommunal-14.png"
         }
       ],
-      "totalBytes": 213476
+      "totalBytes": 213476,
+      "previousNames": [
+        "WPSharedTechMono"
+      ]
     },
     {
       "name": "Reparto",
@@ -33501,14 +33537,14 @@
       "totalBytes": 4489485
     },
     {
-      "name": "WPYTypewriter",
+      "name": "WPYRibbon",
       "title": "X Typewriter",
       "description": "X Typewriter: typewriter monospace by GGBotNet, in regular and bold.",
       "group": "Mono",
       "license": "OFL",
-      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPYTypewriter-OFL.txt",
-      "licensePath": "licenses/WPYTypewriter-OFL.txt",
-      "source": "Chairzard/WP-Fonts (Modified Fonts/X Typewriter - WP Y Typewriter)",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/WPYRibbon-OFL.txt",
+      "licensePath": "licenses/WPYRibbon-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Modified Fonts/X Typewriter - WP Y Ribbon)",
       "styles": [
         "regular",
         "bold"
@@ -33530,79 +33566,79 @@
       ],
       "files": [
         {
-          "name": "WPYTypewriter_6.cpfont",
+          "name": "WPYRibbon_6.cpfont",
           "pt": 6,
           "size": 32957,
           "crc32": 2372865165
         },
         {
-          "name": "WPYTypewriter_7.cpfont",
+          "name": "WPYRibbon_7.cpfont",
           "pt": 7,
           "size": 38022,
           "crc32": 2659246639
         },
         {
-          "name": "WPYTypewriter_8.cpfont",
+          "name": "WPYRibbon_8.cpfont",
           "pt": 8,
           "size": 42897,
           "crc32": 309159303
         },
         {
-          "name": "WPYTypewriter_9.cpfont",
+          "name": "WPYRibbon_9.cpfont",
           "pt": 9,
           "size": 49888,
           "crc32": 485078532
         },
         {
-          "name": "WPYTypewriter_10.cpfont",
+          "name": "WPYRibbon_10.cpfont",
           "pt": 10,
           "size": 56527,
           "crc32": 3356484283
         },
         {
-          "name": "WPYTypewriter_11.cpfont",
+          "name": "WPYRibbon_11.cpfont",
           "pt": 11,
           "size": 63922,
           "crc32": 630311114
         },
         {
-          "name": "WPYTypewriter_12.cpfont",
+          "name": "WPYRibbon_12.cpfont",
           "pt": 12,
           "size": 70360,
           "crc32": 3137633419
         },
         {
-          "name": "WPYTypewriter_13.cpfont",
+          "name": "WPYRibbon_13.cpfont",
           "pt": 13,
           "size": 79456,
           "crc32": 648469732
         },
         {
-          "name": "WPYTypewriter_14.cpfont",
+          "name": "WPYRibbon_14.cpfont",
           "pt": 14,
           "size": 88709,
           "crc32": 1657390412
         },
         {
-          "name": "WPYTypewriter_15.cpfont",
+          "name": "WPYRibbon_15.cpfont",
           "pt": 15,
           "size": 98709,
           "crc32": 1899439371
         },
         {
-          "name": "WPYTypewriter_16.cpfont",
+          "name": "WPYRibbon_16.cpfont",
           "pt": 16,
           "size": 109629,
           "crc32": 1215601479
         },
         {
-          "name": "WPYTypewriter_17.cpfont",
+          "name": "WPYRibbon_17.cpfont",
           "pt": 17,
           "size": 120981,
           "crc32": 4198435595
         },
         {
-          "name": "WPYTypewriter_18.cpfont",
+          "name": "WPYRibbon_18.cpfont",
           "pt": 18,
           "size": 137289,
           "crc32": 1092554046
@@ -33611,14 +33647,17 @@
       "previews": [
         {
           "pt": 6,
-          "path": "previews/WPYTypewriter-6.png"
+          "path": "previews/WPYRibbon-6.png"
         },
         {
           "pt": 14,
-          "path": "previews/WPYTypewriter-14.png"
+          "path": "previews/WPYRibbon-14.png"
         }
       ],
-      "totalBytes": 989346
+      "totalBytes": 989346,
+      "previousNames": [
+        "WPYTypewriter"
+      ]
     },
     {
       "name": "YoungSerif",
@@ -37676,80 +37715,80 @@
         {
           "name": "Kerberos_6.cpfont",
           "pt": 6,
-          "size": 148049,
-          "crc32": 2751558554
+          "size": 147730,
+          "crc32": 789423505
         },
         {
           "name": "Kerberos_7.cpfont",
           "pt": 7,
-          "size": 171921,
-          "crc32": 820406837
+          "size": 171877,
+          "crc32": 523321501
         },
         {
           "name": "Kerberos_8.cpfont",
           "pt": 8,
-          "size": 201127,
-          "crc32": 823775970
+          "size": 200858,
+          "crc32": 3760649465
         },
         {
           "name": "Kerberos_9.cpfont",
           "pt": 9,
-          "size": 231541,
-          "crc32": 994840028
+          "size": 231395,
+          "crc32": 4285662830
         },
         {
           "name": "Kerberos_10.cpfont",
           "pt": 10,
-          "size": 268634,
-          "crc32": 3390564546
+          "size": 267977,
+          "crc32": 3485245988
         },
         {
           "name": "Kerberos_11.cpfont",
           "pt": 11,
-          "size": 305293,
-          "crc32": 3464951776
+          "size": 305179,
+          "crc32": 3514834951
         },
         {
           "name": "Kerberos_12.cpfont",
           "pt": 12,
-          "size": 348532,
-          "crc32": 4192234807
+          "size": 347966,
+          "crc32": 1948795848
         },
         {
           "name": "Kerberos_13.cpfont",
           "pt": 13,
-          "size": 393294,
-          "crc32": 3024915520
+          "size": 393309,
+          "crc32": 3375571956
         },
         {
           "name": "Kerberos_14.cpfont",
           "pt": 14,
-          "size": 442633,
-          "crc32": 2621518915
+          "size": 443353,
+          "crc32": 3218583825
         },
         {
           "name": "Kerberos_15.cpfont",
           "pt": 15,
-          "size": 494275,
-          "crc32": 2032006727
+          "size": 495265,
+          "crc32": 2677383854
         },
         {
           "name": "Kerberos_16.cpfont",
           "pt": 16,
-          "size": 552650,
-          "crc32": 431233430
+          "size": 553578,
+          "crc32": 292307223
         },
         {
           "name": "Kerberos_17.cpfont",
           "pt": 17,
-          "size": 613286,
-          "crc32": 1712504708
+          "size": 615377,
+          "crc32": 3244649929
         },
         {
           "name": "Kerberos_18.cpfont",
           "pt": 18,
-          "size": 675398,
-          "crc32": 1588899500
+          "size": 676900,
+          "crc32": 433753631
         }
       ],
       "previews": [
@@ -37762,7 +37801,7 @@
           "path": "previews/Kerberos-14.png"
         }
       ],
-      "totalBytes": 4846633
+      "totalBytes": 4850764
     },
     {
       "name": "Kufam",
@@ -39594,6 +39633,126 @@
       "tags": [
         "low-vision"
       ]
+    },
+    {
+      "name": "Brickstone",
+      "title": "Brickstone",
+      "description": "Brickstone: humanist sans-serif by Miklós Ferencz (Accentype) with a generous x-height, drawn between broad-nib calligraphy and stone carving; regular and bold.",
+      "group": "Reading",
+      "license": "OFL",
+      "licenseUrl": "https://raw.githubusercontent.com/josmerod/cp-fonts/main/licenses/Brickstone-OFL.txt",
+      "licensePath": "licenses/Brickstone-OFL.txt",
+      "source": "Chairzard/WP-Fonts (Unmodified Fonts/Brickstone)",
+      "styles": [
+        "regular",
+        "bold"
+      ],
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "files": [
+        {
+          "name": "Brickstone_6.cpfont",
+          "pt": 6,
+          "size": 49846,
+          "crc32": 1838766865
+        },
+        {
+          "name": "Brickstone_7.cpfont",
+          "pt": 7,
+          "size": 54785,
+          "crc32": 1859108976
+        },
+        {
+          "name": "Brickstone_8.cpfont",
+          "pt": 8,
+          "size": 61478,
+          "crc32": 2451827132
+        },
+        {
+          "name": "Brickstone_9.cpfont",
+          "pt": 9,
+          "size": 68117,
+          "crc32": 3694713658
+        },
+        {
+          "name": "Brickstone_10.cpfont",
+          "pt": 10,
+          "size": 76163,
+          "crc32": 3886119019
+        },
+        {
+          "name": "Brickstone_11.cpfont",
+          "pt": 11,
+          "size": 83576,
+          "crc32": 1722842529
+        },
+        {
+          "name": "Brickstone_12.cpfont",
+          "pt": 12,
+          "size": 92107,
+          "crc32": 738874539
+        },
+        {
+          "name": "Brickstone_13.cpfont",
+          "pt": 13,
+          "size": 101758,
+          "crc32": 1290142000
+        },
+        {
+          "name": "Brickstone_14.cpfont",
+          "pt": 14,
+          "size": 113725,
+          "crc32": 2446364011
+        },
+        {
+          "name": "Brickstone_15.cpfont",
+          "pt": 15,
+          "size": 126059,
+          "crc32": 2782335676
+        },
+        {
+          "name": "Brickstone_16.cpfont",
+          "pt": 16,
+          "size": 138760,
+          "crc32": 944944979
+        },
+        {
+          "name": "Brickstone_17.cpfont",
+          "pt": 17,
+          "size": 151262,
+          "crc32": 2107867471
+        },
+        {
+          "name": "Brickstone_18.cpfont",
+          "pt": 18,
+          "size": 170335,
+          "crc32": 3457877905
+        }
+      ],
+      "previews": [
+        {
+          "pt": 6,
+          "path": "previews/Brickstone-6.png"
+        },
+        {
+          "pt": 14,
+          "path": "previews/Brickstone-14.png"
+        }
+      ],
+      "totalBytes": 1287971
     }
   ]
 }

@@ -1,11 +1,12 @@
-Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)
+Copyright (c) 2011, UGR Design (www.ugrdesign.com.ar), 
+with Reserved Font Names "Rosarivo", "Rosarivo Pro", "Rosarivo UGR"
 
-(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with
-reserved font name WP Bxtter. Based on Bitter v.3.021.
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts),
+with reserved font name WP Thorns. Based on Rosarivo v.1.003.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://openfontlicense.org
+http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------

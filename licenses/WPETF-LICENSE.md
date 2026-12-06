@@ -1,7 +1,9 @@
 Copyright (c) 2020, Darren Embry (<https://webonastick.com/>), with
 Reserved Font Name DSE Typewriter.
 
-(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font name WP Charles.
+(c) 2026 Winston Payne/Chairzard
+(https://github.com/Chairzard/WP-Fonts), with reserved font name WP ETF.
+Based on version 2022.04.01 of DSE Typewriter.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.  
 This license is copied below, and is also available with a FAQ at:  
