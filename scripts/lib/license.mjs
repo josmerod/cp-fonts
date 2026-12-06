@@ -80,8 +80,10 @@ function declaredNames(declaration) {
 // Every Reserved Font Name a license text declares, in the order it does.
 export function reservedFontNames(text) {
   if (!text) return [];
-  // A line may break right after "with", the keyword opening the next one.
-  const joined = text.replace(/\bwith[ \t]*\r?\n\s*(?=reserved\s+font\s+names?\b)/gi, 'with ');
+  // A line may break after any of the words of the declaration — right after
+  // "with", or between "font" and "name" (WP Marquee in WP-Fonts 9.0) — so
+  // they are joined first, where the next line goes on with the keyword.
+  const joined = text.replace(/\b(with|reserved|font)[ \t]*\r?\n\s*(?=(?:reserved\s+font\s+|font\s+)?names?\b)/gi, '$1 ');
   const names = [];
   joined.split(/\r?\n/).forEach((line, i, lines) => {
     const m = line.match(DECLARATION);
