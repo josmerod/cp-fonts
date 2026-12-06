@@ -169,12 +169,44 @@ node scripts/rename-family.mjs <from> <to> --description "…"
 
 The entry keeps its former name in `renamedFrom`, the catalog lists it as
 `previousNames`, and the build retires the old files once the new name is
-published. Where the holder of the name agreed in writing that it stays,
-that agreement is recorded in the entry's `rfnOverride` and quoted here (no
-entry carries one today).
+published. A rename upstream is followed the same way: WP-Fonts 9.0 renamed
+13 of its families, and the entries under the new names keep the old ones in
+`renamedFrom`, so a reader that has one is offered the replacement.
+
+Where the holder of a name agreed in writing that a converted font keeps it,
+that agreement is recorded in the entry's `rfnOverride` and quoted here. The
+author of WP-Fonts gave that permission for the Reserved Font Names they
+declare, in
+[Chairzard/WP-Fonts#3](https://github.com/Chairzard/WP-Fonts/issues/3#issuecomment-7426923986):
+
+> You may publish the `.cpfont` conversions for any fonts that I've created
+> (as well as any others that I may create in the future) under their original
+> names, even where a Reserved Font Name restriction applies.
+
+and, since [`026c898`](https://github.com/Chairzard/WP-Fonts/blob/026c89860e3c7f588fba95b27d8a287389b55f4d/README.md),
+in the README of that repository:
+
+> As the copyright holder for the Reserved Font Names (`WP*`, etc.) declared
+> for the fonts in the "Modified Fonts" section of this repository (where the
+> SIL OFL applies), I grant permission to retain those Reserved Font Names when
+> converting or rasterizing those fonts into another file or device format
+> (such as `.otf`, `.ttf`, `.woff`, `.woff2`, or precompiled bitmap formats).
+>
+> Please note that this permission applies only to the Reserved Font Names I
+> declared. If using a font whose original author also declared a Reserved
+> Font Name, you must still comply with the upstream author's Reserved Font
+> Name restrictions unless you have separate permission from them.
+
+Every family under such a name carries an `rfnOverride`. All but one keep a
+name that author declares (`WP Sour`, `WP MS`); the one other is Petrona,
+published under its original name, which its own authors do not reserve. The
+licence of its folder in WP-Fonts declares only "WP Petrona", the name given
+there to the instances its author generated of the variable font. A Reserved
+Font Name of an original author's is covered by none of this: a family under
+one is renamed, as before.
 
 The build reads every family's license and checks its name against the
-Reserved Font Names it declares: a family not yet published under one is not
-built; one already published is kept and listed while `rfnStrict` is `false`
-in `families.json`. The names of the families WP-Fonts renamed itself are
-kept under that flag until their author has answered for them.
+Reserved Font Names it declares: a family under one is not built unless its
+entry carries an `rfnOverride` (`rfnStrict` is `true` in `families.json`). A
+family that WP-Fonts adds later under a name it declares waits for that
+sentence until it is built.

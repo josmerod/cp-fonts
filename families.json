@@ -23,8 +23,8 @@
     14
   ],
   "device": "x4",
-  "rfnStrict": false,
-  "$rfnNote": "false until the reserved names of the WP-Fonts families are settled (see README, Licenses); new families are checked from day one.",
+  "rfnStrict": true,
+  "$rfnNote": "true since WP-Fonts 9.0: its author allows converted and rasterized versions to carry the Reserved Font Names they declare. An entry under one records that permission in rfnOverride (see README, Licenses).",
   "families": [
     {
       "name": "WPCharter",
@@ -50,7 +50,8 @@
       "title": "Literata",
       "description": "Google's e-reader face; even color, strong at 6-9pt.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Illiterata\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFexofenadine",
@@ -58,7 +59,8 @@
       "title": "Alegreya",
       "description": "Warm calligraphic book serif with generous italics.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fexofenadine\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPStickler",
@@ -66,7 +68,8 @@
       "title": "STIX Two Text",
       "description": "Academic serif (Times lineage), clean at small sizes.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Stickler\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPArol",
@@ -74,7 +77,8 @@
       "title": "Lora",
       "description": "Brushed serif with good contrast for long reading.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Arol\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSeeingRed",
@@ -82,7 +86,8 @@
       "title": "Crimson Pro",
       "description": "Light, economical old-style serif; lots of text per page.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Seeing Red\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPPeteySerif",
@@ -90,7 +95,8 @@
       "title": "PT Serif",
       "description": "Compact humanist serif that stays crisp at 6-8pt.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Petey Serif\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPLeo",
@@ -98,7 +104,8 @@
       "title": "Aleo",
       "description": "Modern geometric serif, slightly rounded.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Leo\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSorberto",
@@ -106,7 +113,8 @@
       "title": "Gelasio",
       "description": "Metrically Georgia-compatible — the classic e-reader feel.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Sorberto\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPKorn",
@@ -114,7 +122,8 @@
       "title": "Vollkorn",
       "description": "Sturdy German book face; dark, even strokes on e-ink.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Korn\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSour",
@@ -125,7 +134,8 @@
       "licenseFile": "OFL.txt",
       "renamedFrom": [
         "WPBittersweet"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Sour\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAffinity",
@@ -139,7 +149,8 @@
         "bold": "WPAffinity-Bold.ttf",
         "italic": "WPAffinity-Italic.ttf",
         "bolditalic": "WPAffinity-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Affinity\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDacafa",
@@ -153,7 +164,8 @@
         "bold": "WPDacafa-Bold.ttf",
         "italic": "WPDacafa-Italic.ttf",
         "bolditalic": "WPDacafa-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Dacafa\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSpikes",
@@ -192,7 +204,8 @@
         "bold": "WPAmygdala-Bold.ttf",
         "italic": "WPAmygdala-Italic.ttf",
         "bolditalic": "WPAmygdala-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Amygdala\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPArmada",
@@ -206,7 +219,8 @@
         "bold": "WPArmada-Bold.ttf",
         "italic": "WPArmada-Italic.ttf",
         "bolditalic": "WPArmada-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Armada\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAmsterdam",
@@ -220,7 +234,8 @@
         "bold": "WPAmsterdam-Bold.ttf",
         "italic": "WPAmsterdam-Italic.ttf",
         "bolditalic": "WPAmsterdam-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Amsterdam\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCalifornia",
@@ -232,7 +247,8 @@
       "files": {
         "regular": "WPCalifornia-Regular.ttf",
         "bold": "WPCalifornia-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP California\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "AncizarSans",
@@ -308,7 +324,8 @@
         "bold": "WPFourChan-Bold.ttf",
         "italic": "WPFourChan-Italic.ttf",
         "bolditalic": "WPFourChan-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Four Chan\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAnvil",
@@ -320,7 +337,8 @@
       "files": {
         "regular": "WPAnvil-Regular.ttf",
         "italic": "WPAnvil-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Anvil\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPArchivist",
@@ -334,7 +352,8 @@
         "bold": "WPArchivist-Bold.ttf",
         "italic": "WPArchivist-Italic.ttf",
         "bolditalic": "WPArchivist-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Archivist\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAgileRuqaa",
@@ -346,7 +365,8 @@
       "files": {
         "regular": "WPAgileRuqaa-Regular.ttf",
         "bold": "WPAgileRuqaa-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Agile Ruqaa\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Arsenal",
@@ -386,7 +406,8 @@
       "files": {
         "regular": "WPLusa-Regular.ttf",
         "bold": "WPLusa-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Lusa\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSuperlegible",
@@ -400,7 +421,8 @@
         "bold": "WPSuperlegible-Bold.ttf",
         "italic": "WPSuperlegibleMono-Italic.ttf",
         "bolditalic": "WPSuperlegible-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Superlegible Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAngles",
@@ -413,7 +435,8 @@
         "regular": "WPAngles-Regular.otf",
         "bold": "WPAngles-Bold.otf",
         "italic": "WPAngles-Italic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Angles\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMean",
@@ -427,7 +450,8 @@
         "bold": "WPMean-Bold.ttf",
         "italic": "WPMean-Italic.ttf",
         "bolditalic": "WPMean-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Mean\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMeanSans",
@@ -441,7 +465,8 @@
         "bold": "WPMeanSans-Bold.ttf",
         "italic": "WPMeanSans-Italic.ttf",
         "bolditalic": "WPMeanSans-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Mean Sans\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMeanSerif",
@@ -455,7 +480,8 @@
         "bold": "WPMeanSerif-Bold.ttf",
         "italic": "WPMeanSerif-Italic.ttf",
         "bolditalic": "WPMeanSerif-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Mean Serif\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBMincho",
@@ -467,7 +493,8 @@
       "files": {
         "regular": "WPBMincho-Regular.ttf",
         "bold": "WPBMincho-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP B Mincho\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "GagPanel",
@@ -510,7 +537,8 @@
         "bold": "WPStapleton-Bold.ttf",
         "italic": "WPStapleton-Italic.ttf",
         "bolditalic": "WPStapleton-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Stapleton\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBeholder",
@@ -524,7 +552,8 @@
         "bold": "WPBeholder-Bold.ttf",
         "italic": "WPBeholder-Italic.ttf",
         "bolditalic": "WPBeholder-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Beholder\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBeholderBook",
@@ -538,7 +567,8 @@
         "bold": "WPBeholderBook-Bold.ttf",
         "italic": "WPBeholderBook-Italic.ttf",
         "bolditalic": "WPBeholderBook-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Beholder Book\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBestley",
@@ -552,7 +582,8 @@
         "bold": "WPBestley-Bold.ttf",
         "italic": "WPBestley-Italic.ttf",
         "bolditalic": "WPBestley-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bestley\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Elderberry",
@@ -584,7 +615,8 @@
       },
       "renamedFrom": [
         "WPBxtter"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Sxur\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBona",
@@ -597,7 +629,8 @@
         "regular": "WPBona-Regular.ttf",
         "bold": "WPBona-Bold.ttf",
         "italic": "WPBona-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bona\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Brawler",
@@ -666,7 +699,8 @@
         "bold": "WPCalamari-Bold.ttf",
         "italic": "WPCalamari-Italic.ttf",
         "bolditalic": "WPCalamari-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Calamari\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDishwasher",
@@ -680,7 +714,8 @@
         "bold": "WPDishwasher-Bold.ttf",
         "italic": "WPDishwasher-Italic.ttf",
         "bolditalic": "WPDishwasher-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Dishwasher\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Castoro",
@@ -706,7 +741,8 @@
       "files": {
         "regular": "WPJust-Regular.ttf",
         "bold": "WPJust-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Just\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "ChakraPetch",
@@ -751,7 +787,8 @@
         "bold": "WPRedDye-Bold.otf",
         "italic": "WPRedDye-Italic.otf",
         "bolditalic": "WPRedDye-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Red Dye\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Kermes",
@@ -780,7 +817,8 @@
       "files": {
         "regular": "WPCoherent-Regular.ttf",
         "italic": "WPCoherent-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Coherent\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "ComicNeue",
@@ -806,7 +844,8 @@
       "files": {
         "regular": "WPClassClown-Regular.ttf",
         "bold": "WPClassClown-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Class Clown\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFunnyShanns",
@@ -831,7 +870,8 @@
         "bold": "WPCommitted-Bold.ttf",
         "italic": "WPCommitted-Italic.ttf",
         "bolditalic": "WPCommitted-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Committed\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "East91",
@@ -862,7 +902,8 @@
         "bold": "WPPrimeTime-Bold.ttf",
         "italic": "WPPrimeTime-Italic.ttf",
         "bolditalic": "WPPrimeTime-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Prime Time\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "CrayonLibre",
@@ -886,7 +927,8 @@
       "files": {
         "regular": "WPCretan-Regular.ttf",
         "italic": "WPCretan-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Cretan\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPRedText",
@@ -900,7 +942,8 @@
         "bold": "WPRedText-Bold.otf",
         "italic": "WPRedText-Italic.otf",
         "bolditalic": "WPRedText-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Red Text\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAndrewtype",
@@ -911,7 +954,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPAndrewtype-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Andrewtype\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPExecutivePremier",
@@ -922,7 +966,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPExecutivePremier-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Executive Premier\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDredge",
@@ -934,7 +979,8 @@
       "files": {
         "regular": "WPDredge-Regular.ttf",
         "italic": "WPDredge-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Dredge\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPProofreader",
@@ -959,7 +1005,8 @@
       },
       "renamedFrom": [
         "WPDSE"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP ETF\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDRMono",
@@ -1008,7 +1055,8 @@
       "files": {
         "regular": "WPDopamine-Regular.ttf",
         "bold": "WPDopamine-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Dopamine\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDrafting",
@@ -1022,7 +1070,8 @@
         "bold": "WPDrafting-Bold.ttf",
         "italic": "WPDrafting-Italic.ttf",
         "bolditalic": "WPDrafting-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Drafting\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPbb",
@@ -1048,7 +1097,8 @@
       "files": {
         "regular": "WPIck-Regular.ttf",
         "bold": "WPIck-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Ick\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPElectric",
@@ -1086,7 +1136,8 @@
       "files": {
         "regular": "WPSilkscreen-Regular.ttf",
         "bold": "WPSilkscreen-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Silkscreen\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Epilogue",
@@ -1114,7 +1165,8 @@
         "bold": "WPUpundaSlab-Bold.ttf",
         "italic": "WPUpundaSlab-Italic.ttf",
         "bolditalic": "WPUpundaSlab-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Upunda Slab\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Exo",
@@ -1142,7 +1194,8 @@
         "bold": "WPFantastic-Bold.ttf",
         "italic": "WPFantastic-Italic.ttf",
         "bolditalic": "WPFantastic-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fantastic\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBiggestFan",
@@ -1154,7 +1207,8 @@
       "files": {
         "regular": "WPBiggestFan-Regular.ttf",
         "italic": "WPBiggestFan-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Biggest Fan\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPWolfgang",
@@ -1168,7 +1222,8 @@
         "bold": "WPWolfgang-Bold.ttf",
         "italic": "WPWolfgang-Italic.ttf",
         "bolditalic": "WPWolfgang-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Wolfgang\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "FinlandicaHeadline",
@@ -1194,7 +1249,8 @@
       "files": {
         "regular": "WPFoxMono-Regular.ttf",
         "bold": "WPFoxMono-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fox Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "FiraSans",
@@ -1233,7 +1289,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPOrElse-Regular.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Or Else\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPPast",
@@ -1244,7 +1301,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPPast-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Past\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFrankRules",
@@ -1256,7 +1314,8 @@
       "files": {
         "regular": "WPFrankRules-Regular.ttf",
         "bold": "WPFrankRules-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Frank Rules\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFreerSerif",
@@ -1310,7 +1369,8 @@
       "files": {
         "regular": "WPGalatians-Regular.ttf",
         "bold": "WPGalatians-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Galatians\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Garamontio",
@@ -1349,7 +1409,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPLucretia-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Lucretia\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "LatiumText",
@@ -1397,7 +1458,8 @@
         "bold": "WPGeometry-Bold.ttf",
         "italic": "WPGeometry-Italic.ttf",
         "bolditalic": "WPGeometry-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Geometry\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Georama",
@@ -1425,7 +1487,8 @@
         "bold": "WPTitanic-Bold.ttf",
         "italic": "WPTitanic-Italic.ttf",
         "bolditalic": "WPTitanic-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Titanic\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPIgloo",
@@ -1437,7 +1500,8 @@
       "files": {
         "regular": "WPIgloo-Regular.ttf",
         "bold": "WPIgloo-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Igloo\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCollect200",
@@ -1479,7 +1543,8 @@
         "bold": "WPSearchMono-Bold.ttf",
         "italic": "WPSearchMono-Italic.ttf",
         "bolditalic": "WPSearchMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Search Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "GoogleSans",
@@ -1560,7 +1625,8 @@
         "regular": "WPHappy-Regular.ttf",
         "bold": "WPHappy-Bold.ttf",
         "italic": "WPHappy-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Happy\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "HeptaSlab",
@@ -1595,7 +1661,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPAmazingBulk-Regular.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Amazing Bulk\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCharles",
@@ -1606,7 +1673,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPCharles-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Charles\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPJekyll",
@@ -1619,7 +1687,8 @@
         "regular": "WPJekyll-Regular.ttf",
         "bold": "WPJekyll-Bold.ttf",
         "italic": "WPJekyll-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Jekyll\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WP3270",
@@ -1647,7 +1716,8 @@
       },
       "renamedFrom": [
         "WPPerplexMono"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Marquee Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMarquee",
@@ -1664,7 +1734,8 @@
       },
       "renamedFrom": [
         "WPPerplexSerif"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Marquee\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFellDWPica",
@@ -1676,7 +1747,8 @@
       "files": {
         "regular": "WPFellDWPica-Regular.ttf",
         "italic": "WPFellDWPica-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fell DW Pica\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFellDoublePica",
@@ -1688,7 +1760,8 @@
       "files": {
         "regular": "WPFellDoublePica-Regular.ttf",
         "italic": "WPFellDoublePica-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fell Double Pica\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFellEnglish",
@@ -1700,7 +1773,8 @@
       "files": {
         "regular": "WPFellEnglish-Regular.ttf",
         "italic": "WPFellEnglish-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fell English\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFellFrenchCanon",
@@ -1712,7 +1786,8 @@
       "files": {
         "regular": "WPFellFrenchCanon-Regular.ttf",
         "italic": "WPFellFrenchCanon-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fell French Canon\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFellGreatPrimer",
@@ -1724,7 +1799,8 @@
       "files": {
         "regular": "WPFellGreatPrimer-Regular.ttf",
         "italic": "WPFellGreatPrimer-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fell Great Primer\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPEureka",
@@ -1736,7 +1812,8 @@
       "files": {
         "regular": "WPEureka-Regular.ttf",
         "bold": "WPEureka-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Eureka\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCalcul",
@@ -1750,7 +1827,8 @@
         "bold": "WPCalcul-Bold.ttf",
         "italic": "WPCalcul-Italic.ttf",
         "bolditalic": "WPCalcul-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Calcul\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCPUMono",
@@ -1764,7 +1842,8 @@
         "bold": "WPCPUMono-Bold.ttf",
         "italic": "WPCPUMono-Italic.ttf",
         "bolditalic": "WPCPUMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP CPU Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Inter",
@@ -1792,7 +1871,8 @@
         "bold": "WPPlaneBrains-Bold.ttf",
         "italic": "WPPlaneBrains-Italic.ttf",
         "bolditalic": "WPPlaneBrains-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP PlaneBrains\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "LunaSans",
@@ -1823,7 +1903,8 @@
         "bold": "WPJasper-Bold.ttf",
         "italic": "WPJasper-Italic.ttf",
         "bolditalic": "WPJasper-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Jasper\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPJudder",
@@ -1836,7 +1917,8 @@
         "regular": "WPJudder-Regular.ttf",
         "bold": "WPJudder-Bold.ttf",
         "italic": "WPJudder-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Judder\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Junicode",
@@ -1862,7 +1944,8 @@
       "files": {
         "regular": "WPTicket-Regular.ttf",
         "bold": "WPTicket-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Ticket\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPKp",
@@ -1876,7 +1959,8 @@
         "bold": "WPKp-Bold.otf",
         "italic": "WPKp-Italic.otf",
         "bolditalic": "WPKp-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP KP\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPKorma",
@@ -1888,7 +1972,8 @@
       "files": {
         "regular": "WPKorma-Regular.ttf",
         "bold": "WPKorma-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Korma\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPJay",
@@ -1903,7 +1988,8 @@
       },
       "renamedFrom": [
         "WPKaye"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Jay\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPKazuki",
@@ -1914,7 +2000,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPKazuki-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Kazuki\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPKelvin",
@@ -1928,7 +2015,8 @@
         "bold": "WPKelvin-Bold.ttf",
         "italic": "WPKelvin-Italic.ttf",
         "bolditalic": "WPKelvin-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Kelvin\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "KierkegaardText",
@@ -1968,7 +2056,8 @@
       "files": {
         "regular": "WPKoder-Regular.ttf",
         "bold": "WPKoder-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Koder\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCrayon",
@@ -1980,7 +2069,8 @@
       "files": {
         "regular": "WPCrayon-Regular.ttf",
         "bold": "WPCrayon-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Crayon\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Daugava",
@@ -2024,7 +2114,8 @@
       },
       "renamedFrom": [
         "WPSuperior"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Unmatched\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSingSong",
@@ -2049,7 +2140,8 @@
         "bold": "WPKadabra-Bold.ttf",
         "italic": "WPKadabra-Italic.ttf",
         "bolditalic": "WPKadabra-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Kadabra\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFewWords",
@@ -2061,7 +2153,8 @@
       "files": {
         "regular": "WPFewWords-Regular.otf",
         "bold": "WPFewWords-Bold.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Few Words\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDominos",
@@ -2073,7 +2166,8 @@
       "files": {
         "regular": "WPDominos-Regular.ttf",
         "bold": "WPDominos-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Dominos\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Estio",
@@ -2115,7 +2209,8 @@
         "regular": "WPLecturn-Regular.ttf",
         "bold": "WPLecturn-Bold.ttf",
         "italic": "WPLecturn-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Lecturn\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPUnoriginal",
@@ -2129,7 +2224,8 @@
         "bold": "WPUnoriginal-Bold.ttf",
         "italic": "WPUnoriginal-Italic.ttf",
         "bolditalic": "WPUnoriginal-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Unoriginal\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPLuthor",
@@ -2144,7 +2240,8 @@
       "files": {
         "regular": "WPLuthor-Regular.ttf",
         "bold": "WPLuthor-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Luthor\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPLibertinoMono",
@@ -2158,7 +2255,8 @@
         "bold": "WPLibertinoMono-Bold.ttf",
         "italic": "WPLibertinoMono-Italic.ttf",
         "bolditalic": "WPLibertinoMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Libertino Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPLibertinoSans",
@@ -2172,7 +2270,8 @@
         "bold": "WPLibertinoSans-Bold.ttf",
         "italic": "WPLibertinoSans-Italic.ttf",
         "bolditalic": "WPLibertinoSans-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Libertino Sans\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPLibertinoSerif",
@@ -2186,7 +2285,8 @@
         "bold": "WPLibertinoSerif-Bold.ttf",
         "italic": "WPLibertinoSerif-Italic.ttf",
         "bolditalic": "WPLibertinoSerif-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Libertino Serif\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "LibertinusSans",
@@ -2227,7 +2327,8 @@
         "bold": "WPMortimer-Bold.ttf",
         "italic": "WPMortimer-Italic.ttf",
         "bolditalic": "WPMortimer-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Mortimer\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPCaslon",
@@ -2241,7 +2342,8 @@
         "bold": "WPCaslon-Bold.ttf",
         "italic": "WPCaslon-Italic.ttf",
         "bolditalic": "WPCaslon-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Caslon\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Libron",
@@ -2267,7 +2369,8 @@
       "files": {
         "regular": "WPHillHouse-Regular.ttf",
         "italic": "WPHillHouse-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Hill House\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Listopad",
@@ -2295,7 +2398,8 @@
         "bold": "WPIntheBasket-Bold.ttf",
         "italic": "WPIntheBasket-Italic.ttf",
         "bolditalic": "WPIntheBasket-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP In the Basket\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Luciole",
@@ -2324,7 +2428,8 @@
       "files": {
         "regular": "WPMMINUS-Regular.ttf",
         "bold": "WPMMINUS-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP M MINUS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMyTree",
@@ -2336,7 +2441,8 @@
       "files": {
         "regular": "WPMyTree-Regular.ttf",
         "bold": "WPMyTree-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP My Tree\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBamako",
@@ -2350,7 +2456,8 @@
         "bold": "WPBamako-Bold.ttf",
         "italic": "WPBamako-Italic.ttf",
         "bolditalic": "WPBamako-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bamako\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPManually",
@@ -2364,7 +2471,8 @@
         "bold": "WPManually-Bold.ttf",
         "italic": "WPManually-Italic.ttf",
         "bolditalic": "WPManually-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Manually\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPToronto",
@@ -2378,7 +2486,8 @@
         "bold": "WPToronto-Bold.ttf",
         "italic": "WPToronto-Italic.ttf",
         "bolditalic": "WPToronto-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Toronto\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Marauder-Text",
@@ -2419,7 +2528,8 @@
       },
       "renamedFrom": [
         "WPCheckmate"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Check\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMerryWeather",
@@ -2433,7 +2543,8 @@
         "bold": "WPMerryWeather-Bold.ttf",
         "italic": "WPMerryWeather-Italic.ttf",
         "bolditalic": "WPMerryWeather-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Merry Weather\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPGout",
@@ -2473,7 +2584,8 @@
         "bold": "WPMSA-Bold.otf",
         "italic": "WPMSA-Italic.otf",
         "bolditalic": "WPMSA-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP MS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMSK",
@@ -2487,7 +2599,8 @@
         "bold": "WPMSK-Bold.otf",
         "italic": "WPMSK-Italic.otf",
         "bolditalic": "WPMSK-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP MS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMSN",
@@ -2501,7 +2614,8 @@
         "bold": "WPMSN-Bold.otf",
         "italic": "WPMSN-Italic.otf",
         "bolditalic": "WPMSN-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP MS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMSR",
@@ -2515,7 +2629,8 @@
         "bold": "WPMSR-Bold.otf",
         "italic": "WPMSR-Italic.otf",
         "bolditalic": "WPMSR-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP MS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMSX",
@@ -2529,7 +2644,8 @@
         "bold": "WPMSX-Bold.otf",
         "italic": "WPMSX-Italic.otf",
         "bolditalic": "WPMSX-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP MS\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Montserrat",
@@ -2557,7 +2673,8 @@
         "bold": "WPNepogrimer-Bold.otf",
         "italic": "WPNepogrimer-Italic.otf",
         "bolditalic": "WPNepogrimer-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Nepogrimer\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Axiom",
@@ -2632,7 +2749,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPCigaretteBurns-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Cigarette Burns\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Newsreader16pt",
@@ -2660,7 +2778,8 @@
         "bold": "WPSalamander-Bold.ttf",
         "italic": "WPSalamander-Italic.ttf",
         "bolditalic": "WPSalamander-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Salamander\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPPostal",
@@ -2685,7 +2804,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPNocturnal-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Nocturnal\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPNotice",
@@ -2699,7 +2819,8 @@
         "bold": "WPNotice-Bold.ttf",
         "italic": "WPNotice-Italic.ttf",
         "bolditalic": "WPNotice-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Notice\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "NotoSans",
@@ -2749,7 +2870,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPOCRB-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP OCR-B\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPOD2",
@@ -2783,7 +2905,8 @@
         "bold": "WPOD4-Bold.ttf",
         "italic": "WPOD4-Italic.ttf",
         "bolditalic": "WPOD4-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP OD 4\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPGalaxy",
@@ -2794,7 +2917,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPGalaxy-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Galaxy\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPOutfitted",
@@ -2806,7 +2930,8 @@
       "files": {
         "regular": "WPOutfitted-Regular.ttf",
         "bold": "WPOutfitted-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Outfitted\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFastenedUp",
@@ -2823,7 +2948,8 @@
       },
       "renamedFrom": [
         "WPOverlocked"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fastened Up\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPUnderpass",
@@ -2837,7 +2963,8 @@
         "bold": "WPUnderpass-Bold.ttf",
         "italic": "WPUnderpass-Italic.ttf",
         "bolditalic": "WPUnderpass-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Underpass\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WP46",
@@ -2848,7 +2975,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WP46-Regular.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP46\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPStar",
@@ -2859,7 +2987,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPStar-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Star\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Petrona",
@@ -2873,7 +3002,8 @@
         "bold": "Petrona-Bold.ttf",
         "italic": "Petrona-Italic.ttf",
         "bolditalic": "Petrona-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "The licence of this folder reserves only \"WP Petrona\", WP-Fonts' name for its own instances of Petrona. The family keeps the original name, which the Petrona authors do not reserve; WP-Fonts' author allows the conversions under their original names (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Philosopher",
@@ -2915,7 +3045,8 @@
         "bold": "WPPixelC-Bold.ttf",
         "italic": "WPPixelC-Italic.ttf",
         "bolditalic": "WPPixelC-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP PixelC\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "PlaypenSans",
@@ -2954,7 +3085,8 @@
       },
       "renamedFrom": [
         "WPPolybius"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Glot\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMary",
@@ -2968,7 +3100,8 @@
         "bold": "WPMary-Bold.ttf",
         "italic": "WPMary-Italic.ttf",
         "bolditalic": "WPMary-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Mary\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFroggy",
@@ -2993,7 +3126,8 @@
         "bold": "WPProse-Bold.ttf",
         "italic": "WPProse-Italic.ttf",
         "bolditalic": "WPProse-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Prose\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPPoltergeist",
@@ -3007,7 +3141,8 @@
         "bold": "WPPoltergeist-Bold.ttf",
         "italic": "WPPoltergeist-Italic.ttf",
         "bolditalic": "WPPoltergeist-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Poltergeist\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "REM",
@@ -3033,7 +3168,8 @@
       "files": {
         "regular": "WPRadical-Regular.ttf",
         "italic": "WPRadical-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Radical\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Boardwalk",
@@ -3078,7 +3214,8 @@
         "bold": "WPRecurrentSansCasual-Bold.ttf",
         "italic": "WPRecurrentSansCasual-Italic.ttf",
         "bolditalic": "WPRecurrentSansCasual-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Recurrent Sans Casual\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "RecursiveSansCslSt",
@@ -3106,7 +3243,8 @@
         "bold": "WPRecurrentSansLinear-Bold.ttf",
         "italic": "WPRecurrentSansLinear-Italic.ttf",
         "bolditalic": "WPRecurrentSansLinear-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Recurrent Sans Linear\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "RecursiveSansLnrSt",
@@ -3161,7 +3299,8 @@
         "bold": "WPBotMono-Bold.ttf",
         "italic": "WPBotMono-Italic.ttf",
         "bolditalic": "WPBotMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bot Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBotSerif",
@@ -3175,7 +3314,8 @@
         "bold": "WPBotSerif-Bold.ttf",
         "italic": "WPBotSerif-Italic.ttf",
         "bolditalic": "WPBotSerif-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bot Serif\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "RobotoSlab",
@@ -3230,7 +3370,8 @@
       },
       "renamedFrom": [
         "WPRosebud"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Thorns\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPGeeko",
@@ -3244,7 +3385,8 @@
         "bold": "WPGeeko-Bold.ttf",
         "italic": "WPGeeko-Italic.ttf",
         "bolditalic": "WPGeeko-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Geeko\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPGeekoMono",
@@ -3258,7 +3400,8 @@
         "bold": "WPGeekoMono-Bold.ttf",
         "italic": "WPGeekoMono-Italic.ttf",
         "bolditalic": "WPGeekoMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Geeko Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Ladrillo",
@@ -3284,7 +3427,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPZenith-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Zenith\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPScience",
@@ -3298,7 +3442,8 @@
         "bold": "WPScience-Bold.ttf",
         "italic": "WPScience-Italic.ttf",
         "bolditalic": "WPScience-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Science\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSeiklus",
@@ -3312,7 +3457,8 @@
         "bold": "WPSeiklus-Bold.ttf",
         "italic": "WPSeiklus-Italic.ttf",
         "bolditalic": "WPSeiklus-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Seiklus\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPVroom",
@@ -3324,7 +3470,8 @@
       "files": {
         "regular": "WPVroom-Regular.ttf",
         "italic": "WPVroom-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Vroom\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSelective",
@@ -3335,7 +3482,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPSelective-Regular.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Selective\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "ShantellSans",
@@ -3363,7 +3511,8 @@
       },
       "renamedFrom": [
         "WPSharedTechMono"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Communal\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Reparto",
@@ -3392,7 +3541,8 @@
       "files": {
         "regular": "WPSMincho-Regular.ttf",
         "bold": "WPSMincho-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP S Mincho\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Signika",
@@ -3432,7 +3582,8 @@
         "bold": "WPSomeTypeMono-Bold.ttf",
         "italic": "WPSomeTypeMono-Italic.ttf",
         "bolditalic": "WPSomeTypeMono-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Some Type Mono\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "SourGummy",
@@ -3458,7 +3609,8 @@
         "bold": "WPSCodePro-Bold.ttf",
         "italic": "WPSCodePro-Italic.ttf",
         "bolditalic": "WPSCodePro-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP SCode Pro\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPSpacedOut",
@@ -3472,7 +3624,8 @@
         "bold": "WPSpacedOut-Bold.ttf",
         "italic": "WPSpacedOut-Italic.ttf",
         "bolditalic": "WPSpacedOut-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Spaced Out\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPElite",
@@ -3511,7 +3664,8 @@
         "bold": "WPSplendid-Bold.otf",
         "italic": "WPSplendid-Italic.otf",
         "bolditalic": "WPSplendid-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Splendid\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPStyleU",
@@ -3523,7 +3677,8 @@
       "files": {
         "regular": "WPStyleU-Regular.otf",
         "bold": "WPStyleU-Bold.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Style U\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPRMRF",
@@ -3537,7 +3692,8 @@
         "bold": "WPRMRF-Bold.ttf",
         "italic": "WPRMRF-Italic.ttf",
         "bolditalic": "WPRMRF-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP RM RF\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPOneDay",
@@ -3548,7 +3704,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPOneDay-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP One Day\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Taviraj",
@@ -3576,7 +3733,8 @@
         "bold": "WPTexture-Bold.ttf",
         "italic": "WPTexture-Italic.ttf",
         "bolditalic": "WPTexture-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Texture\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPYours",
@@ -3614,7 +3772,8 @@
       "files": {
         "regular": "WPFaceOff-Regular.ttf",
         "italic": "WPFaceOff-Italic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Face Off\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPVenus",
@@ -3626,7 +3785,8 @@
       "files": {
         "regular": "WPVenus-Regular.ttf",
         "bold": "WPVenus-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Venus\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPMotivator",
@@ -3640,7 +3800,8 @@
         "bold": "WPMotivator-Bold.ttf",
         "italic": "WPMotivator-Italic.ttf",
         "bolditalic": "WPMotivator-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Motivator\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPRipVanWinkle",
@@ -3654,7 +3815,8 @@
         "bold": "WPRipVanWinkle-Bold.ttf",
         "italic": "WPRipVanWinkle-Italic.ttf",
         "bolditalic": "WPRipVanWinkle-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Rip Van Winkle\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "Wittgenstein",
@@ -3697,7 +3859,8 @@
       },
       "renamedFrom": [
         "WPYTypewriter"
-      ]
+      ],
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Y Ribbon\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "YoungSerif",
@@ -3739,7 +3902,8 @@
         "bold": "WPEezahboh-Bold.ttf",
         "italic": "WPEezahboh-Italic.ttf",
         "bolditalic": "WPEezahboh-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Eezahboh\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPEezahboh2",
@@ -3753,7 +3917,8 @@
         "bold": "WPEezahboh2-Bold.ttf",
         "italic": "WPEezahboh2-Italic.ttf",
         "bolditalic": "WPEezahboh2-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Eezahboh 2\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPEezahboh3",
@@ -3767,7 +3932,8 @@
         "bold": "WPEezahboh3-Bold.ttf",
         "italic": "WPEezahboh3-Italic.ttf",
         "bolditalic": "WPEezahboh3-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Eezahboh 3\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPWesker",
@@ -3778,7 +3944,8 @@
       "licenseFile": "OFL.txt",
       "files": {
         "regular": "WPWesker-Regular.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Wesker\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPOldMincho",
@@ -3790,7 +3957,8 @@
       "files": {
         "regular": "WPOldMincho-Regular.ttf",
         "bold": "WPOldMincho-Bold.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Old Mincho\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFoxSlab",
@@ -3804,7 +3972,8 @@
         "bold": "WPFoxSlab-Bold.ttf",
         "italic": "WPFoxSlab-Italic.ttf",
         "bolditalic": "WPFoxSlab-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fox Slab\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPNowhere",
@@ -3818,7 +3987,8 @@
         "bold": "WPNowhere-Bold.otf",
         "italic": "WPNowhere-Italic.otf",
         "bolditalic": "WPNowhere-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Nowhere\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPDokiDoki",
@@ -3832,7 +4002,8 @@
         "bold": "WPDokiDoki-Bold.ttf",
         "italic": "WPDokiDoki-Italic.ttf",
         "bolditalic": "WPDokiDoki-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Doki Doki\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPFexofenadineG",
@@ -3846,7 +4017,8 @@
         "bold": "WPFexofenadineG-Bold.ttf",
         "italic": "WPFexofenadineG-Italic.ttf",
         "bolditalic": "WPFexofenadineG-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Fexofenadine G\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPAntique",
@@ -3877,7 +4049,8 @@
         "bold": "WPSuperlegible-Bold.ttf",
         "italic": "WPSuperlegible-Italic.ttf",
         "bolditalic": "WPSuperlegible-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Superlegible\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPBane",
@@ -3891,7 +4064,8 @@
         "bold": "WPBane-Bold.otf",
         "italic": "WPBane-Italic.otf",
         "bolditalic": "WPBane-BoldItalic.otf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Bane\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPElectra",
@@ -3905,7 +4079,8 @@
         "bold": "WPElectra-Bold.ttf",
         "italic": "WPElectra-Italic.ttf",
         "bolditalic": "WPElectra-BoldItalic.ttf"
-      }
+      },
+      "rfnOverride": "WP-Fonts' author allows a converted or rasterized version to carry the Reserved Font Name \"WP Electra\" (Chairzard/WP-Fonts#3, 2026-12-04; the README of Chairzard/WP-Fonts, 026c898)."
     },
     {
       "name": "WPNewComputerModerner",
