@@ -4579,6 +4579,18 @@
         "bolditalic": "7a46f1b0ef2f64b61065c1a6b5a11fcb9b019b44062d88ba121a083cc39e86bf",
         "license": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143"
       }
+    },
+    {
+      "name": "Brickstone",
+      "source": "Unmodified Fonts/Brickstone",
+      "title": "Brickstone",
+      "description": "Brickstone: humanist sans-serif by Miklós Ferencz (Accentype) with a generous x-height, drawn between broad-nib calligraphy and stone carving; regular and bold.",
+      "license": "OFL",
+      "licenseFile": "OFL.txt",
+      "files": {
+        "regular": "Brickstone-Regular.ttf",
+        "bold": "Brickstone-Bold.ttf"
+      }
     }
   ]
 }
