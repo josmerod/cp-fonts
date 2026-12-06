@@ -23,18 +23,40 @@ test('every family in families.json validates', () => {
   assert.deepEqual([...validateConfig(config)], []);
 });
 
-test('no family new to the catalogue, and no renamed family, carries a reserved name', () => {
+// The licence a family is checked against. Until the build fetches a renamed
+// family's licence under its new name, only the one published under the old is
+// in the tree.
+const licenseOf = (fam) => license(`${fam.name}-${fam.licenseFile}`)
+  ?? ((fam.renamedFrom || []).map((old) => license(`${old}-${fam.licenseFile}`)).find(Boolean) ?? null);
+// A Reserved Font Name that the author of WP-Fonts declares ("WP Sour",
+// "WP MS", "WP46"): the only kind their permission covers. Spelled as they
+// spell it, with a capital WP.
+const isWpName = (hit) => /^WP(?:\b|(?=[A-Z0-9]))/.test(hit);
+
+test('no family new to the catalogue, and no renamed family, carries a reserved name without a recorded permission', () => {
   // A renamed family is checked before its rename is published and after, when
   // the catalogue lists its new name; a family the catalogue does not have yet
   // is checked from the day it is declared.
   const checked = config.families.filter((f) => !catalogNames.has(f.name) || f.renamedFrom);
   assert.ok(checked.length > 0, 'the renamed families, and any family new to the catalogue, are among those checked');
   for (const fam of checked) {
-    // The license a build fetches under the new name is the one published
-    // under the old; a family never built here has none to read yet.
-    const text = license(`${(fam.renamedFrom && fam.renamedFrom[0]) || fam.name}-${fam.licenseFile}`)
-      ?? license(`${fam.name}-${fam.licenseFile}`);
-    assert.deepEqual(reservedNameHits(fam.name, text), [], fam.name);
+    if (fam.rfnOverride) continue; // what it may keep is checked below
+    assert.deepEqual(reservedNameHits(fam.name, licenseOf(fam)), [], fam.name);
+  }
+});
+
+test('an rfnOverride covers a name the author of WP-Fonts declares, never one of an original author', () => {
+  const agreed = config.families.filter((f) => f.rfnOverride);
+  assert.ok(agreed.length > 0, 'the families that keep a reserved name record the permission');
+  for (const fam of agreed) {
+    const own = license(`${fam.name}-${fam.licenseFile}`);
+    const text = licenseOf(fam);
+    assert.ok(text, `${fam.name}: no licence to read`);
+    const hits = reservedNameHits(fam.name, text);
+    for (const hit of hits) assert.ok(isWpName(hit), `${fam.name}: "${hit}" is not a name the author of WP-Fonts declares`);
+    // Under the licence a build fetched for it, the entry is under a name:
+    // the permission is recorded for a reason.
+    if (own) assert.ok(hits.length, `${fam.name}: carries an rfnOverride under a licence that reserves no name it touches`);
   }
 });
 
