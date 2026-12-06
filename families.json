@@ -117,12 +117,15 @@
       "licenseFile": "OFL.txt"
     },
     {
-      "name": "WPBittersweet",
-      "source": "Modified Fonts/Bitter - WP Bittersweet",
+      "name": "WPSour",
+      "source": "Modified Fonts/Bitter - WP Sour",
       "title": "Bitter",
       "description": "Slab serif that reads like a crisper Bookerly.",
       "license": "OFL",
-      "licenseFile": "OFL.txt"
+      "licenseFile": "OFL.txt",
+      "renamedFrom": [
+        "WPBittersweet"
+      ]
     },
     {
       "name": "WPAffinity",
@@ -567,18 +570,21 @@
       ]
     },
     {
-      "name": "WPBxtter",
-      "source": "Modified Fonts/Bitter (traditional x) - WP Bxtter",
+      "name": "WPSxur",
+      "source": "Modified Fonts/Bitter (traditional x) - WP Sxur",
       "title": "Bitter (traditional x)",
       "description": "Bitter, the slab serif, with its lowercase x swapped for the more traditional shape.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPBxtter-Regular.ttf",
-        "bold": "WPBxtter-Bold.ttf",
-        "italic": "WPBxtter-Italic.ttf",
-        "bolditalic": "WPBxtter-BoldItalic.ttf"
-      }
+        "regular": "WPSxur-Regular.ttf",
+        "bold": "WPSxur-Bold.ttf",
+        "italic": "WPSxur-Italic.ttf",
+        "bolditalic": "WPSxur-BoldItalic.ttf"
+      },
+      "renamedFrom": [
+        "WPBxtter"
+      ]
     },
     {
       "name": "WPBona",
@@ -942,15 +948,18 @@
       }
     },
     {
-      "name": "WPDSE",
-      "source": "Modified Fonts/DSE Typewriter - WP DSE",
+      "name": "WPETF",
+      "source": "Modified Fonts/DSE Typewriter - WP ETF",
       "title": "DSE Typewriter",
       "description": "DSE Typewriter: monospaced coding font with a pre-war typewriter look, by Darren Embry.",
       "license": "see license file",
       "licenseFile": "LICENSE.md",
       "files": {
-        "regular": "WPDSE-Regular.ttf"
-      }
+        "regular": "WPETF-Regular.ttf"
+      },
+      "renamedFrom": [
+        "WPDSE"
+      ]
     },
     {
       "name": "WPDRMono",
@@ -1624,32 +1633,38 @@
       }
     },
     {
-      "name": "WPPerplexMono",
-      "source": "Modified Fonts/IBM Plex Mono - WP Perplex Mono",
+      "name": "WPMarqueeMono",
+      "source": "Modified Fonts/IBM Plex Mono - WP Marquee Mono",
       "title": "IBM Plex Mono",
       "description": "IBM Plex Mono: IBM's monospace by Bold Monday, for code and text.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPPerplexMono-Regular.ttf",
-        "bold": "WPPerplexMono-Bold.ttf",
-        "italic": "WPPerplexMono-Italic.ttf",
-        "bolditalic": "WPPerplexMono-BoldItalic.ttf"
-      }
+        "regular": "WPMarqueeMono-Regular.ttf",
+        "bold": "WPMarqueeMono-Bold.ttf",
+        "italic": "WPMarqueeMono-Italic.ttf",
+        "bolditalic": "WPMarqueeMono-BoldItalic.ttf"
+      },
+      "renamedFrom": [
+        "WPPerplexMono"
+      ]
     },
     {
-      "name": "WPPerplexSerif",
-      "source": "Modified Fonts/IBM Plex Serif - WP Perplex Serif",
+      "name": "WPMarquee",
+      "source": "Modified Fonts/IBM Plex Serif - WP Marquee",
       "title": "IBM Plex Serif",
       "description": "IBM Plex Serif in its Text weight, IBM's text serif by Bold Monday.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPPerplexSerif-Regular.ttf",
-        "bold": "WPPerplexSerif-Bold.ttf",
-        "italic": "WPPerplexSerif-Italic.ttf",
-        "bolditalic": "WPPerplexSerif-BoldItalic.ttf"
-      }
+        "regular": "WPMarquee-Regular.ttf",
+        "bold": "WPMarquee-Bold.ttf",
+        "italic": "WPMarquee-Italic.ttf",
+        "bolditalic": "WPMarquee-BoldItalic.ttf"
+      },
+      "renamedFrom": [
+        "WPPerplexSerif"
+      ]
     },
     {
       "name": "WPFellDWPica",
@@ -1876,16 +1891,19 @@
       }
     },
     {
-      "name": "WPKaye",
-      "source": "Modified Fonts/Kay Pho Du - WP Kaye",
+      "name": "WPJay",
+      "source": "Modified Fonts/Kay Pho Du - WP Jay",
       "title": "Kay Pho Du",
       "description": "Kay Pho Du: SIL's serif for the Kayah Li script, by Victor Gaultney and Khu Oo Reh; Latin only.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPKaye-Regular.ttf",
-        "bold": "WPKaye-Bold.ttf"
-      }
+        "regular": "WPJay-Regular.ttf",
+        "bold": "WPJay-Bold.ttf"
+      },
+      "renamedFrom": [
+        "WPKaye"
+      ]
     },
     {
       "name": "WPKazuki",
@@ -1994,16 +2012,19 @@
       }
     },
     {
-      "name": "WPSuperior",
-      "source": "Modified Fonts/LT Superior Serif - WP Superior",
+      "name": "WPUnmatched",
+      "source": "Modified Fonts/LT Superior Serif - WP Unmatched",
       "title": "LT Superior Serif",
       "description": "LT Superior Serif: book serif by Daniel Lyons (LyonsType).",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPSuperior-Regular.otf",
-        "bold": "WPSuperior-Bold.otf"
-      }
+        "regular": "WPUnmatched-Regular.otf",
+        "bold": "WPUnmatched-Bold.otf"
+      },
+      "renamedFrom": [
+        "WPSuperior"
+      ]
     },
     {
       "name": "WPSingSong",
@@ -2386,16 +2407,19 @@
       }
     },
     {
-      "name": "WPCheckmate",
-      "source": "Modified Fonts/Mate - WP Checkmate",
+      "name": "WPCheck",
+      "source": "Modified Fonts/Mate - WP Check",
       "title": "Mate",
       "description": "Mate: narrow text serif by Eduardo Rodríguez Tunni, with true small caps.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPCheckmate-Regular.ttf",
-        "italic": "WPCheckmate-Italic.ttf"
-      }
+        "regular": "WPCheck-Regular.ttf",
+        "italic": "WPCheck-Italic.ttf"
+      },
+      "renamedFrom": [
+        "WPCheckmate"
+      ]
     },
     {
       "name": "WPMerryWeather",
@@ -2785,18 +2809,21 @@
       }
     },
     {
-      "name": "WPOverlocked",
-      "source": "Modified Fonts/Overlock - WP Overlocked",
+      "name": "WPFastenedUp",
+      "source": "Modified Fonts/Overlock - WP Fastened Up",
       "title": "Overlock",
       "description": "Overlock: rounded display sans by Dario Muhafara, after the overlock stitch.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPOverlocked-Regular.ttf",
-        "bold": "WPOverlocked-Bold.ttf",
-        "italic": "WPOverlocked-Italic.ttf",
-        "bolditalic": "WPOverlocked-BoldItalic.ttf"
-      }
+        "regular": "WPFastenedUp-Regular.ttf",
+        "bold": "WPFastenedUp-Bold.ttf",
+        "italic": "WPFastenedUp-Italic.ttf",
+        "bolditalic": "WPFastenedUp-BoldItalic.ttf"
+      },
+      "renamedFrom": [
+        "WPOverlocked"
+      ]
     },
     {
       "name": "WPUnderpass",
@@ -2915,16 +2942,19 @@
       }
     },
     {
-      "name": "WPPolybius",
-      "source": "Modified Fonts/Poly - WP Polybius",
+      "name": "WPGlot",
+      "source": "Modified Fonts/Poly - WP Glot",
       "title": "Poly",
       "description": "Poly: medium-contrast serif with a very high x-height, by José Nicolás Silva Schwarzenberg.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPPolybius-Regular.ttf",
-        "italic": "WPPolybius-Italic.ttf"
-      }
+        "regular": "WPGlot-Regular.ttf",
+        "italic": "WPGlot-Italic.ttf"
+      },
+      "renamedFrom": [
+        "WPPolybius"
+      ]
     },
     {
       "name": "WPMary",
@@ -3188,16 +3218,19 @@
       }
     },
     {
-      "name": "WPRosebud",
-      "source": "Modified Fonts/Rosarivo - WP Rosebud",
+      "name": "WPThorns",
+      "source": "Modified Fonts/Rosarivo - WP Thorns",
       "title": "Rosarivo",
       "description": "Rosarivo: calligraphic text serif by Pablo Ugerman, in regular and italic.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPRosebud-Regular.ttf",
-        "italic": "WPRosebud-Italic.ttf"
-      }
+        "regular": "WPThorns-Regular.ttf",
+        "italic": "WPThorns-Italic.ttf"
+      },
+      "renamedFrom": [
+        "WPRosebud"
+      ]
     },
     {
       "name": "WPGeeko",
@@ -3319,15 +3352,18 @@
       }
     },
     {
-      "name": "WPSharedTechMono",
-      "source": "Modified Fonts/Share Tech Mono - WP Shared Tech",
+      "name": "WPCommunal",
+      "source": "Modified Fonts/Share Tech Mono - WP Communal",
       "title": "Share Tech Mono",
       "description": "Share Tech Mono: monospaced companion to Carrois' Share, for technical text.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPSharedTechMono-Regular.ttf"
-      }
+        "regular": "WPCommunal-Regular.ttf"
+      },
+      "renamedFrom": [
+        "WPSharedTechMono"
+      ]
     },
     {
       "name": "Reparto",
@@ -3649,16 +3685,19 @@
       }
     },
     {
-      "name": "WPYTypewriter",
-      "source": "Modified Fonts/X Typewriter - WP Y Typewriter",
+      "name": "WPYRibbon",
+      "source": "Modified Fonts/X Typewriter - WP Y Ribbon",
       "title": "X Typewriter",
       "description": "X Typewriter: typewriter monospace by GGBotNet, in regular and bold.",
       "license": "see license file",
       "licenseFile": "OFL.txt",
       "files": {
-        "regular": "WPYTypewriter-Regular.ttf",
-        "bold": "WPYTypewriter-Bold.ttf"
-      }
+        "regular": "WPYRibbon-Regular.ttf",
+        "bold": "WPYRibbon-Bold.ttf"
+      },
+      "renamedFrom": [
+        "WPYTypewriter"
+      ]
     },
     {
       "name": "YoungSerif",
