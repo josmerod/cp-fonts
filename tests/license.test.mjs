@@ -126,6 +126,11 @@ test('a family name collides with a reserved name by equality, by containment, o
   assert.deepEqual(reservedNameHits('WPBxtter', 'with\r\nreserved font name WP Bxtter. Based on Bitter v.3.021.'), ['WP Bxtter']);
   // A licence's body text breaks a line after "with" as well: nothing is declared there.
   assert.deepEqual(reservedFontNames('reproduction, and distribution of the Work otherwise complies with\r\nthe license.'), []);
+  // WP-Fonts 9.0 breaks a declaration between "font" and "name" (IBM Plex Serif - WP Marquee).
+  const marquee = 'Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"\n\n'
+    + '(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font\nname WP Marquee. Based on IBM Plex Serif v.1.0.';
+  assert.deepEqual(reservedFontNames(marquee), ['Plex', 'WP Marquee']);
+  assert.deepEqual(reservedNameHits('WPMarquee', marquee), ['WP Marquee']);
 });
 
 test('a reserved name fails a family, or leaves it as published, by the rule and what is out', () => {
